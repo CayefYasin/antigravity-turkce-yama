@@ -1,0 +1,992 @@
+{
+  "vs/editor/contrib/antigravityEditorInfoWidget/browser/debug/antigravityDebugInfoWidget": {
+    "antigravity.toggleDebugInfoWidget": {
+      "en": "Toggle Debug Info Widget",
+      "tr": "Hata Ayıklama Bilgi Penceresini Aç/Kapat"
+    }
+  },
+  "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction": {
+    "sendAnalyticsAction": {
+      "en": "Send Analytics",
+      "tr": "Analitik Verisi Gönder"
+    },
+    "uploadErrorAction": {
+      "en": "Upload Error",
+      "tr": "Hata Yükle"
+    },
+    "logObservabilityDataAction": {
+      "en": "Log Observability Data",
+      "tr": "Gözlemlenebilirlik Verilerini Günlüğe Kaydet"
+    }
+  },
+  "vs/platform/antigravityAuthNew/common/antigravityLoginWithRedirect": {
+    "loginWithRedirect": {
+      "en": "Login with Redirect",
+      "tr": "Yönlendirme ile Oturum Aç"
+    }
+  },
+  "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution": {
+    "jetskiConfiguration": {
+      "en": "Agent Window",
+      "tr": "Ajan Penceresi"
+    },
+    "antigravity.enableAgentMode": {
+      "en": "When enabled, will open a special window on startup which is a special, non-code-editor window for interfacing with {0}'s agent-first experience.",
+      "tr": "Etkinleştirildiğinde, başlangıçta {0} ajan öncelikli deneyimiyle etkileşim kurmak için kod düzenleyicisi olmayan özel bir pencere açar."
+    }
+  },
+  "vs/platform/jetskiAgentWindow/electron-browser/settingsDevtools": {
+    "toggleSettingsDevTools": {
+      "en": "Toggle Settings DevTools",
+      "tr": "Ayarlar Geliştirici Araçlarını Aç/Kapat"
+    }
+  },
+  "vs/platform/jetskiAgentWindow/electron-main/showAboutDialog": {
+    "aboutDetail": {
+      "en": "{0} Version: {1}\nVSCode OSS Version: {2}\nCommit: {3}\nDate: {4}\nElectron: {5}\nChromium: {6}\nNode.js: {7}\nV8: {8}\nOS: {9}\nLanguage Server CL: {10}",
+      "tr": "{0} Sürümü: {1}\nVSCode OSS Sürümü: {2}\nİşleme: {3}\nTarih: {4}\nElectron: {5}\nChromium: {6}\nNode.js: {7}\nV8: {8}\nİşletim Sistemi: {9}\nLanguage Server CL: {10}"
+    }
+  },
+  "vs/platform/jetskiWindow/electron-main/jetskiWindowService": {
+    "jetski.showHiddenWindowsAfterDelay": {
+      "en": "Automatically show hidden windows after 10 seconds",
+      "tr": "Gizli pencereleri 10 saniye sonra otomatik olarak göster"
+    }
+  },
+  "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome": {
+    "OnboardingStepUnchecked": {
+      "en": "Used to represent onboardingsteps which have not been completed",
+      "tr": "Tamamlanmamış başlangıç adımlarını göstermek için kullanılır"
+    },
+    "OnboardingStepChecked": {
+      "en": "Used to represent onboarding steps which have been completed",
+      "tr": "Tamamlanmış başlangıç adımlarını göstermek için kullanılır"
+    },
+    "watermark.chatWithCode": {
+      "en": "Code with Agent",
+      "tr": "Ajanla Kodla"
+    },
+    "antigravityWelcome.recentWorkspaces": {
+      "en": "Workspaces",
+      "tr": "Çalışma Alanları"
+    },
+    "antigravityWelcome.openFolder": {
+      "en": "Open Folder",
+      "tr": "Klasör Aç"
+    },
+    "antigravityWelcome.cloneRepository": {
+      "en": "Clone Repository",
+      "tr": "Depo Klonla"
+    },
+    "antigravityWelcome.googleInternal.openFigWorkspace": {
+      "en": "Open Fig Workspace",
+      "tr": "Fig Çalışma Alanı Aç"
+    },
+    "antigravityWelcome.googleInternal.sshCloudtop": {
+      "en": "Connect to Cloudtop",
+      "tr": "Cloudtop'a Bağlan"
+    },
+    "antigravityWelcome.generateProject": {
+      "en": "Generate Project",
+      "tr": "Proje Oluştur"
+    },
+    "show more recents": {
+      "en": "Show All Recent Folders {0}",
+      "tr": "Tüm Son Klasörleri Göster {0}"
+    },
+    "showAll": {
+      "en": "Show More...",
+      "tr": "Daha Fazla Göster..."
+    },
+    "antigravityWelcome.googleExtensions": {
+      "en": "Google Extensions",
+      "tr": "Google Uzantıları"
+    },
+    "antigravityWelcome.googleDataCloud.cta": {
+      "en": "Download",
+      "tr": "İndir"
+    },
+    "antigravityWelcome.installExtension.confirm": {
+      "en": "Install {0}?",
+      "tr": "{0} yüklensin mi?"
+    },
+    "antigravityWelcome.installExtension.detail": {
+      "en": "Bring the full power of Google Data Cloud to your intelligent IDE.",
+      "tr": "Google Data Cloud'un tüm gücünü akıllı IDE'nize getirin."
+    },
+    "antigravityWelcome.installExtension.yes": {
+      "en": "Yes, install",
+      "tr": "Evet, yükle"
+    },
+    "antigravityWelcome.installExtension.cancel": {
+      "en": "Cancel",
+      "tr": "İptal"
+    },
+    "antigravityWelcome.installExtension.installing": {
+      "en": "Installing {0}...",
+      "tr": "{0} yükleniyor..."
+    },
+    "antigravityWelcome.installExtension.success": {
+      "en": "{0} installed successfully!",
+      "tr": "{0} başarıyla yüklendi!"
+    },
+    "antigravityWelcome.installExtension.error": {
+      "en": "Failed to install {0}: {1}",
+      "tr": "{0} yüklenemedi: {1}"
+    },
+    "antigravityWelcome.gcloudDetected": {
+      "en": "Google Cloud SDK detected. Install Google Extensions to enhance your workflow.",
+      "tr": "Google Cloud SDK algılandı. İş akışınızı geliştirmek için Google Uzantılarını yükleyin."
+    },
+    "antigravityWelcome.installExtensions": {
+      "en": "Install Extensions",
+      "tr": "Uzantıları Yükle"
+    },
+    "antigravityWelcome.remindLater": {
+      "en": "Remind me later",
+      "tr": "Daha sonra hatırlat"
+    }
+  },
+  "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution": {
+    "explainAndFixProblem": {
+      "en": "{0}: Explain and Fix Problem",
+      "tr": "{0}: Sorunu Açıkla ve Düzelt"
+    },
+    "sendPromptToAgentPanel": {
+      "en": "{0}: Send Prompt to Agent Panel",
+      "tr": "{0}: İstemi Ajan Paneline Gönder"
+    }
+  },
+  "vs/workbench/contrib/antigravityCascade/browser/antigravityCascade.contribution": {
+    "openAgent": {
+      "en": "Toggle Agent",
+      "tr": "Ajanı Aç/Kapat"
+    }
+  },
+  "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution": {
+    "createWorkflow": {
+      "en": "Create New Workflow",
+      "tr": "Yeni İş Akışı Oluştur"
+    },
+    "createWorkflowDescription": {
+      "en": "Create a new workflow file in the current workspace.",
+      "tr": "Geçerli çalışma alanında yeni bir iş akışı dosyası oluşturur."
+    },
+    "createGlobalWorkflow": {
+      "en": "Create New Global Workflow",
+      "tr": "Yeni Genel İş Akışı Oluştur"
+    },
+    "createGlobalWorkflowDescription": {
+      "en": "Create a new global workflow file.",
+      "tr": "Yeni bir genel iş akışı dosyası oluşturur."
+    },
+    "createRule": {
+      "en": "Create New Rule",
+      "tr": "Yeni Kural Oluştur"
+    },
+    "createRuleDescription": {
+      "en": "Create a new rule file.",
+      "tr": "Yeni bir kural dosyası oluşturur."
+    }
+  },
+  "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution": {
+    "openDocs": {
+      "en": "Docs",
+      "tr": "Belgeler"
+    },
+    "reportIssue": {
+      "en": "Report Issue",
+      "tr": "Sorun Bildir"
+    },
+    "AntigravityChangelog": {
+      "en": "Changelog",
+      "tr": "Değişiklik Günlüğü"
+    },
+    "AntigravityDiagnostics": {
+      "en": "Download Diagnostics",
+      "tr": "Tanılama Verilerini İndir"
+    }
+  },
+  "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution": {
+    "antigravityPluginPage": {
+      "en": "{0} Plugin Page",
+      "tr": "{0} Eklenti Sayfası"
+    },
+    "antigravityConfigurePluginsPage": {
+      "en": "{0} Configure MCP Page",
+      "tr": "{0} MCP Yapılandırma Sayfası"
+    },
+    "openConfigurePluginsPage": {
+      "en": "{0}: Manage MCP Servers",
+      "tr": "{0}: MCP Sunucularını Yönet"
+    }
+  },
+  "vs/workbench/contrib/antigravityMcpService/common/mcpIcon": {
+    "mcpIconLabel": {
+      "en": "MCP icon used in Antigravity MCP editor pages.",
+      "tr": "Antigravity MCP düzenleyici sayfalarında kullanılan MCP simgesi."
+    }
+  },
+  "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution": {
+    "finishOnboarding": {
+      "en": "Finish onboarding to start using the IDE.",
+      "tr": "IDE'yi kullanmaya başlamak için ilk kurulumu tamamlayın."
+    },
+    "resetOnboarding": {
+      "en": "Reset Onboarding",
+      "tr": "İlk Kurulumu Sıfırla"
+    },
+    "resetOnboardingDescription": {
+      "en": "Show the welcome screen again.",
+      "tr": "Hoş geldiniz ekranını tekrar gösterir."
+    },
+    "resetPostOnboarding": {
+      "en": "Reset Post-Onboarding Setup",
+      "tr": "Kurulum Sonrası Ayarları Sıfırla"
+    },
+    "resetPostOnboardingDescription": {
+      "en": "Reset post-onboarding state.",
+      "tr": "Kurulum sonrası durumunu sıfırlar."
+    },
+    "resetManagerOnboarding": {
+      "en": "Reset Manager Onboarding",
+      "tr": "Yönetici İlk Kurulumunu Sıfırla"
+    },
+    "resetManagerOnboardingDescription": {
+      "en": "Reset Manager Onboarding state.",
+      "tr": "Yönetici ilk kurulum durumunu sıfırlar."
+    }
+  },
+  "vs/workbench/contrib/antigravityOnboarding/browser/welcome": {
+    "antigravityWelcome.getStarted": {
+      "en": "Get Started",
+      "tr": "Başlayın"
+    },
+    "antigravityWelcome.title": {
+      "en": "Welcome to {0}",
+      "tr": "{0} Uygulamasına Hoş Geldiniz"
+    }
+  },
+  "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution": {
+    "extension.invalid.name": {
+      "en": "Extension '{0}' cannot register plugin with invalid name '{1}'.",
+      "tr": "'{0}' uzantısı geçersiz '{1}' adıyla eklenti kaydedemez."
+    },
+    "extension.missing.path": {
+      "en": "Extension '{0}' cannot register plugin '{1}' without path.",
+      "tr": "'{0}' uzantısı yol belirtmeden '{1}' eklentisini kaydedemez."
+    },
+    "extension.invalid.path": {
+      "en": "Extension '{0}' plugin '{1}' path resolves outside the extension.",
+      "tr": "'{0}' uzantısının '{1}' eklenti yolu uzantı dışına çıkıyor."
+    },
+    "extension.not.directory": {
+      "en": "Extension '{0}' plugin '{1}' path is not a directory.",
+      "tr": "'{0}' uzantısının '{1}' eklenti yolu bir dizin değil."
+    },
+    "extension.copy.failed": {
+      "en": "Failed to install plugin '{0}' from extension '{1}': {2}",
+      "tr": "'{1}' uzantısından '{0}' eklentisi yüklenemedi: {2}"
+    }
+  },
+  "vs/workbench/contrib/antigravityRerenderAlerts/browser/antigravityRerenderAlerts.contribution": {
+    "toggleRerenderAlerts": {
+      "en": "Toggle Rerender Frequency Alerts",
+      "tr": "Yeniden Çizim Sıklığı Uyarılarını Aç/Kapat"
+    }
+  },
+  "vs/workbench/contrib/antigravitySidePanelFocus/browser/antigravitySidePanelFocus.contribution": {
+    "toggleChatFocus": {
+      "en": "Open Chat with Agent",
+      "tr": "Ajan ile Sohbeti Aç"
+    }
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution": {
+    "antigravitySettingsError": {
+      "en": "Failed to open Antigravity settings: {0}",
+      "tr": "Antigravity ayarları açılamadı: {0}"
+    },
+    "openAntigravitySettingsWithId": {
+      "en": "Open {0} Settings Page With Setting ID",
+      "tr": "{0} Ayarlar Sayfasını Ayar Kimliği ile Aç"
+    },
+    "showBrowserAllowlist": {
+      "en": "Show Browser Allowlist",
+      "tr": "Tarayıcı İzin Listesini Göster"
+    },
+    "openAntigravitySettings": {
+      "en": "Open {0} User Settings",
+      "tr": "{0} Kullanıcı Ayarlarını Aç"
+    },
+    "openIssueReporter": {
+      "en": "Open Issue Reporter",
+      "tr": "Sorun Bildiriciyi Aç"
+    }
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution": {
+    "antigravityTabSettings": {
+      "en": "Antigravity Tab Settings",
+      "tr": "Antigravity Sekme Ayarları"
+    },
+    "antigravityTabSettingsText": {
+      "en": "Tab Settings",
+      "tr": "Sekme Ayarları"
+    },
+    "antigravityTabSettingsTooltip": {
+      "en": "Open Antigravity Tab Settings",
+      "tr": "Antigravity Sekme Ayarlarını Aç"
+    }
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel": {
+    "openQuickSettingsPanel": {
+      "en": "Quick Settings Panel",
+      "tr": "Hızlı Ayarlar Paneli"
+    },
+    "openQuickSettingsPanelDescription": {
+      "en": "Open the {0} quick settings panel.",
+      "tr": "{0} hızlı ayarlar panelini açar."
+    }
+  },
+  "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab": {
+    "reset all": {
+      "en": "Reset to default shortcuts",
+      "tr": "Varsayılan kısayollara sıfırla"
+    },
+    "noKeybinding": {
+      "en": "No shortcut",
+      "tr": "Kısayol yok"
+    }
+  },
+  "vs/workbench/contrib/jetskiArtifactsCustomEditor/browser/jetskiArtifactsCustomEditor.contribution": {
+    "jetskiArtifacts": {
+      "en": "{0} Artifacts View",
+      "tr": "{0} Yapıt Görünümü"
+    }
+  },
+  "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution": {
+    "reloadWindow": {
+      "en": "Reload Window",
+      "tr": "Pencereyi Yeniden Yükle"
+    },
+    "confirmReloadMessage": {
+      "en": "Are you sure you want to reload the window?",
+      "tr": "Pencereyi yeniden yüklemek istediğinizden emin misiniz?"
+    },
+    "reloadButton": {
+      "en": "&&Reload",
+      "tr": "&&Yeniden Yükle"
+    }
+  },
+  "vs/workbench/contrib/jetskiReviewChangesCustomEditor/browser/jetskiReviewChangesEditor.contribution": {
+    "antigravityReviewChanges": {
+      "en": "{0} Review Changes",
+      "tr": "{0} Değişiklikleri İncele"
+    }
+  },
+  "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution": {
+    "antigravity.clearAndDisableTracing": {
+      "en": "Clear and Disable Workbench Tracing",
+      "tr": "Workbench İzlemeyi Temizle ve Devre Dışı Bırak"
+    },
+    "antigravity.enableTracing": {
+      "en": "(Re)Enable Workbench Tracing",
+      "tr": "Workbench İzlemeyi (Yeniden) Etkinleştir"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/actions/chatActions": {
+    "interactiveSession.history.clear": {
+      "en": "Clear All Workspace Chats",
+      "tr": "Tüm Çalışma Alanı Sohbetlerini Temizle"
+    },
+    "interactiveSession.history.editor": {
+      "en": "Open in Editor",
+      "tr": "Düzenleyicide Aç"
+    },
+    "interactiveSession.history.delete": {
+      "en": "Delete",
+      "tr": "Sil"
+    },
+    "chat.history.rename": {
+      "en": "Rename",
+      "tr": "Yeniden Adlandır"
+    },
+    "currentChatLabel": {
+      "en": "current",
+      "tr": "geçerli"
+    },
+    "interactiveSession.history.title": {
+      "en": "Workspace Chat History",
+      "tr": "Çalışma Alanı Sohbet Geçmişi"
+    },
+    "interactiveSession.history.pick": {
+      "en": "Switch to chat",
+      "tr": "Sohbete geç"
+    },
+    "newChatTitle": {
+      "en": "New chat title",
+      "tr": "Yeni sohbet başlığı"
+    },
+    "chat.history.showMore": {
+      "en": "Show more...",
+      "tr": "Daha fazla göster..."
+    },
+    "chat.history.showMoreAgents": {
+      "en": "Show more...",
+      "tr": "Daha fazla göster..."
+    },
+    "chat.history.recent": {
+      "en": "Recent Chats",
+      "tr": "Son Sohbetler"
+    },
+    "interactiveSession.history.titleAll": {
+      "en": "All Workspace Chat History",
+      "tr": "Tüm Çalışma Alanı Sohbet Geçmişi"
+    },
+    "switchChat.confirmPhrase": {
+      "en": "Switching chats will end your current edit session.",
+      "tr": "Sohbet değiştirmek geçerli düzenleme oturumunuzu sonlandıracaktır."
+    },
+    "title4": {
+      "en": "Chat",
+      "tr": "Sohbet"
+    },
+    "more": {
+      "en": "More...",
+      "tr": "Diğer..."
+    },
+    "signInToChatSetup": {
+      "en": "Sign in to use AI features...",
+      "tr": "Yapay zeka özelliklerini kullanmak için oturum açın..."
+    },
+    "chat.sessionsOrientation": {
+      "en": "Sessions Orientation",
+      "tr": "Oturum Yönü"
+    },
+    "chat.history.label": {
+      "en": "Show Chats...",
+      "tr": "Sohbetleri Göster..."
+    },
+    "chatSessions.openNewChatInNewWindow": {
+      "en": "Open New Chat in New Window",
+      "tr": "Yeni Sohbeti Yeni Pencerede Aç"
+    },
+    "chatSessions.newChatInSideBar": {
+      "en": "Open New Chat in Side Bar",
+      "tr": "Yeni Sohbeti Kenar Çubuğunda Aç"
+    },
+    "chat.openNewChatToTheSide.label": {
+      "en": "Open New Chat Editor to the Side",
+      "tr": "Yeni Sohbet Düzenleyicisini Yanda Aç"
+    },
+    "chat.clear.label": {
+      "en": "Clear All Workspace Chats",
+      "tr": "Tüm Çalışma Alanı Sohbetlerini Temizle"
+    },
+    "generateInstructions.short": {
+      "en": "Generate Chat Instructions",
+      "tr": "Sohbet Yönergeleri Oluştur"
+    },
+    "config.label": {
+      "en": "Configure Chat",
+      "tr": "Sohbeti Yapılandır"
+    },
+    "chat.toggleChatViewSessions.label": {
+      "en": "Show Sessions",
+      "tr": "Oturumları Göster"
+    },
+    "chat.toggleChatViewTitle.label": {
+      "en": "Show Chat Title",
+      "tr": "Sohbet Başlığını Göster"
+    },
+    "chat.sessionsOrientation.auto": {
+      "en": "Auto",
+      "tr": "Otomatik"
+    },
+    "chat.sessionsOrientation.stacked": {
+      "en": "Stacked",
+      "tr": "Yığılmış"
+    },
+    "chat.sessionsOrientation.sideBySide": {
+      "en": "Side by Side",
+      "tr": "Yan Yana"
+    },
+    "chat.toggleChatViewWelcome.label": {
+      "en": "Show Welcome",
+      "tr": "Hoş Geldiniz Ekranını Göster"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chat.contribution": {
+    "interactiveSessionConfigurationTitle": {
+      "en": "Chat",
+      "tr": "Sohbet"
+    },
+    "chat": {
+      "en": "Chat",
+      "tr": "Sohbet"
+    },
+    "clear": {
+      "en": "Start a new chat",
+      "tr": "Yeni bir sohbet başlat"
+    },
+    "mcp.list": {
+      "en": "List Servers",
+      "tr": "Sunucuları Listele"
+    },
+    "chat.welcome.enabled": {
+      "en": "Show welcome banner when chat is empty.",
+      "tr": "Sohbet boş olduğunda hoş geldiniz başlığını göster."
+    },
+    "chat.viewTitle.enabled": {
+      "en": "Show the title of the chat above the chat in the chat view.",
+      "tr": "Sohbet görünümünde sohbetin üstünde başlığı göster."
+    },
+    "chat.checkpoints.enabled": {
+      "en": "Enables checkpoints in chat. Checkpoints allow you to restore the chat to a previous state.",
+      "tr": "Sohbette kontrol noktalarını etkinleştirir. Kontrol noktaları sohbeti önceki bir duruma geri yüklemenizi sağlar."
+    },
+    "chat.checkpoints.showFileChanges": {
+      "en": "Controls whether to show chat checkpoint file changes.",
+      "tr": "Sohbet kontrol noktası dosya değişikliklerinin gösterilip gösterilmeyeceğini denetler."
+    },
+    "chat.mcp.access": {
+      "en": "Controls access to installed Model Context Protocol servers.",
+      "tr": "Yüklü Model Context Protocol sunucularına erişimi denetler."
+    },
+    "chat.mcp.access.none": {
+      "en": "No access to MCP servers.",
+      "tr": "MCP sunucularına erişim yok."
+    },
+    "chat.mcp.access.any": {
+      "en": "Allow access to any installed MCP server.",
+      "tr": "Yüklü herhangi bir MCP sunucusuna erişime izin ver."
+    },
+    "chat.mcp.autostart.never": {
+      "en": "Never automatically start MCP servers.",
+      "tr": "MCP sunucularını hiçbir zaman otomatik başlatma."
+    },
+    "chat.agent.thinkingMode.collapsed": {
+      "en": "Thinking parts will be collapsed by default.",
+      "tr": "Düşünme bölümleri varsayılan olarak daraltılır."
+    },
+    "chat.agent.thinkingStyle": {
+      "en": "Controls how thinking is rendered.",
+      "tr": "Düşünmenin nasıl görüntüleneceğini denetler."
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chatAttachmentWidgets": {
+    "chat.attachment.clearButton": {
+      "en": "Remove from context",
+      "tr": "Bağlamdan kaldır"
+    },
+    "chat.fileAttachmentWithRange": {
+      "en": "Attached file, {0}, line {1} to line {2}",
+      "tr": "Ekli dosya, {0}, satır {1} - satır {2}"
+    },
+    "chat.fileAttachment": {
+      "en": "Attached file, {0}",
+      "tr": "Ekli dosya, {0}"
+    },
+    "chat.omittedFileAttachment": {
+      "en": "Omitted this file: {0}",
+      "tr": "Bu dosya atlandı: {0}"
+    },
+    "chat.fileAttachmentHover": {
+      "en": "{0} does not support this file type.",
+      "tr": "{0} bu dosya türünü desteklemiyor."
+    },
+    "chat.terminalCommand": {
+      "en": "Terminal command, {0}",
+      "tr": "Terminal komutu, {0}"
+    },
+    "chat.terminalCommandHoverCommandTitleExit": {
+      "en": "Command: {0}, exit code: {1}",
+      "tr": "Komut: {0}, çıkış kodu: {1}"
+    },
+    "chat.terminalCommandHoverCommandTitle": {
+      "en": "Command",
+      "tr": "Komut"
+    },
+    "chat.terminalCommandHoverOutputTitle": {
+      "en": "Output:",
+      "tr": "Çıktı:"
+    },
+    "chat.terminalCommandHoverHint": {
+      "en": "Click to focus this command in the terminal.",
+      "tr": "Bu komuta terminalde odaklanmak için tıklayın."
+    },
+    "chat.omittedImageAttachment": {
+      "en": "Omitted this image: {0}",
+      "tr": "Bu görsel atlandı: {0}"
+    },
+    "chat.partiallyOmittedImageAttachment": {
+      "en": "Partially omitted this image: {0}",
+      "tr": "Bu görsel kısmen atlandı: {0}"
+    },
+    "chat.imageAttachment": {
+      "en": "Attached image, {0}",
+      "tr": "Ekli görsel, {0}"
+    },
+    "chat.imageAttachmentHover": {
+      "en": "{0} does not support images.",
+      "tr": "{0} görselleri desteklemiyor."
+    },
+    "chat.attachment": {
+      "en": "Attached context, {0}",
+      "tr": "Ekli bağlam, {0}"
+    },
+    "chat.promptAttachment": {
+      "en": "Prompt file, {0}",
+      "tr": "İstem dosyası, {0}"
+    },
+    "chat.instructionsAttachment": {
+      "en": "Instructions attachment, {0}",
+      "tr": "Yönerge eki, {0}"
+    },
+    "prompt": {
+      "en": "Prompt",
+      "tr": "İstem"
+    },
+    "instructions": {
+      "en": "Instructions",
+      "tr": "Yönergeler"
+    },
+    "instructions.label": {
+      "en": "Additional Instructions",
+      "tr": "Ek Yönergeler"
+    },
+    "chat.elementAttachment": {
+      "en": "Attached element, {0}",
+      "tr": "Ekli öğe, {0}"
+    },
+    "chat.clickToViewContents": {
+      "en": "Click to view the contents of: {0}",
+      "tr": "Şunun içeriğini görüntülemek için tıklayın: {0}"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget": {
+    "models.cost": {
+      "en": "Multiplier",
+      "tr": "Çarpan"
+    },
+    "models.input": {
+      "en": "Input",
+      "tr": "Giriş"
+    },
+    "models.output": {
+      "en": "Output",
+      "tr": "Çıkış"
+    },
+    "groupByTooltip": {
+      "en": "Group by {0}",
+      "tr": "{0} ölçütüne göre grupla"
+    },
+    "filterByVisible": {
+      "en": "Filter by {0}",
+      "tr": "{0} ölçütüne göre filtrele"
+    },
+    "filter.visible": {
+      "en": "Visible",
+      "tr": "Görünür"
+    },
+    "filter.hidden": {
+      "en": "Hidden",
+      "tr": "Gizli"
+    },
+    "groupBy.provider": {
+      "en": "Provider",
+      "tr": "Sağlayıcı"
+    },
+    "groupBy.visibility": {
+      "en": "Visibility",
+      "tr": "Görünürlük"
+    },
+    "groupBy": {
+      "en": "Group By",
+      "tr": "Gruplama Ölçütü"
+    },
+    "models.hide": {
+      "en": "Hide",
+      "tr": "Gizle"
+    },
+    "models.show": {
+      "en": "Show",
+      "tr": "Göster"
+    },
+    "models.visible": {
+      "en": "Hide in the chat model picker",
+      "tr": "Sohbet model seçicisinde gizle"
+    },
+    "models.hidden": {
+      "en": "Show in the chat model picker",
+      "tr": "Sohbet model seçicisinde göster"
+    },
+    "models.userSelectable": {
+      "en": "This model is hidden in the chat model picker",
+      "tr": "Bu model sohbet model seçicisinde gizli"
+    },
+    "provider": {
+      "en": "Provider",
+      "tr": "Sağlayıcı"
+    },
+    "model.contextSize": {
+      "en": "Context size: {0} input tokens and {1} output tokens",
+      "tr": "Bağlam boyutu: {0} giriş belirteci ve {1} çıkış belirteci"
+    },
+    "model.visible": {
+      "en": "This model is visible in the chat model picker",
+      "tr": "Bu model sohbet model seçicisinde görünür"
+    },
+    "model.hidden": {
+      "en": "This model is hidden in the chat model picker",
+      "tr": "Bu model sohbet model seçicisinde gizli"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chatSessions.contribution": {
+    "interactiveSession.chatSessionSubMenuTitle": {
+      "en": "Create chat session",
+      "tr": "Sohbet oturumu oluştur"
+    },
+    "interactiveSession.openNewSessionEditor": {
+      "en": "New {0}",
+      "tr": "Yeni {0}"
+    },
+    "chat.sessions.description.waitingForConfirmation": {
+      "en": "Waiting for confirmation: {0}",
+      "tr": "Onay bekleniyor: {0}"
+    },
+    "chat.sessions.description.thinking": {
+      "en": "Thinking...",
+      "tr": "Düşünüyor..."
+    },
+    "interactiveSession.openSessionWithPrompt": {
+      "en": "New {0} with Prompt",
+      "tr": "İstemli Yeni {0}"
+    },
+    "interactiveSession.openNewSessionSidebar": {
+      "en": "New {0}",
+      "tr": "Yeni {0}"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard": {
+    "limitQuota": {
+      "en": "Allowance resets {0}.",
+      "tr": "Kullanım hakkı {0} sıfırlanır."
+    },
+    "chatAgentSessionsTitle": {
+      "en": "Agent Sessions",
+      "tr": "Ajan Oturumları"
+    },
+    "viewChatSessionsLabel": {
+      "en": "View Agent Sessions",
+      "tr": "Ajan Oturumlarını Görüntüle"
+    },
+    "viewChatSessionsTooltip": {
+      "en": "View Agent Sessions",
+      "tr": "Ajan Oturumlarını Görüntüle"
+    },
+    "inProgressChatSession": {
+      "en": "$(loading~spin) {0} in progress",
+      "tr": "$(loading~spin) {0} devam ediyor"
+    },
+    "inlineSuggestions": {
+      "en": "Inline Suggestions",
+      "tr": "Satır İçi Öneriler"
+    },
+    "settingsLabel": {
+      "en": "Settings",
+      "tr": "Ayarlar"
+    },
+    "settingsTooltip": {
+      "en": "Open Settings",
+      "tr": "Ayarları Aç"
+    },
+    "quotaUnlimited": {
+      "en": "Included",
+      "tr": "Dahil"
+    },
+    "currentModel.description": {
+      "en": "Currently selected",
+      "tr": "Şu anda seçili"
+    },
+    "selectModelFor": {
+      "en": "Select a model for {0}",
+      "tr": "{0} için bir model seçin"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/chatWidget": {
+    "chatDisclaimer": {
+      "en": "AI responses may be inaccurate.",
+      "tr": "Yapay zeka yanıtları hatalı olabilir."
+    },
+    "scrollDownButtonLabel": {
+      "en": "Scroll down",
+      "tr": "Aşağı kaydır"
+    },
+    "chatWidget.instructions": {
+      "en": "[Generate Agent Instructions]({0}) to onboard AI onto your codebase.",
+      "tr": "Yapay zekayı kod tabanınıza alıştırmak için [Ajan Yönergeleri Oluşturun]({0})."
+    },
+    "codingAgentTitle": {
+      "en": "Delegate to {0}",
+      "tr": "{0} üzerine devret"
+    },
+    "chatDescription": {
+      "en": "Ask about your code",
+      "tr": "Kodunuz hakkında sorun"
+    },
+    "editsTitle": {
+      "en": "Edit in context",
+      "tr": "Bağlamda düzenle"
+    },
+    "agentTitle": {
+      "en": "Build with Agent",
+      "tr": "Ajan ile Oluştur"
+    },
+    "chatWidget.suggestedPrompts.newProject": {
+      "en": "Create Project",
+      "tr": "Proje Oluştur"
+    },
+    "chatWidget.suggestedPrompts.buildWorkspace": {
+      "en": "Build Workspace",
+      "tr": "Çalışma Alanını Derle"
+    },
+    "chatWidget.suggestedPrompts.findConfig": {
+      "en": "Show Config",
+      "tr": "Yapılandırmayı Göster"
+    },
+    "chat.input.placeholder.lockedToAgent": {
+      "en": "Chat with {0}",
+      "tr": "{0} ile sohbet et"
+    }
+  },
+  "vs/workbench/contrib/chat/browser/languageModelToolsConfirmationService": {
+    "runWithoutApproval": {
+      "en": "without approval",
+      "tr": "onay olmadan"
+    },
+    "continueWithoutReviewingResults": {
+      "en": "without reviewing result",
+      "tr": "sonucu incelemeden"
+    },
+    "allowSession": {
+      "en": "Allow in this Session",
+      "tr": "Bu Oturumda İzin Ver"
+    },
+    "allowSessionTooltip": {
+      "en": "Allow this tool to run in this session without confirmation.",
+      "tr": "Bu aracın bu oturumda onay olmadan çalışmasına izin ver."
+    },
+    "allowWorkspace": {
+      "en": "Allow in this Workspace",
+      "tr": "Bu Çalışma Alanında İzin Ver"
+    },
+    "allowWorkspaceTooltip": {
+      "en": "Allow this tool to run in this workspace without confirmation.",
+      "tr": "Bu aracın bu çalışma alanında onay olmadan çalışmasına izin ver."
+    },
+    "allowGlobally": {
+      "en": "Always Allow",
+      "tr": "Her Zaman İzin Ver"
+    },
+    "allowGloballyTooltip": {
+      "en": "Always allow this tool to run without confirmation.",
+      "tr": "Bu aracın her zaman onay olmadan çalışmasına izin ver."
+    },
+    "allowServerSession": {
+      "en": "Allow Tools from {0} in this Session",
+      "tr": "Bu Oturumda {0} Araçlarına İzin Ver"
+    },
+    "allowServerSessionTooltip": {
+      "en": "Allow all tools from this server to run in this session without confirmation.",
+      "tr": "Bu sunucudaki tüm araçların bu oturumda onay olmadan çalışmasına izin ver."
+    },
+    "allowServerWorkspace": {
+      "en": "Allow Tools from {0} in this Workspace",
+      "tr": "Bu Çalışma Alanında {0} Araçlarına İzin Ver"
+    },
+    "allowServerWorkspaceTooltip": {
+      "en": "Allow all tools from this server to run in this workspace without confirmation.",
+      "tr": "Bu sunucudaki tüm araçların bu çalışma alanında onay olmadan çalışmasına izin ver."
+    },
+    "allowServerGlobally": {
+      "en": "Always Allow Tools from {0}",
+      "tr": "{0} Araçlarına Her Zaman İzin Ver"
+    },
+    "allowServerGloballyTooltip": {
+      "en": "Always allow all tools from this server to run without confirmation.",
+      "tr": "Bu sunucudaki tüm araçların her zaman onay olmadan çalışmasına izin ver."
+    },
+    "allowSessionPost": {
+      "en": "Allow Without Review in this Session",
+      "tr": "Bu Oturumda İncelemeden İzin Ver"
+    },
+    "allowSessionPostTooltip": {
+      "en": "Allow results from this tool to be sent without confirmation in this session.",
+      "tr": "Bu araçtan gelen sonuçların bu oturumda onay olmadan gönderilmesine izin ver."
+    },
+    "allowWorkspacePost": {
+      "en": "Allow Without Review in this Workspace",
+      "tr": "Bu Çalışma Alanında İncelemeden İzin Ver"
+    },
+    "allowWorkspacePostTooltip": {
+      "en": "Allow results from this tool to be sent without confirmation in this workspace.",
+      "tr": "Bu araçtan gelen sonuçların bu çalışma alanında onay olmadan gönderilmesine izin ver."
+    },
+    "allowGloballyPost": {
+      "en": "Always Allow Without Review",
+      "tr": "Her Zaman İncelemeden İzin Ver"
+    },
+    "allowGloballyPostTooltip": {
+      "en": "Always allow results from this tool to be sent without confirmation.",
+      "tr": "Bu araçtan gelen sonuçların her zaman onay olmadan gönderilmesine izin ver."
+    },
+    "allowServerSessionPost": {
+      "en": "Allow Tools from {0} Without Review in this Session",
+      "tr": "Bu Oturumda {0} Araçlarına İncelemeden İzin Ver"
+    },
+    "allowServerSessionPostTooltip": {
+      "en": "Allow results from all tools from this server to be sent without confirmation in this session.",
+      "tr": "Bu sunucudaki tüm araçlardan gelen sonuçların bu oturumda onay olmadan gönderilmesine izin ver."
+    },
+    "allowServerWorkspacePost": {
+      "en": "Allow Tools from {0} Without Review in this Workspace",
+      "tr": "Bu Çalışma Alanında {0} Araçlarına İncelemeden İzin Ver"
+    },
+    "allowServerWorkspacePostTooltip": {
+      "en": "Allow results from all tools from this server to be sent without confirmation in this workspace.",
+      "tr": "Bu sunucudaki tüm araçlardan gelen sonuçların bu çalışma alanında onay olmadan gönderilmesine izin ver."
+    },
+    "allowServerGloballyPost": {
+      "en": "Always Allow Tools from {0} Without Review",
+      "tr": "{0} Araçlarına Her Zaman İncelemeden İzin Ver"
+    },
+    "allowServerGloballyPostTooltip": {
+      "en": "Always allow results from all tools from this server to be sent without confirmation.",
+      "tr": "Bu sunucudaki tüm araçlardan gelen sonuçların her zaman onay olmadan gönderilmesine izin ver."
+    },
+    "continueWithoutReviewing": {
+      "en": "Continue without reviewing any tool results",
+      "tr": "Hiçbir araç sonucunu incelemeden devam et"
+    },
+    "runToolsWithoutApproval": {
+      "en": "Run any tool without approval",
+      "tr": "Herhangi bir aracı onay olmadan çalıştır"
+    },
+    "workspaceScope": {
+      "en": "Configure for this workspace only",
+      "tr": "Yalnızca bu çalışma alanı için yapılandır"
+    },
+    "configureSessionToolApprovals": {
+      "en": "Configure session tool approvals",
+      "tr": "Oturum araç onaylarını yapılandır"
+    },
+    "configureWorkspaceToolApprovals": {
+      "en": "Configure workspace tool approvals",
+      "tr": "Çalışma alanı araç onaylarını yapılandır"
+    },
+    "configureGlobalToolApprovals": {
+      "en": "Configure global tool approvals",
+      "tr": "Genel araç onaylarını yapılandır"
+    }
+  }
+}

@@ -1,0 +1,2890 @@
+{
+  "1024856119871541182": {
+    "en": "Expand table",
+    "tr": "Tabloyu genişlet"
+  },
+  "102486051271036529": {
+    "en": "Moved queued message to position $POSITION$ of $TOTAL$",
+    "tr": "Sıraya alınan mesaj $POSITION$ / $TOTAL$ konumuna taşındı"
+  },
+  "1047120091321093217": {
+    "en": "Disabled by your organization",
+    "tr": "Kuruluşunuz tarafından devre dışı bırakıldı"
+  },
+  "1057831303379545183": {
+    "en": "Copy Link",
+    "tr": "Bağlantıyı Kopyala"
+  },
+  "1058822374129378476": {
+    "en": "Couldn't return conversation to Inbox",
+    "tr": "Görüşme Gelen Kutusuna döndürülemedi"
+  },
+  "1059850533014805123": {
+    "en": "Plugins environment: $LOCATION_LABEL$",
+    "tr": "Eklenti ortamı: $LOCATION_LABEL$"
+  },
+  "1065007864334939736": {
+    "en": "Blocked by Organization Policy",
+    "tr": "Kuruluş Politikası Tarafından Engellendi"
+  },
+  "1076015741389933174": {
+    "en": "{COUNT, plural, =1 {Show # more} other {Show # more}}",
+    "tr": "{COUNT, plural, =1 {# tane daha göster} other {# tane daha göster}}"
+  },
+  "108025876014238390": {
+    "en": "Your quota for this model is running low.",
+    "tr": "Bu model için kotanız azalıyor."
+  },
+  "1089584886855424567": {
+    "en": "Try attaching fewer files at once or splitting large folders into smaller uploads.",
+    "tr": "Tek seferde daha az dosya eklemeyi veya büyük klasörleri daha küçük parçalara bölmeyi deneyin."
+  },
+  "1091534948473153918": {
+    "en": "Zoom final result of $APP_NAME$",
+    "tr": "$APP_NAME$ sonucunu yakınlaştır"
+  },
+  "1091808582459164952": {
+    "en": "Authenticated as $USERNAME$",
+    "tr": "$USERNAME$ olarak kimlik doğrulandı"
+  },
+  "1091948724025624869": {
+    "en": "Decline invitation to $NAME$",
+    "tr": "$NAME$ davetini reddet"
+  },
+  "1113296760761138194": {
+    "en": "Hooks run local commands automatically during agent lifecycle events with access to conversation context.",
+    "tr": "Hook'lar, görüşme bağlamına erişerek ajan yaşam döngüsü olayları sırasında yerel komutları otomatik olarak çalıştırır."
+  },
+  "11199938968739294": {
+    "en": "Mode: $MODE$",
+    "tr": "Mod: $MODE$"
+  },
+  "1122027264684991081": {
+    "en": "Open image $IMAGE_INDEX$ of $TOTAL_IMAGES$, $EXTRA_COUNT$ more",
+    "tr": "$IMAGE_INDEX$ / $TOTAL_IMAGES$ görselini aç, $EXTRA_COUNT$ tane daha"
+  },
+  "1146741886776636083": {
+    "en": "$HOURS$h $MINS$m",
+    "tr": "$HOURS$s $MINS$dk"
+  },
+  "1148112995032869269": {
+    "en": "Enable $START_BOLD$\"Allow remote debugging for this browser instance\"$END_BOLD$.",
+    "tr": "$START_BOLD$\"Bu tarayıcı örneği için uzaktan hata ayıklamaya izin ver\"$END_BOLD$ seçeneğini etkinleştirin."
+  },
+  "1163602767758447520": {
+    "en": "Service temporarily unavailable. Please try again.",
+    "tr": "Hizmet geçici olarak kullanılamıyor. Lütfen tekrar deneyin."
+  },
+  "1190329632184314695": {
+    "en": "Marketplace",
+    "tr": "Pazar Yeri"
+  },
+  "1216823704189719192": {
+    "en": "Added plugins are available in new conversations and sync with Antigravity app.",
+    "tr": "Eklenen eklentiler yeni görüşmelerde kullanılabilir ve Antigravity uygulamasıyla eşitlenir."
+  },
+  "1241490214643575375": {
+    "en": "Conversation Link",
+    "tr": "Görüşme Bağlantısı"
+  },
+  "125977859236028028": {
+    "en": "{COUNT, plural, =1 {# item selected} other {# items selected}}",
+    "tr": "{COUNT, plural, =1 {# öğe seçildi} other {# öğe seçildi}}"
+  },
+  "1283110756335512073": {
+    "en": "{COUNT, plural, =1 {# hidden host} other {# hidden hosts}}",
+    "tr": "{COUNT, plural, =1 {# gizli ana bilgisayar} other {# gizli ana bilgisayar}}"
+  },
+  "1299089508594816627": {
+    "en": "Add $START_LINK$your Google AI Studio key$END_LINK$ to use Gemini models at API pricing for chats on this computer.",
+    "tr": "Bu bilgisayardaki sohbetlerde Gemini modellerini API fiyatlandırmasıyla kullanmak için $START_LINK$Google AI Studio anahtarınızı$END_LINK$ ekleyin."
+  },
+  "130350162965418562": {
+    "en": "Default Plugins",
+    "tr": "Varsayılan Eklentiler"
+  },
+  "1309050760669335309": {
+    "en": "Combined attachments can't exceed $MAX_SIZE$ per message.",
+    "tr": "Mesaj başına toplam ek boyutu $MAX_SIZE$ sınırını aşamaz."
+  },
+  "1327072076310375910": {
+    "en": "This will remove it from your MCP configuration.",
+    "tr": "Bu işlem onu MCP yapılandırmanızdan kaldıracaktır."
+  },
+  "1327533646801995037": {
+    "en": "Copied to clipboard",
+    "tr": "Panoya kopyalandı"
+  },
+  "134368007872764797": {
+    "en": "{COUNT, plural, =1 {(# subagent)} other {(# subagents)}}",
+    "tr": "{COUNT, plural, =1 {(# alt ajan)} other {(# alt ajan)}}"
+  },
+  "1347289692798752943": {
+    "en": "Folder is nested too deeply",
+    "tr": "Klasör çok derin iç içe geçmiş"
+  },
+  "1359991993804433265": {
+    "en": "Declining…",
+    "tr": "Reddediliyor…"
+  },
+  "137519353591351063": {
+    "en": "Import",
+    "tr": "İçe Aktar"
+  },
+  "1394873727806856263": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
+  },
+  "1422922948799020993": {
+    "en": "Couldn't open $APP_NAME$",
+    "tr": "$APP_NAME$ açılamadı"
+  },
+  "1427427130429964568": {
+    "en": "Importing…",
+    "tr": "İçe aktarılıyor…"
+  },
+  "1434451420893336125": {
+    "en": "{COUNT, plural, =1 {Show {batchCount} more (# remaining)} other {Show {batchCount} more (# remaining)}}",
+    "tr": "{COUNT, plural, =1 {{batchCount} tane daha göster (# kaldı)} other {{batchCount} tane daha göster (# kaldı)}}"
+  },
+  "1446672448085329189": {
+    "en": "Shared control",
+    "tr": "Paylaşılan kontrol"
+  },
+  "1489052822059835576": {
+    "en": "Waiting",
+    "tr": "Bekliyor"
+  },
+  "1491894571841780695": {
+    "en": "File name must be at most $MAX_CHARACTERS$ characters",
+    "tr": "Dosya adı en fazla $MAX_CHARACTERS$ karakter olmalıdır"
+  },
+  "1496011177203437616": {
+    "en": "File name \"$FILE_NAME$\" is not allowed",
+    "tr": "\"$FILE_NAME$\" dosya adına izin verilmiyor"
+  },
+  "1500324860794402676": {
+    "en": "Telemetry is disabled for enterprise and Google Cloud plans. $PRODUCT_NAME$ does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts).",
+    "tr": "Telemetri, kurumsal ve Google Cloud planları için devre dışı bırakılmıştır. $PRODUCT_NAME$ istemlerinizi, içeriklerinizi veya model yanıtlarınızı toplamaz; ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam eder."
+  },
+  "150906552846226706": {
+    "en": "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).",
+    "tr": "Kimlik bilgileri, ters eğik çizgiler veya \"..\" yol bölümleri içermeyen geçerli bir genel https:// sunucu URL'si girin (örneğin, https://sunucu.ornek.com/mcp)."
+  },
+  "1524530697165284124": {
+    "en": "{COUNT, plural, =1 {The folder \"{FOLDER_NAME}\" exceeds the 1 file upload limit.} other {The folder \"{FOLDER_NAME}\" exceeds the # file upload limit.}}",
+    "tr": "{COUNT, plural, =1 {\"{FOLDER_NAME}\" klasörü 1 dosya yükleme sınırını aşıyor.} other {\"{FOLDER_NAME}\" klasörü # dosya yükleme sınırını aşıyor.}}"
+  },
+  "155162461623755451": {
+    "en": "Add a plugin",
+    "tr": "Eklenti ekle"
+  },
+  "1565562301933202867": {
+    "en": "$APP_NAME$ is no longer open",
+    "tr": "$APP_NAME$ artık açık değil"
+  },
+  "1569144584153279594": {
+    "en": "This environment is unavailable.",
+    "tr": "Bu ortam kullanılamıyor."
+  },
+  "158169297641381102": {
+    "en": "{COUNT, plural, =1 {Exceeded the customization token budget (# tokens) and was excluded from context.} other {Exceeded the customization token budget (# tokens) and was excluded from context.}}",
+    "tr": "{COUNT, plural, =1 {Özelleştirme belirteç bütçesini (# belirteç) aştığı için bağlamdan çıkarıldı.} other {Özelleştirme belirteç bütçesini (# belirteç) aştığı için bağlamdan çıkarıldı.}}"
+  },
+  "1582410084266348724": {
+    "en": "Opened from $PATH$ — edits here update the single shared list.",
+    "tr": "$PATH$ yolundan açıldı — burada yapılan düzenlemeler paylaşılan tek listeyi günceller."
+  },
+  "1583154545250885445": {
+    "en": "<1K users",
+    "tr": "<1B kullanıcı"
+  },
+  "1623256053328999268": {
+    "en": "Session ended",
+    "tr": "Oturum sona erdi"
+  },
+  "1632923550014651500": {
+    "en": "Open image $IMAGE_INDEX$ of $TOTAL_IMAGES$, $ITEM_LABEL$",
+    "tr": "$IMAGE_INDEX$ / $TOTAL_IMAGES$ görselini aç, $ITEM_LABEL$"
+  },
+  "1635808692879220967": {
+    "en": "Loading workspace plugins...",
+    "tr": "Çalışma alanı eklentileri yükleniyor..."
+  },
+  "1658702263756853503": {
+    "en": "To switch accounts, sign out in the $START_LINK$Accounts tab$END_LINK$ and sign in again.",
+    "tr": "Hesap değiştirmek için $START_LINK$Hesaplar sekmesinden$END_LINK$ çıkış yapın ve tekrar oturum açın."
+  },
+  "1726235523041475306": {
+    "en": "Modified in $PROJECT_NAME$",
+    "tr": "$PROJECT_NAME$ içinde değiştirildi"
+  },
+  "1750645763524792283": {
+    "en": "Loading models...",
+    "tr": "Modeller yükleniyor..."
+  },
+  "175930782262022416": {
+    "en": "Reorder: $MESSAGE$",
+    "tr": "Yeniden sırala: $MESSAGE$"
+  },
+  "1773757717182081406": {
+    "en": "High-stakes browser action",
+    "tr": "Yüksek riskli tarayıcı işlemi"
+  },
+  "1774253340517955579": {
+    "en": "{COUNT, plural, =1 {# second} other {# seconds}}",
+    "tr": "{COUNT, plural, =1 {# saniye} other {# saniye}}"
+  },
+  "1783910709431911679": {
+    "en": "Back to Home",
+    "tr": "Ana Sayfaya Dön"
+  },
+  "1799139888332172371": {
+    "en": "$LOCATION_LABEL$ is unavailable.",
+    "tr": "$LOCATION_LABEL$ kullanılamıyor."
+  },
+  "1799816428234833064": {
+    "en": "$HOURS$h",
+    "tr": "$HOURS$s"
+  },
+  "1821234273201890605": {
+    "en": "Models for $MODE$",
+    "tr": "$MODE$ için modeller"
+  },
+  "1902288455012506569": {
+    "en": "No app found for $APP_ID$.",
+    "tr": "$APP_ID$ için uygulama bulunamadı."
+  },
+  "1924974767736662746": {
+    "en": "{COUNT, plural, =1 {Commit # file change} other {Commit # file changes}}",
+    "tr": "{COUNT, plural, =1 {# dosya değişikliğini işle} other {# dosya değişikliğini işle}}"
+  },
+  "1932581768518311010": {
+    "en": "{COUNT, plural, =1 {# lines removed} other {# lines removed}}",
+    "tr": "{COUNT, plural, =1 {# satır kaldırıldı} other {# satır kaldırıldı}}"
+  },
+  "1946202850892228226": {
+    "en": "{COUNT, plural, =1 {# tool enabled} other {# tools enabled}}",
+    "tr": "{COUNT, plural, =1 {# araç etkin} other {# araç etkin}}"
+  },
+  "1946605530073754247": {
+    "en": "Plugins environment: $LOCATION_LABEL$ (Offline)",
+    "tr": "Eklenti ortamı: $LOCATION_LABEL$ (Çevrimdışı)"
+  },
+  "1949322983068143902": {
+    "en": "{COUNT, plural, =1 {… (# line above hidden)} other {… (# lines above hidden)}}",
+    "tr": "{COUNT, plural, =1 {… (yukarıdaki # satır gizlendi)} other {… (yukarıdaki # satır gizlendi)}}"
+  },
+  "1950761571629401188": {
+    "en": "No organization-approved MCP servers are available",
+    "tr": "Kuruluş onaylı kullanılabilir MCP sunucusu yok"
+  },
+  "1954305187066170962": {
+    "en": "Message $SUBAGENT_NAME$",
+    "tr": "$SUBAGENT_NAME$ alt ajanına mesaj gönder"
+  },
+  "195520342163454371": {
+    "en": "Plugins Options",
+    "tr": "Eklenti Seçenekleri"
+  },
+  "2008587767526722962": {
+    "en": "{COUNT, plural, =1 {# tool excluded} other {# tools excluded}}",
+    "tr": "{COUNT, plural, =1 {# araç hariç tutuldu} other {# araç hariç tutuldu}}"
+  },
+  "2012668861023151327": {
+    "en": "{COUNT, plural, =1 {Stop # selected} other {Stop # selected}}",
+    "tr": "{COUNT, plural, =1 {Seçili # öğeyi durdur} other {Seçili # öğeyi durdur}}"
+  },
+  "2020447359152763460": {
+    "en": "{COUNT, plural, =1 {You have a conversation in progress. Updating will interrupt it, and it will automatically resume once the update completes.} other {You have # conversations in progress. Updating will interrupt them, and they will automatically resume once the update completes.}}",
+    "tr": "{COUNT, plural, =1 {Devam eden bir görüşmeniz var. Güncelleme işlemi bunu yarıda kesecek ve güncelleme tamamlandığında otomatik olarak devam edecektir.} other {Devam eden # görüşmeniz var. Güncelleme işlemi bunları yarıda kesecek ve güncelleme tamamlandığında otomatik olarak devam edecektir.}}"
+  },
+  "2058875772315503483": {
+    "en": "{COUNT, plural, =1 {{label}: # tokens} other {{label}: # tokens}}",
+    "tr": "{COUNT, plural, =1 {{label}: # belirteç} other {{label}: # belirteç}}"
+  },
+  "2063179404953572583": {
+    "en": "{COUNT, plural, =1 {# image} other {# images}}",
+    "tr": "{COUNT, plural, =1 {# görsel} other {# görsel}}"
+  },
+  "2065942752399165673": {
+    "en": "Checking availability…",
+    "tr": "Uygunluk kontrol ediliyor…"
+  },
+  "2071125598253538187": {
+    "en": "$MINUTES$m ago",
+    "tr": "$MINUTES$ dk önce"
+  },
+  "210023824950203442": {
+    "en": "Runs before tool calls",
+    "tr": "Araç çağrılarından önce çalışır"
+  },
+  "2116148017768066113": {
+    "en": "{COUNT, plural, =1 {#$START_LABEL$ Attached$END_LABEL$} other {#$START_LABEL$ Attached$END_LABEL$}}",
+    "tr": "{COUNT, plural, =1 {#$START_LABEL$ Eklendi$END_LABEL$} other {#$START_LABEL$ Eklendi$END_LABEL$}}"
+  },
+  "2118410714192196563": {
+    "en": "\"$FILE_NAME$\" exceeds the $MAX_MEGABYTES$ MB file size limit",
+    "tr": "\"$FILE_NAME$\" dosyası $MAX_MEGABYTES$ MB dosya boyutu sınırını aşıyor"
+  },
+  "2123675375566544140": {
+    "en": "Also includes $START_LINK$Global Permissions$END_LINK$ when working in these conversations.",
+    "tr": "Bu görüşmelerde çalışırken $START_LINK$Genel İzinler$END_LINK$ de dahil edilir."
+  },
+  "2133590577386869074": {
+    "en": "Final result",
+    "tr": "Sonuç"
+  },
+  "2146889289189398720": {
+    "en": "Include Jetski default plugins",
+    "tr": "Jetski varsayılan eklentilerini dahil et"
+  },
+  "2152124223342327275": {
+    "en": "{COUNT, plural, =1 {Imported # item into Antigravity.} other {Imported # items into Antigravity.}}",
+    "tr": "{COUNT, plural, =1 {Antigravity'ye # öğe içe aktarıldı.} other {Antigravity'ye # öğe içe aktarıldı.}}"
+  },
+  "2168145359142833715": {
+    "en": "Search plugins...",
+    "tr": "Eklentilerde ara..."
+  },
+  "2187645062876627919": {
+    "en": "Workspace",
+    "tr": "Çalışma Alanı"
+  },
+  "2187674723089693479": {
+    "en": "Choose model",
+    "tr": "Model seç"
+  },
+  "2206955910143710919": {
+    "en": "Topic: $TITLE$",
+    "tr": "Konu: $TITLE$"
+  },
+  "220936068066747336": {
+    "en": "Open in $WORKSPACE$",
+    "tr": "$WORKSPACE$ içinde aç"
+  },
+  "2220354192021922508": {
+    "en": "Moved $AGENT_NAME$ down",
+    "tr": "$AGENT_NAME$ aşağı taşındı"
+  },
+  "2238695415224803063": {
+    "en": "Loading...",
+    "tr": "Yükleniyor..."
+  },
+  "2301569933533560621": {
+    "en": "File name cannot contain control characters",
+    "tr": "Dosya adı kontrol karakterleri içeremez"
+  },
+  "2311404355634704821": {
+    "en": "$DESCRIPTION$, always on.",
+    "tr": "$DESCRIPTION$, her zaman açık."
+  },
+  "236985482941769409": {
+    "en": "{COUNT, plural, =1 {# banked reset available} other {# banked resets available}}",
+    "tr": "{COUNT, plural, =1 {# birikmiş sıfırlama kullanılabilir} other {# birikmiş sıfırlama kullanılabilir}}"
+  },
+  "2408739128531356708": {
+    "en": "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.",
+    "tr": "Büyük klasörleri veya toplu dosyaları Google Drive'a koyun, ardından @drive ile doğrudan referans vermek için Google Drive hesabınızda oturum açın."
+  },
+  "2462344323014611": {
+    "en": "Queued",
+    "tr": "Sırada"
+  },
+  "2463793415124399732": {
+    "en": "MCP servers are unavailable until your organization's policy loads.",
+    "tr": "Kuruluşunuzun politikası yüklenene kadar MCP sunucuları kullanılamaz."
+  },
+  "2468826321570508284": {
+    "en": "Explore other marketplace plugins",
+    "tr": "Diğer pazar yeri eklentilerini keşfet"
+  },
+  "2482638315067615024": {
+    "en": "{COUNT, plural, =1 {1 project invitation} other {# project invitations}}",
+    "tr": "{COUNT, plural, =1 {1 proje daveti} other {# proje daveti}}"
+  },
+  "2538110712960836359": {
+    "en": "Click an element to add it to the chat. Press Esc to cancel.",
+    "tr": "Sohbete eklemek için bir öğeye tıklayın. İptal etmek için Esc tuşuna basın."
+  },
+  "25508412509166845": {
+    "en": "Message subagent",
+    "tr": "Alt ajana mesaj gönder"
+  },
+  "2557190327457863556": {
+    "en": "Workspace",
+    "tr": "Çalışma Alanı"
+  },
+  "2577637422144226699": {
+    "en": "Workspace Agent",
+    "tr": "Çalışma Alanı Ajanı"
+  },
+  "2594822059596514329": {
+    "en": "Skills & MCP",
+    "tr": "Beceriler ve MCP"
+  },
+  "2605943966811355352": {
+    "en": "Reorder",
+    "tr": "Yeniden Sırala"
+  },
+  "2610852219780421475": {
+    "en": "Switch to $DEFAULT_LOCATION_LABEL$",
+    "tr": "$DEFAULT_LOCATION_LABEL$ konumuna geç"
+  },
+  "2614455413164533340": {
+    "en": "Configure workspace-specific permissions, resources, and plugins.",
+    "tr": "Çalışma alanına özel izinleri, kaynakları ve eklentileri yapılandırın."
+  },
+  "2619824214903758383": {
+    "en": "Select environment",
+    "tr": "Ortam seç"
+  },
+  "2632771244962362615": {
+    "en": "Stop",
+    "tr": "Durdur"
+  },
+  "2636617107913353192": {
+    "en": "{COUNT, plural, =1 {# lines added} other {# lines added}}",
+    "tr": "{COUNT, plural, =1 {# satır eklendi} other {# satır eklendi}}"
+  },
+  "2656785593861803943": {
+    "en": "Select ABFS Workspace (Beta)",
+    "tr": "ABFS Çalışma Alanı Seç (Beta)"
+  },
+  "2659604704542683167": {
+    "en": "$START_LEAD$Run$END_LEAD$$AUTH_COMMAND$$START_TRAIL$in a terminal$END_TRAIL$",
+    "tr": "$START_LEAD$Terminalde$END_LEAD$$AUTH_COMMAND$$START_TRAIL$komutunu çalıştırın$END_TRAIL$"
+  },
+  "267054046191535353": {
+    "en": "Open in $WORKSPACE$",
+    "tr": "$WORKSPACE$ içinde aç"
+  },
+  "2674596708398110479": {
+    "en": "Sign in to Google Drive",
+    "tr": "Google Drive'da oturum aç"
+  },
+  "2681586089670817345": {
+    "en": "{COUNT, plural, =1 {# active conversation} other {# active conversations}}",
+    "tr": "{COUNT, plural, =1 {# etkin görüşme} other {# etkin görüşme}}"
+  },
+  "2701481795787716935": {
+    "en": "Mode",
+    "tr": "Mod"
+  },
+  "2758011668564940734": {
+    "en": "Stop side question",
+    "tr": "Yan soruyu durdur"
+  },
+  "2769385247688281799": {
+    "en": "Global",
+    "tr": "Genel"
+  },
+  "2776209746969932106": {
+    "en": "Couldn't load saved credentials: $ERROR_MESSAGE$",
+    "tr": "Kayıtlı kimlik bilgileri yüklenemedi: $ERROR_MESSAGE$"
+  },
+  "2782587353070925035": {
+    "en": "Loading…",
+    "tr": "Yükleniyor…"
+  },
+  "2793648289963043461": {
+    "en": "{COUNT, plural, =1 {# tool enabled} other {# tools enabled}}",
+    "tr": "{COUNT, plural, =1 {# araç etkin} other {# araç etkin}}"
+  },
+  "2822495171078632102": {
+    "en": "Uploading $SKILL_NAME$...",
+    "tr": "$SKILL_NAME$ yükleniyor..."
+  },
+  "2826471069353191036": {
+    "en": "Enter a valid public domain name without wildcards (for example, company.example.com).",
+    "tr": "Joker karakter içermeyen geçerli bir genel alan adı girin (örneğin, sirket.ornek.com)."
+  },
+  "2870601517092998001": {
+    "en": "{COUNT, plural, =1 {Marked # conversation as read} other {Marked # conversations as read}}",
+    "tr": "{COUNT, plural, =1 {# görüşme okundu olarak işaretlendi} other {# görüşme okundu olarak işaretlendi}}"
+  },
+  "2882741458037412249": {
+    "en": "Server URL is too long. Enter a shorter https:// URL.",
+    "tr": "Sunucu URL'si çok uzun. Daha kısa bir https:// URL'si girin."
+  },
+  "2926663458147556218": {
+    "en": "Use Google Drive for large uploads",
+    "tr": "Büyük yüklemeler için Google Drive'ı kullan"
+  },
+  "2932269662931660480": {
+    "en": "Expand final result screenshot",
+    "tr": "Sonuç ekran görüntüsünü genişlet"
+  },
+  "2953317909968352593": {
+    "en": "{COUNT, plural, =1 {1 new team agent} other {# new team agents}}",
+    "tr": "{COUNT, plural, =1 {1 yeni ekip ajanı} other {# yeni ekip ajanı}}"
+  },
+  "2958197414922509847": {
+    "en": "Open in New Tab",
+    "tr": "Yeni Sekmede Aç"
+  },
+  "2958885088260869605": {
+    "en": "$START_HIDDEN$Card $END_HIDDEN$$CURRENT$ of $TOTAL$",
+    "tr": "$START_HIDDEN$Kart $END_HIDDEN$$CURRENT$ / $TOTAL$"
+  },
+  "2963471798555820688": {
+    "en": "Close (Esc)",
+    "tr": "Kapat (Esc)"
+  },
+  "2969638700603913581": {
+    "en": "Basic",
+    "tr": "Temel"
+  },
+  "2972239363672667095": {
+    "en": "Runs when a session ends",
+    "tr": "Bir oturum sona erdiğinde çalışır"
+  },
+  "298050999648328703": {
+    "en": "Setup required",
+    "tr": "Kurulum gerekli"
+  },
+  "2995749675180268697": {
+    "en": "{COUNT, plural, =1 {+# more (Show all)} other {+# more (Show all)}}",
+    "tr": "{COUNT, plural, =1 {+# daha fazla (Tümünü göster)} other {+# daha fazla (Tümünü göster)}}"
+  },
+  "3012688588703232378": {
+    "en": "by Organization",
+    "tr": "Kuruluş tarafından"
+  },
+  "3012716879624327607": {
+    "en": "Accept invitation to $NAME$",
+    "tr": "$NAME$ davetini kabul et"
+  },
+  "3019186895710873614": {
+    "en": "No open threads",
+    "tr": "Açık iş parçacığı yok"
+  },
+  "3030784382097788014": {
+    "en": "Local Chrome",
+    "tr": "Yerel Chrome"
+  },
+  "3031437761753499051": {
+    "en": "Floating chat input",
+    "tr": "Yüzen sohbet girişi"
+  },
+  "3053564250202401579": {
+    "en": "Dismiss",
+    "tr": "Kapat"
+  },
+  "3056449549021828571": {
+    "en": "Command: $TRIGGER_COMMAND$",
+    "tr": "Komut: $TRIGGER_COMMAND$"
+  },
+  "3074942948222110551": {
+    "en": "Hold $SHIFT_KEY$ to add to Agent",
+    "tr": "Ajana eklemek için $SHIFT_KEY$ tuşunu basılı tutun"
+  },
+  "3084535568606816307": {
+    "en": "Kept in the cloud with your account",
+    "tr": "Hesabınızla bulutta saklanır"
+  },
+  "3101384808414724489": {
+    "en": "Use @drive",
+    "tr": "@drive kullan"
+  },
+  "3110787788146198357": {
+    "en": "{COUNT, plural, =1 {# comment} other {# comments}}",
+    "tr": "{COUNT, plural, =1 {# yorum} other {# yorum}}"
+  },
+  "3112354207266497209": {
+    "en": "{COUNT, plural, =1 {Exceeded the rules token budget. Full rule content (# tokens) was replaced with a lightweight file-path pointer in context.} other {Exceeded the rules token budget. Full rule content (# tokens) was replaced with a lightweight file-path pointer in context.}}",
+    "tr": "{COUNT, plural, =1 {Kurallar belirteç bütçesi aşıldı. Tam kural içeriği (# belirteç) bağlamda hafif bir dosya yolu işaretçisi ile değiştirildi.} other {Kurallar belirteç bütçesi aşıldı. Tam kural içeriği (# belirteç) bağlamda hafif bir dosya yolu işaretçisi ile değiştirildi.}}"
+  },
+  "3114580127168798352": {
+    "en": "{COUNT, plural, =1 {# result} other {# results}}",
+    "tr": "{COUNT, plural, =1 {# sonuç} other {# sonuç}}"
+  },
+  "3131679058232344966": {
+    "en": "{COUNT, plural, =1 {Stopping # task} other {Stopping # tasks}}",
+    "tr": "{COUNT, plural, =1 {# görev durduruluyor} other {# görev durduruluyor}}"
+  },
+  "3141627389043093047": {
+    "en": "Open $START_LINK$Google Chrome$END_LINK$",
+    "tr": "$START_LINK$Google Chrome$END_LINK$'u aç"
+  },
+  "3183428308451770292": {
+    "en": "Include Jetski default plugins",
+    "tr": "Jetski varsayılan eklentilerini dahil et"
+  },
+  "3192572613478728085": {
+    "en": "Upload large folders or batches of files to Google Drive, then reference them directly in your prompt with @drive.",
+    "tr": "Büyük klasörleri veya toplu dosyaları Google Drive'a yükleyin, ardından isteminizde @drive ile doğrudan referans verin."
+  },
+  "3199844133664006470": {
+    "en": "{COUNT, plural, =1 {The folder \"{FOLDER_NAME}\" is nested deeper than 1 level.} other {The folder \"{FOLDER_NAME}\" is nested deeper than # levels.}}",
+    "tr": "{COUNT, plural, =1 {\"{FOLDER_NAME}\" klasörü 1 düzeyden daha derin iç içe geçmiş.} other {\"{FOLDER_NAME}\" klasörü # düzeyden daha derin iç içe geçmiş.}}"
+  },
+  "3199888407330094548": {
+    "en": "Server URL must not include query parameters or fragments.",
+    "tr": "Sunucu URL'si sorgu parametreleri veya parçalar (#) içermemelidir."
+  },
+  "3203169740642409670": {
+    "en": "Loading MCP servers...",
+    "tr": "MCP sunucuları yükleniyor..."
+  },
+  "3205601277144714386": {
+    "en": "Also includes $START_LINK$Global Permissions$END_LINK$ when working in this project.",
+    "tr": "Bu projede çalışırken $START_LINK$Genel İzinler$END_LINK$ de dahil edilir."
+  },
+  "3217019794275282021": {
+    "en": "Out of quota",
+    "tr": "Kota doldu"
+  },
+  "3229441464794419785": {
+    "en": "Final result screenshot of $APP_NAME$ — $WINDOW_TITLE$",
+    "tr": "$APP_NAME$ — $WINDOW_TITLE$ sonuç ekran görüntüsü"
+  },
+  "3243046395312326102": {
+    "en": "Plugins",
+    "tr": "Eklentiler"
+  },
+  "326963146129760868": {
+    "en": "Expand threads for $AGENT_NAME$",
+    "tr": "$AGENT_NAME$ iş parçacıklarını genişlet"
+  },
+  "3269803555599855142": {
+    "en": "{COUNT, plural, =1 {(# tokens)} other {(# tokens)}}",
+    "tr": "{COUNT, plural, =1 {(# belirteç)} other {(# belirteç)}}"
+  },
+  "3295888885197146814": {
+    "en": "{COUNT, plural, =0 {Submit comment} =1 {Submit comment} other {Submit comments}}",
+    "tr": "{COUNT, plural, =0 {Yorum gönder} =1 {Yorum gönder} other {Yorumları gönder}}"
+  },
+  "3317812741278142316": {
+    "en": "$START_NOTICE_LINK$Privacy Notice $END_NOTICE_LINK$(excluding product analytics data)",
+    "tr": "$START_NOTICE_LINK$Gizlilik Bildirimi $END_NOTICE_LINK$(ürün analitiği verileri hariç)"
+  },
+  "3331959497639862439": {
+    "en": "Import complete",
+    "tr": "İçe aktarma tamamlandı"
+  },
+  "333436139638497113": {
+    "en": "{COUNT, plural, =1 {# Conflict} other {# Conflicts}}",
+    "tr": "{COUNT, plural, =1 {# Çakışma} other {# Çakışma}}"
+  },
+  "3395451437830452789": {
+    "en": "Server domain is not allowed for this plugin. Allowed domains: $ALLOWED_DOMAINS$.",
+    "tr": "Bu eklenti için sunucu alan adına izin verilmiyor. İzin verilen alan adları: $ALLOWED_DOMAINS$."
+  },
+  "3396722842411525425": {
+    "en": "Copy Link",
+    "tr": "Bağlantıyı Kopyala"
+  },
+  "3398902803065270506": {
+    "en": "{COUNT, plural, =1 {... # lines} other {... # lines}}",
+    "tr": "{COUNT, plural, =1 {... # satır} other {... # satır}}"
+  },
+  "3423906350919764281": {
+    "en": "Enter a public domain name. IP addresses, localhost, and internal hostnames are not supported.",
+    "tr": "Genel bir alan adı girin. IP adresleri, localhost ve dahili ana bilgisayar adları desteklenmez."
+  },
+  "3424694271111938869": {
+    "en": "$DAYS$d",
+    "tr": "$DAYS$g"
+  },
+  "3427593660975975640": {
+    "en": "No MCP servers are currently allowed by your organization.",
+    "tr": "Şu anda kuruluşunuz tarafından izin verilen MCP sunucusu yok."
+  },
+  "3456233292137966841": {
+    "en": "Connection lost. Showing the last loaded version while reconnecting…",
+    "tr": "Bağlantı kesildi. Yeniden bağlanılırken son yüklenen sürüm gösteriliyor…"
+  },
+  "3464800061339086184": {
+    "en": "$START_BOLD$Weekly$END_BOLD$ on $DAY_NAME$ around $TIME$",
+    "tr": "$START_BOLD$Her hafta$END_BOLD$ $DAY_NAME$ günü yaklaşık $TIME$"
+  },
+  "3482272864804512862": {
+    "en": "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.",
+    "tr": "Hook'lar, görüşme bağlamına erişerek ajan yaşam döngüsü olayları sırasında yerel komutları otomatik olarak çalıştırır. Yüklemeden önce komutları inceleyin."
+  },
+  "3529447469407591448": {
+    "en": "{COUNT, plural, =1 {# deletion (-)} other {# deletions (-)}}",
+    "tr": "{COUNT, plural, =1 {# silme (-)} other {# silme (-)}}"
+  },
+  "3532973229571872456": {
+    "en": "Try again",
+    "tr": "Tekrar dene"
+  },
+  "3537873677942168848": {
+    "en": "Your organization's allowlist controls which MCP servers can be installed.",
+    "tr": "Hangi MCP sunucularının yüklenebileceğini kuruluşunuzun izin listesi belirler."
+  },
+  "3572006654127711293": {
+    "en": "Final result screenshot",
+    "tr": "Sonuç ekran görüntüsü"
+  },
+  "3578398389163807654": {
+    "en": "Create ABFS Workspace (Beta)",
+    "tr": "ABFS Çalışma Alanı Oluştur (Beta)"
+  },
+  "3581549609814200387": {
+    "en": "Collapse Plugins",
+    "tr": "Eklentileri Daralt"
+  },
+  "3581997434799708618": {
+    "en": "Loading plugins...",
+    "tr": "Eklentiler yükleniyor..."
+  },
+  "3600662744025501392": {
+    "en": "Too many files to upload",
+    "tr": "Yüklenecek çok fazla dosya var"
+  },
+  "3617306386013008653": {
+    "en": "{COUNT, plural, =1 {Review # comment} other {Review # comments}}",
+    "tr": "{COUNT, plural, =1 {# yorumu incele} other {# yorumu incele}}"
+  },
+  "3623269002592371398": {
+    "en": "Are you sure you want to delete $CREDENTIAL_NAME$?",
+    "tr": "$CREDENTIAL_NAME$ kimlik bilgisini silmek istediğinizden emin misiniz?"
+  },
+  "3642220112642622475": {
+    "en": "{COUNT, plural, =1 {#$START_LABEL$ Comment$END_LABEL$} other {#$START_LABEL$ Comments$END_LABEL$}}",
+    "tr": "{COUNT, plural, =1 {#$START_LABEL$ Yorum$END_LABEL$} other {#$START_LABEL$ Yorum$END_LABEL$}}"
+  },
+  "3642604212148068828": {
+    "en": "Open $APP_NAME$",
+    "tr": "$APP_NAME$ uygulamasını aç"
+  },
+  "3679106260266455364": {
+    "en": "Installed plugins sync with Antigravity remote.",
+    "tr": "Yüklü eklentiler Antigravity uzak sunucusuyla eşitlenir."
+  },
+  "368919614316788271": {
+    "en": "{COUNT, plural, =1 {1 invite} other {# invites}}",
+    "tr": "{COUNT, plural, =1 {1 davet} other {# davet}}"
+  },
+  "3696446301236816416": {
+    "en": "Attackers might be trying to steal your information from $HOST$ (for example, passwords, messages, or credit cards).",
+    "tr": "Saldırganlar $HOST$ üzerinden bilgilerinizi (örneğin şifreler, mesajlar veya kredi kartları) çalmaya çalışıyor olabilir."
+  },
+  "3728550692173330786": {
+    "en": "This project was created for the $AUTOMATION_NAME$ automation.",
+    "tr": "Bu proje $AUTOMATION_NAME$ otomasyonu için oluşturuldu."
+  },
+  "373784612147030733": {
+    "en": "Gemini platform API",
+    "tr": "Gemini platform API'si"
+  },
+  "3755944629760529480": {
+    "en": "Hook commands could not be loaded for preview.",
+    "tr": "Hook komutları önizleme için yüklenemedi."
+  },
+  "3778327310377970218": {
+    "en": "$BADGE$, review agent invitations",
+    "tr": "$BADGE$, ajan davetlerini incele"
+  },
+  "3794599702679093386": {
+    "en": "Blocked or slow to embed. Open it in $WORKSPACE$ instead.",
+    "tr": "Gömme engellendi veya yavaş. Bunun yerine $WORKSPACE$ içinde açın."
+  },
+  "3800413505092585357": {
+    "en": "Add MCP server",
+    "tr": "MCP sunucusu ekle"
+  },
+  "3801948519340837677": {
+    "en": "{COUNT, plural, =1 {Preparing tool calls (#)} other {Preparing tool calls (#)}}",
+    "tr": "{COUNT, plural, =1 {Araç çağrıları hazırlanıyor (#)} other {Araç çağrıları hazırlanıyor (#)}}"
+  },
+  "3809183036260214306": {
+    "en": "{COUNT, plural, =1 {Added 1 team agent to sidebar} other {Added # team agents to sidebar}}",
+    "tr": "{COUNT, plural, =1 {Kenar çubuğuna 1 ekip ajanı eklendi} other {Kenar çubuğuna # ekip ajanı eklendi}}"
+  },
+  "3824860817085134337": {
+    "en": "{COUNT, plural, =1 {# task running} other {# tasks running}}",
+    "tr": "{COUNT, plural, =1 {# görev çalışıyor} other {# görev çalışıyor}}"
+  },
+  "3833589599822799692": {
+    "en": "Failed to resolve conversation",
+    "tr": "Görüşme çözümlenemedi"
+  },
+  "3835952401332249081": {
+    "en": "$TITLE$ blocked by organization policy",
+    "tr": "$TITLE$ kuruluş politikası tarafından engellendi"
+  },
+  "3837374997212925921": {
+    "en": "Thinking effort for $MODEL$",
+    "tr": "$MODEL$ için düşünme çabası"
+  },
+  "3859164352847378398": {
+    "en": "Refresh plan and quota",
+    "tr": "Planı ve kotayı yenile"
+  },
+  "3881665400264399410": {
+    "en": "Reload",
+    "tr": "Yeniden Yükle"
+  },
+  "3895964951944857695": {
+    "en": "Could not load the app view. Try again.",
+    "tr": "Uygulama görünümü yüklenemedi. Tekrar deneyin."
+  },
+  "3907499297251464503": {
+    "en": "Show less",
+    "tr": "Daha az göster"
+  },
+  "3926510208208597689": {
+    "en": "Usage past limits draws from prepaid AI credits.",
+    "tr": "Sınırları aşan kullanım ön ödemeli Yapay Zeka kredilerinden düşülür."
+  },
+  "3936552624393593715": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
+  },
+  "3957343923477379320": {
+    "en": "Couldn't snooze conversation",
+    "tr": "Görüşme ertelenemedi"
+  },
+  "3960212397373441624": {
+    "en": "$START_LINK$Learn more$END_LINK$.",
+    "tr": "$START_LINK$Daha fazla bilgi$END_LINK$."
+  },
+  "3973112358755951907": {
+    "en": "AI Credits are used when you've exceeded your model quota. Keep track of your current AI Credits in the $START_LINK$Models Tab$END_LINK$.",
+    "tr": "Model kotanızı aştığınızda Yapay Zeka Kredileri kullanılır. Mevcut Yapay Zeka Kredilerinizi $START_LINK$Modeller Sekmesinden$END_LINK$ takip edebilirsiniz."
+  },
+  "3976852768028280221": {
+    "en": "Arguments",
+    "tr": "Bağımsız Değişkenler"
+  },
+  "4014190527940817765": {
+    "en": "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links",
+    "tr": "@drive: ile dosya aramak veya Drive bağlantıları yapıştırmak için Eklentiler'den Google Drive eklentisini yükleyin veya etkinleştirin"
+  },
+  "4015780547729769198": {
+    "en": "Open and control tabs from your own Chrome with your sign-ins, security key, and Split View.",
+    "tr": "Oturumlarınız, güvenlik anahtarınız ve Bölünmüş Görünüm ile kendi Chrome'unuzdaki sekmeleri açın ve kontrol edin."
+  },
+  "4017027107572436279": {
+    "en": "Plugins views",
+    "tr": "Eklenti görünümleri"
+  },
+  "4025804987940422868": {
+    "en": "Unable to load sandboxed HTML preview.",
+    "tr": "Korumalı alan HTML önizlemesi yüklenemiyor."
+  },
+  "4029537110953254847": {
+    "en": "Runs when a session starts",
+    "tr": "Bir oturum başladığında çalışır"
+  },
+  "4088876613410939767": {
+    "en": "{COUNT, plural, =1 {Stop # item?} other {Stop # items?}}",
+    "tr": "{COUNT, plural, =1 {# öğe durdurulsun mu?} other {# öğe durdurulsun mu?}}"
+  },
+  "4094951651927688407": {
+    "en": "We couldn't load your available plans. Please try again.",
+    "tr": "Kullanılabilir planlarınız yüklenemedi. Lütfen tekrar deneyin."
+  },
+  "4098906319850325789": {
+    "en": "Signed in with Google",
+    "tr": "Google ile oturum açıldı"
+  },
+  "4106232451526250799": {
+    "en": "Expand Plugins",
+    "tr": "Eklentileri Genişlet"
+  },
+  "4108662626561140004": {
+    "en": "Failed to decline invitation.",
+    "tr": "Davet reddedilemedi."
+  },
+  "4124611332375310254": {
+    "en": "{COUNT, plural, =1 {{formattedCount} user} other {{formattedCount} users}}",
+    "tr": "{COUNT, plural, =1 {{formattedCount} kullanıcı} other {{formattedCount} kullanıcı}}"
+  },
+  "4155443646538175866": {
+    "en": "Move Down",
+    "tr": "Aşağı Taşı"
+  },
+  "41689545867115845": {
+    "en": "Move Up",
+    "tr": "Yukarı Taşı"
+  },
+  "418382463807151834": {
+    "en": "{COUNT, plural, =1 {# text resource} other {# text resources}}",
+    "tr": "{COUNT, plural, =1 {# metin kaynağı} other {# metin kaynağı}}"
+  },
+  "4232826659189682995": {
+    "en": "{COUNT, plural, =1 {# rows} other {# rows}}",
+    "tr": "{COUNT, plural, =1 {# satır} other {# satır}}"
+  },
+  "4246951885134521513": {
+    "en": "Fewer than 1,000 users",
+    "tr": "1.000'den az kullanıcı"
+  },
+  "424943545922336388": {
+    "en": "Plugins · $LOCATION_LABEL$",
+    "tr": "Eklentiler · $LOCATION_LABEL$"
+  },
+  "4250766986602282554": {
+    "en": "You can close this tab and return to your IDE.",
+    "tr": "Bu sekmeyi kapatıp IDE'nize dönebilirsiniz."
+  },
+  "4260625929066393250": {
+    "en": "$DESCRIPTION$ in $PROJECT_NAME$, always on.",
+    "tr": "$PROJECT_NAME$ içinde $DESCRIPTION$, her zaman açık."
+  },
+  "4267197454474634547": {
+    "en": "Runs $SCHEDULE$ with $MODEL_NAME$ on this computer, $START_CONVERSATION$in the same conversation$END_CONVERSATION$.",
+    "tr": "Bu bilgisayarda $MODEL_NAME$ ile $SCHEDULE$ çalışır, $START_CONVERSATION$aynı görüşmede$END_CONVERSATION$."
+  },
+  "4270707846981185281": {
+    "en": "{COUNT, plural, =1 {{used} / # tokens ({percentage}%)} other {{used} / # tokens ({percentage}%)}}",
+    "tr": "{COUNT, plural, =1 {{used} / # belirteç (%{percentage})} other {{used} / # belirteç (%{percentage})}}"
+  },
+  "427071080515867999": {
+    "en": "Task completed in $APP_NAME$",
+    "tr": "Görev $APP_NAME$ içinde tamamlandı"
+  },
+  "4288834064861924677": {
+    "en": "Choose model for $MODE$",
+    "tr": "$MODE$ için model seç"
+  },
+  "4308103272218863032": {
+    "en": "Image and media attachments are not supported with /btw in remote conversations",
+    "tr": "Uzak görüşmelerde /btw ile görsel ve medya ekleri desteklenmez"
+  },
+  "431086508292601536": {
+    "en": "Try Knowledge Work",
+    "tr": "Knowledge Work'ü Dene"
+  },
+  "4325608764243678852": {
+    "en": "Available in a moment",
+    "tr": "Birazdan kullanılabilir"
+  },
+  "4355131374256123661": {
+    "en": "$START_BOLD$Daily$END_BOLD$ around $TIME$",
+    "tr": "$START_BOLD$Her gün$END_BOLD$ yaklaşık $TIME$"
+  },
+  "4355869401672890431": {
+    "en": "Avoid uploading highly sensitive data and verify actions taken by your agent. Make sure you have the $START_RIGHTS_LINK$necessary rights$END_RIGHTS_LINK$ to any content or files that you upload, including content of minors. Don't generate content that infringes on others' rights, including content that deceives, harasses, or harms. When using Antigravity, you must comply with Google's $START_POLICY_LINK$Prohibited Use Policy$END_POLICY_LINK$. Your use is subject to the $START_TERMS_LINK$Google Antigravity Terms of Service$END_TERMS_LINK$ and $START_PRIVACY_LINK$Google Privacy Policy$END_PRIVACY_LINK$.",
+    "tr": "Çok hassas veriler yüklemekten kaçının ve ajanınızın yaptığı işlemleri doğrulayın. Reşit olmayan kişilere ait içerikler dahil yüklediğiniz tüm içerik veya dosyalar için $START_RIGHTS_LINK$gerekli haklara$END_RIGHTS_LINK$ sahip olduğunuzdan emin olun. Aldatıcı, taciz edici veya zarar verici içerikler dahil başkalarının haklarını ihlal eden içerikler üretmeyin. Antigravity'yi kullanırken Google'ın $START_POLICY_LINK$Yasaklanan Kullanım Politikası$END_POLICY_LINK$na uymalısınız. Kullanımınız $START_TERMS_LINK$Google Antigravity Hizmet Şartları$END_TERMS_LINK$ ve $START_PRIVACY_LINK$Google Gizlilik Politikası$END_PRIVACY_LINK$na tabidir."
+  },
+  "436240588038119089": {
+    "en": "Set up Google Drive",
+    "tr": "Google Drive'ı kur"
+  },
+  "4375723377614625392": {
+    "en": "Project Agent",
+    "tr": "Proje Ajanı"
+  },
+  "4379445954808104120": {
+    "en": "Got it",
+    "tr": "Anladım"
+  },
+  "4379624934599857983": {
+    "en": "{COUNT, plural, =1 {# plugin} other {# plugins}}",
+    "tr": "{COUNT, plural, =1 {# eklenti} other {# eklenti}}"
+  },
+  "4409008099026855897": {
+    "en": "A personal skill named $SKILL_NAME$ already exists. Replace it with the selected folder?",
+    "tr": "$SKILL_NAME$ adlı kişisel bir beceri zaten var. Seçilen klasörle değiştirilsin mi?"
+  },
+  "4416868956079669750": {
+    "en": "Context window indicator",
+    "tr": "Bağlam penceresi göstergesi"
+  },
+  "4420005621552326134": {
+    "en": "Attackers might be trying to steal your information from $START_SITE$this site$END_SITE$ (for example, passwords, messages, or credit cards).",
+    "tr": "Saldırganlar $START_SITE$bu siteden$END_SITE$ bilgilerinizi (örneğin şifreler, mesajlar veya kredi kartları) çalmaya çalışıyor olabilir."
+  },
+  "4444417941943065297": {
+    "en": "$START_LABEL$Forked from$END_LABEL$$START_PARENT$Deleted conversation$END_PARENT$",
+    "tr": "$START_LABEL$Çatallanan kaynak:$END_LABEL$$START_PARENT$Silinmiş görüşme$END_PARENT$"
+  },
+  "4448820531435423587": {
+    "en": "Add",
+    "tr": "Ekle"
+  },
+  "4456420591394964048": {
+    "en": "Just now",
+    "tr": "Az önce"
+  },
+  "44848041783932997": {
+    "en": "Plugins are disabled by your organization. Built-in plugins remain active.",
+    "tr": "Eklentiler kuruluşunuz tarafından devre dışı bırakıldı. Yerleşik eklentiler etkin kalır."
+  },
+  "4509573724920955047": {
+    "en": "Default Plugins",
+    "tr": "Varsayılan Eklentiler"
+  },
+  "4511144384788204957": {
+    "en": "Plugins are unavailable until your organization's policy loads.",
+    "tr": "Kuruluşunuzun politikası yüklenene kadar eklentiler kullanılamaz."
+  },
+  "4520684328382721768": {
+    "en": "Previous completed app",
+    "tr": "Önceki tamamlanan uygulama"
+  },
+  "4525753890996324609": {
+    "en": "{COUNT, plural, =1 {# rule item from selected apps} other {# rule items from selected apps}}",
+    "tr": "{COUNT, plural, =1 {seçili uygulamalardan # kural öğesi} other {seçili uygulamalardan # kural öğesi}}"
+  },
+  "4558428287863503458": {
+    "en": "Environment",
+    "tr": "Ortam"
+  },
+  "4558630941359688668": {
+    "en": "{COUNT, plural, =1 {Deleted # recording ({size})} other {Deleted # recordings ({size})}}",
+    "tr": "{COUNT, plural, =1 {# kayıt silindi ({size})} other {# kayıt silindi ({size})}}"
+  },
+  "4579742370223140218": {
+    "en": "Couldn't resolve conversation",
+    "tr": "Görüşme çözümlenemedi"
+  },
+  "458000413715467245": {
+    "en": "A bash script run in your cloud environment after cloning repositories.",
+    "tr": "Depolar klonlandıktan sonra bulut ortamınızda çalıştırılan bir bash betiği."
+  },
+  "4580106963128844994": {
+    "en": "Reconnect this machine to view or manage its plugins, skills, and servers.",
+    "tr": "Eklentilerini, becerilerini ve sunucularını görüntülemek veya yönetmek için bu makineyi yeniden bağlayın."
+  },
+  "4583003195953747157": {
+    "en": "Import more",
+    "tr": "Daha fazla içe aktar"
+  },
+  "4602255864121999141": {
+    "en": "Starting $TASK_TITLE$",
+    "tr": "$TASK_TITLE$ başlatılıyor"
+  },
+  "460504048456691654": {
+    "en": "Offline",
+    "tr": "Çevrimdışı"
+  },
+  "4622801467395316426": {
+    "en": "Choose plugins environment",
+    "tr": "Eklenti ortamını seç"
+  },
+  "4647701045091369649": {
+    "en": "{COUNT, plural, =1 {1 result} other {# results}}",
+    "tr": "{COUNT, plural, =1 {1 sonuç} other {# sonuç}}"
+  },
+  "4659699926792043427": {
+    "en": "{COUNT, plural, =1 {{ROOT} · # item ready to import} other {{ROOT} · # items ready to import}}",
+    "tr": "{COUNT, plural, =1 {{ROOT} · # öğe içe aktarılmaya hazır} other {{ROOT} · # öğe içe aktarılmaya hazır}}"
+  },
+  "4695208654187134630": {
+    "en": "Forward $SECONDS$s",
+    "tr": "$SECONDS$ sn ileri"
+  },
+  "4703038249449909408": {
+    "en": "No plugins match your search.",
+    "tr": "Aramanızla eşleşen eklenti yok."
+  },
+  "4713648284635072272": {
+    "en": "Project General",
+    "tr": "Proje Genel"
+  },
+  "4732405931767580926": {
+    "en": "{COUNT, plural, =1 {Show # more subagent} other {Show # more subagents}}",
+    "tr": "{COUNT, plural, =1 {# alt ajan daha göster} other {# alt ajan daha göster}}"
+  },
+  "474165553395520367": {
+    "en": "Expand final result screenshot of $APP_NAME$",
+    "tr": "$APP_NAME$ sonuç ekran görüntüsünü genişlet"
+  },
+  "4755722644375952154": {
+    "en": "Started $TASK_TITLE$",
+    "tr": "$TASK_TITLE$ başlatıldı"
+  },
+  "4802401244519994052": {
+    "en": "{COUNT, plural, =1 {# tool disabled} other {# tools disabled}}",
+    "tr": "{COUNT, plural, =1 {# araç devre dışı} other {# araç devre dışı}}"
+  },
+  "4830700341211271667": {
+    "en": "Found $APPS$ on this computer.",
+    "tr": "Bu bilgisayarda $APPS$ bulundu."
+  },
+  "4839995910515052722": {
+    "en": "Are you sure you want to delete the workspace $PROJECT_NAME$?",
+    "tr": "$PROJECT_NAME$ çalışma alanını silmek istediğinizden emin misiniz?"
+  },
+  "4852550530413728449": {
+    "en": "$ACTIVE_PHRASE$ and $ARCHIVED_PHRASE$",
+    "tr": "$ACTIVE_PHRASE$ ve $ARCHIVED_PHRASE$"
+  },
+  "4853324833179310810": {
+    "en": "Commit $SHA$",
+    "tr": "İşleme $SHA$"
+  },
+  "4878874720164400729": {
+    "en": "{COUNT, plural, =0 {This will restore your $COVERAGE$ back to 100% using your banked reset ($RESET_NAME$). You will have $START_REMAINING$no banked resets$END_REMAINING$ remaining afterwards.} =1 {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$). You will have $START_REMAINING$# banked reset$END_REMAINING$ remaining afterwards.} other {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$). You will have $START_REMAINING$# banked resets$END_REMAINING$ remaining afterwards.}}",
+    "tr": "{COUNT, plural, =0 {Bu işlem birikmiş sıfırlamanızı ($RESET_NAME$) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$hiç birikmiş sıfırlamanız kalmayacak$END_REMAINING$.} =1 {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.} other {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.}}"
+  },
+  "488908671669958854": {
+    "en": "Signed in as $ACCOUNT_PICKER$. To add another account, go to the $START_LINK$Accounts tab$END_LINK$.",
+    "tr": "$ACCOUNT_PICKER$ olarak oturum açıldı. Başka bir hesap eklemek için $START_LINK$Hesaplar sekmesine$END_LINK$ gidin."
+  },
+  "4890039279885041082": {
+    "en": "Signed in on this computer",
+    "tr": "Bu bilgisayarda oturum açıldı"
+  },
+  "489497552211941712": {
+    "en": "Couldn’t read that element. Try again.",
+    "tr": "Bu öğe okunamadı. Tekrar deneyin."
+  },
+  "4952057905351270944": {
+    "en": "{COUNT, plural, =1 {This deletes # call recording ({size}) from your machine. You can't undo this.} other {This deletes # call recordings ({size}) from your machine. You can't undo this.}}",
+    "tr": "{COUNT, plural, =1 {Bu işlem makinenizden # arama kaydını ({size}) siler. Bu işlem geri alınamaz.} other {Bu işlem makinenizden # arama kaydını ({size}) siler. Bu işlem geri alınamaz.}}"
+  },
+  "4954995526837242520": {
+    "en": "You are now on $PLAN_NAME$",
+    "tr": "Artık $PLAN_NAME$ planındasınız"
+  },
+  "4959622827208379793": {
+    "en": "{COUNT, plural, =1 {Show # more} other {Show # more}}",
+    "tr": "{COUNT, plural, =1 {# tane daha göster} other {# tane daha göster}}"
+  },
+  "4964195496644073600": {
+    "en": "Show a floating input bar at the bottom when the side panel is maximized.",
+    "tr": "Yan panel ekranı kapladığında altta yüzen bir giriş çubuğu göster."
+  },
+  "4975588754050140217": {
+    "en": "Are you sure you want to delete $SERVER_NAME$?",
+    "tr": "$SERVER_NAME$ sunucusunu silmek istediğinizden emin misiniz?"
+  },
+  "4981846437959578158": {
+    "en": "Unable to read \"$FILE_NAME$\"",
+    "tr": "\"$FILE_NAME$\" okunamıyor"
+  },
+  "4984934875920254937": {
+    "en": "You have $RESET_NAME$ — use it now to restore 100%.",
+    "tr": "$RESET_NAME$ hakkınız var — %100'e geri yüklemek için şimdi kullanın."
+  },
+  "4985720376052097348": {
+    "en": "{COUNT, plural, =1 {You can attach up to 1 file per message.} other {You can attach up to # files per message.}}",
+    "tr": "{COUNT, plural, =1 {Mesaj başına en fazla 1 dosya ekleyebilirsiniz.} other {Mesaj başına en fazla # dosya ekleyebilirsiniz.}}"
+  },
+  "5027546177721226840": {
+    "en": "{COUNT, plural, =1 {Show # more} other {Show # more}}",
+    "tr": "{COUNT, plural, =1 {# tane daha göster} other {# tane daha göster}}"
+  },
+  "5051397220890870685": {
+    "en": "Hide all",
+    "tr": "Tümünü gizle"
+  },
+  "5066800439851907757": {
+    "en": "Runs before every agent turn",
+    "tr": "Her ajan turundan önce çalışır"
+  },
+  "5075810377863437494": {
+    "en": "Runs on every user prompt",
+    "tr": "Her kullanıcı isteminde çalışır"
+  },
+  "5085297516012792274": {
+    "en": "Joining…",
+    "tr": "Katılınıyor…"
+  },
+  "5149338840949550357": {
+    "en": "Failed to toggle plugin. Please try again.",
+    "tr": "Eklenti durumu değiştirilemedi. Lütfen tekrar deneyin."
+  },
+  "5224348848572879535": {
+    "en": "{COUNT, plural, =1 {Hidden 1 team agent from sidebar} other {Hidden # team agents from sidebar}}",
+    "tr": "{COUNT, plural, =1 {1 ekip ajanı kenar çubuğundan gizlendi} other {# ekip ajanı kenar çubuğundan gizlendi}}"
+  },
+  "5245060194236092715": {
+    "en": "Expanded table",
+    "tr": "Genişletilmiş tablo"
+  },
+  "5277403319418501719": {
+    "en": "Upload exceeds size limit",
+    "tr": "Yükleme boyut sınırını aşıyor"
+  },
+  "5284339772016481745": {
+    "en": "{COUNT, plural, =1 {# recent local session from the last 30 days} other {# recent local sessions from the last 30 days}}",
+    "tr": "{COUNT, plural, =1 {son 30 gündeki # yerel oturum} other {son 30 gündeki # yerel oturum}}"
+  },
+  "5285543644685795991": {
+    "en": "Exit split",
+    "tr": "Bölünmüş görünümden çık"
+  },
+  "5285858872404505116": {
+    "en": "Telemetry is disabled for enterprise and Google Cloud plans.",
+    "tr": "Telemetri, kurumsal ve Google Cloud planları için devre dışı bırakılmıştır."
+  },
+  "5312406941737484648": {
+    "en": "{COUNT, plural, =1 {{visibleCount} / # rows} other {{visibleCount} / # rows}}",
+    "tr": "{COUNT, plural, =1 {{visibleCount} / # satır} other {{visibleCount} / # satır}}"
+  },
+  "5329413766486850039": {
+    "en": "Workspace General",
+    "tr": "Çalışma Alanı Genel"
+  },
+  "534700312749651930": {
+    "en": "Import to Antigravity",
+    "tr": "Antigravity'ye İçe Aktar"
+  },
+  "5352279500133179656": {
+    "en": "Accept an invitation to add the project to your sidebar.",
+    "tr": "Projeyi kenar çubuğunuza eklemek için daveti kabul edin."
+  },
+  "5379519953568221615": {
+    "en": "Blocked",
+    "tr": "Engellendi"
+  },
+  "5389619774211463429": {
+    "en": "{COUNT, plural, =0 {This will restore your $COVERAGE$ back to 100% using your banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$no banked resets$END_REMAINING$ remaining afterwards.} =1 {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$# banked reset$END_REMAINING$ remaining afterwards.} other {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$# banked resets$END_REMAINING$ remaining afterwards.}}",
+    "tr": "{COUNT, plural, =0 {Bu işlem birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$hiç birikmiş sıfırlamanız kalmayacak$END_REMAINING$.} =1 {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.} other {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.}}"
+  },
+  "541761274304816889": {
+    "en": "Failed to reorder queued messages",
+    "tr": "Sıraya alınan mesajlar yeniden sıralanamadı"
+  },
+  "5452207740199802063": {
+    "en": "No models available",
+    "tr": "Kullanılabilir model yok"
+  },
+  "545760991558910162": {
+    "en": "Managed by plugin $PLUGIN_NAME$",
+    "tr": "$PLUGIN_NAME$ eklentisi tarafından yönetiliyor"
+  },
+  "5468299295659500904": {
+    "en": "Available on your next message",
+    "tr": "Bir sonraki mesajınızda kullanılabilir"
+  },
+  "5487255244562776775": {
+    "en": "\"$FILE_NAME$\" must be a valid UTF-8 text file",
+    "tr": "\"$FILE_NAME$\" geçerli bir UTF-8 metin dosyası olmalıdır"
+  },
+  "5489795019106563383": {
+    "en": "Show how full the context window is next to the send button. Click it for a breakdown.",
+    "tr": "Gönder düğmesinin yanında bağlam penceresinin ne kadar dolu olduğunu göster. Döküm için tıklayın."
+  },
+  "551627107821637261": {
+    "en": "Sign in to an app once and your agent can use it on any device. Newly connected apps are available on your next message. Open an app to see the account it uses or to disconnect it.",
+    "tr": "Bir uygulamada bir kez oturum açtığınızda ajanınız onu herhangi bir cihazda kullanabilir. Yeni bağlanan uygulamalar bir sonraki mesajınızda kullanılabilir. Kullandığı hesabı görmek veya bağlantısını kesmek için bir uygulamayı açın."
+  },
+  "553008981393991471": {
+    "en": "Learn more about $PRESET_NAME$",
+    "tr": "$PRESET_NAME$ hakkında daha fazla bilgi"
+  },
+  "5541829953407873583": {
+    "en": "Open in $WORKSPACE$",
+    "tr": "$WORKSPACE$ içinde aç"
+  },
+  "5558991397762119335": {
+    "en": "This project was created for an automation.",
+    "tr": "Bu proje bir otomasyon için oluşturuldu."
+  },
+  "5563929514117613236": {
+    "en": "Learn more",
+    "tr": "Daha fazla bilgi"
+  },
+  "559517386420690998": {
+    "en": "Plugins",
+    "tr": "Eklentiler"
+  },
+  "5619422618822686117": {
+    "en": "Resets in $DURATION$",
+    "tr": "$DURATION$ içinde sıfırlanır"
+  },
+  "5620619508136986070": {
+    "en": "$PERCENT$ left",
+    "tr": "%$PERCENT$ kaldı"
+  },
+  "5629213265963296877": {
+    "en": "Plugins",
+    "tr": "Eklentiler"
+  },
+  "5641054170063358427": {
+    "en": "Runs $SCHEDULE$ in $PROJECT_NAME$ with $MODEL_NAME$ on this computer, $START_CONVERSATION$in the same conversation$END_CONVERSATION$.",
+    "tr": "Bu bilgisayarda $PROJECT_NAME$ içinde $MODEL_NAME$ ile $SCHEDULE$ çalışır, $START_CONVERSATION$aynı görüşmede$END_CONVERSATION$."
+  },
+  "5655212247959410571": {
+    "en": "Runs after every agent turn",
+    "tr": "Her ajan turundan sonra çalışır"
+  },
+  "5694643023493905321": {
+    "en": "$DAYS$d $HOURS$h",
+    "tr": "$DAYS$g $HOURS$s"
+  },
+  "5696981899281314975": {
+    "en": "None",
+    "tr": "Yok"
+  },
+  "5697322397826096638": {
+    "en": "Refresh plan and quota",
+    "tr": "Planı ve kotayı yenile"
+  },
+  "5747836345720356157": {
+    "en": "Joined $NAME$",
+    "tr": "$NAME$ çalışma alanına katılındı"
+  },
+  "5770936348168749999": {
+    "en": "Your quota for this model has been reached.",
+    "tr": "Bu model için kotanıza ulaşıldı."
+  },
+  "5771138815027550059": {
+    "en": "Pay-as-you-go enabled.",
+    "tr": "Kullandıkça öde etkin."
+  },
+  "5780424091372728180": {
+    "en": "$PRODUCT_NAME$ does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "tr": "$PRODUCT_NAME$ istemlerinizi, içeriklerinizi veya model yanıtlarınızı toplamaz; ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam eder."
+  },
+  "5832514782345399195": {
+    "en": "Next completed app",
+    "tr": "Sonraki tamamlanan uygulama"
+  },
+  "5846854024986375045": {
+    "en": "Settings - $SCREEN_NAME$",
+    "tr": "Ayarlar - $SCREEN_NAME$"
+  },
+  "5856477754280974249": {
+    "en": "{COUNT, plural, =1 {Plan, {doneCount} of {totalCount} steps done} other {Plan, {doneCount} of {totalCount} steps done}}",
+    "tr": "{COUNT, plural, =1 {Plan, {totalCount} adımdan {doneCount} tanesi tamamlandı} other {Plan, {totalCount} adımdan {doneCount} tanesi tamamlandı}}"
+  },
+  "5864180166509055533": {
+    "en": "Exit side-by-side mode and restore layout",
+    "tr": "Yan yana moddan çık ve düzeni geri yükle"
+  },
+  "5872462425914188566": {
+    "en": "Yes",
+    "tr": "Evet"
+  },
+  "5883988248753959237": {
+    "en": "When enabled, the agent will include default plugins, including default skills.",
+    "tr": "Etkinleştirildiğinde ajan, varsayılan beceriler dahil varsayılan eklentileri içerir."
+  },
+  "5925255589771149812": {
+    "en": "Failed to accept invitation.",
+    "tr": "Davet kabul edilemedi."
+  },
+  "592897093773967916": {
+    "en": "Tools: $TOOLS$",
+    "tr": "Araçlar: $TOOLS$"
+  },
+  "5958393749918105440": {
+    "en": "By using this app, you agree to its $START_LINK$Terms of Service$END_LINK$",
+    "tr": "Bu uygulamayı kullanarak $START_LINK$Hizmet Şartları$END_LINK$nı kabul etmiş olursunuz"
+  },
+  "5977198312537370411": {
+    "en": "Details",
+    "tr": "Ayrıntılar"
+  },
+  "5984667376389210026": {
+    "en": "Scan again",
+    "tr": "Tekrar tara"
+  },
+  "6030635908074735915": {
+    "en": "{COUNT, plural, =1 {All # will be revoked. The plugin will ask before doing this again.} other {All # will be revoked. The plugin will ask before doing this again.}}",
+    "tr": "{COUNT, plural, =1 {# izinlerin tümü iptal edilecek. Eklenti bunu tekrar yapmadan önce soracaktır.} other {# izinlerin tümü iptal edilecek. Eklenti bunu tekrar yapmadan önce soracaktır.}}"
+  },
+  "6033352275851010066": {
+    "en": "Hold $SHIFT_KEY$ to upload",
+    "tr": "Yüklemek için $SHIFT_KEY$ tuşunu basılı tutun"
+  },
+  "6050946970668446208": {
+    "en": "Inspect live bindings or record custom key chords filtered to $COMMAND_PREFIX$ commands.",
+    "tr": "$COMMAND_PREFIX$ komutlarına göre filtrelenmiş canlı kısayolları inceleyin veya özel tuş kombinasyonları kaydedin."
+  },
+  "6053673125119051499": {
+    "en": "This means $PRODUCT_NAME$ does not collect any of your prompts, content, or model responses, but will still collect general usage patterns (e.g., feature adoption, active user counts).",
+    "tr": "Bu, $PRODUCT_NAME$ uygulamasının istemlerinizi, içeriklerinizi veya model yanıtlarınızı toplamadığı; ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam edeceği anlamına gelir."
+  },
+  "6067908367533625634": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
+  },
+  "6119278723728687692": {
+    "en": "Your quota for this model has been reached.",
+    "tr": "Bu model için kotanıza ulaşıldı."
+  },
+  "6121799597805050727": {
+    "en": "Put large folders or batches of files in Google Drive, then set up the Google Drive plugin to reference them directly with @drive.",
+    "tr": "Büyük klasörleri veya toplu dosyaları Google Drive'a koyun, ardından @drive ile doğrudan referans vermek için Google Drive eklentisini kurun."
+  },
+  "6169813314561401499": {
+    "en": "Failed to load threads",
+    "tr": "İş parçacıkları yüklenemedi"
+  },
+  "6174659275892597052": {
+    "en": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.",
+    "tr": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri Antigravity'ye aktarın."
+  },
+  "6215624759203048717": {
+    "en": "Local Chrome",
+    "tr": "Yerel Chrome"
+  },
+  "6248803586005369517": {
+    "en": "Scanning for other coding apps…",
+    "tr": "Diğer kodlama uygulamaları taranıyor…"
+  },
+  "6283190872745949454": {
+    "en": "Approved",
+    "tr": "Onaylandı"
+  },
+  "6294541884471165967": {
+    "en": "Workspace",
+    "tr": "Çalışma Alanı"
+  },
+  "6295747687152986177": {
+    "en": "{COUNT, plural, =1 {Closed # terminal} other {Closed # terminals}}",
+    "tr": "{COUNT, plural, =1 {# terminal kapatıldı} other {# terminal kapatıldı}}"
+  },
+  "6296885893234204114": {
+    "en": "Decline",
+    "tr": "Reddet"
+  },
+  "6309203900734643783": {
+    "en": "Visit $START_LINK$Legal Help$END_LINK$ to ask for content changes for legal reasons.",
+    "tr": "Yasal nedenlerle içerik değişikliği istemek için $START_LINK$Yasal Yardım$END_LINK$ sayfasını ziyaret edin."
+  },
+  "6347449048300691633": {
+    "en": "Runs $SCHEDULE$ with $MODEL_NAME$ on this computer.",
+    "tr": "Bu bilgisayarda $MODEL_NAME$ ile $SCHEDULE$ çalışır."
+  },
+  "6372379546067077919": {
+    "en": "{COUNT, plural, =1 {# selected} other {# selected}}",
+    "tr": "{COUNT, plural, =1 {# seçili} other {# seçili}}"
+  },
+  "6397928829968093734": {
+    "en": "Plugins",
+    "tr": "Eklentiler"
+  },
+  "6441268640121644408": {
+    "en": "Watch live",
+    "tr": "Canlı izle"
+  },
+  "6451978846744034470": {
+    "en": "Back $SECONDS$s",
+    "tr": "$SECONDS$ sn geri"
+  },
+  "6461388317071349336": {
+    "en": "{COUNT, plural, =1 {# reference} other {# references}}",
+    "tr": "{COUNT, plural, =1 {# referans} other {# referans}}"
+  },
+  "6468949473891778920": {
+    "en": "File name \"$FILE_NAME$\" cannot contain path separators",
+    "tr": "\"$FILE_NAME$\" dosya adı yol ayırıcıları içeremez"
+  },
+  "6469028885793772069": {
+    "en": "Your quota for this model has been reached.",
+    "tr": "Bu model için kotanıza ulaşıldı."
+  },
+  "6471205566199529204": {
+    "en": "Change $MODE$ model, currently $MODEL$",
+    "tr": "$MODE$ modelini değiştir, şu anki: $MODEL$"
+  },
+  "6484931785681113169": {
+    "en": "See our $START_LINK$troubleshooting guide$END_LINK$ for more help.",
+    "tr": "Daha fazla yardım için $START_LINK$sorun giderme kılavuzumuza$END_LINK$ bakın."
+  },
+  "6485583923671095615": {
+    "en": "Side Panel",
+    "tr": "Yan Panel"
+  },
+  "6488268436239309831": {
+    "en": "{COUNT, plural, =1 {You have a conversation in progress. Updating will cancel it and you'll need to manually restart it.} other {You have # conversations in progress. Updating will cancel them and you'll need to manually restart them.}}",
+    "tr": "{COUNT, plural, =1 {Devam eden bir görüşmeniz var. Güncelleme işlemi bunu iptal edecektir ve el ile yeniden başlatmanız gerekecektir.} other {Devam eden # görüşmeniz var. Güncelleme işlemi bunları iptal edecektir ve el ile yeniden başlatmanız gerekecektir.}}"
+  },
+  "6489015887856441906": {
+    "en": "Final result screenshot of $APP_NAME$",
+    "tr": "$APP_NAME$ sonuç ekran görüntüsü"
+  },
+  "6511784643410868398": {
+    "en": "Table",
+    "tr": "Tablo"
+  },
+  "6520075912301122776": {
+    "en": "Successfully imported project: $PROJECT_NAME$ from AI Studio",
+    "tr": "Proje AI Studio'dan başarıyla içe aktarıldı: $PROJECT_NAME$"
+  },
+  "6542262698054790497": {
+    "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$, $ITEM_LABEL$, $EXTRA_COUNT$ more",
+    "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç, $ITEM_LABEL$, $EXTRA_COUNT$ tane daha"
+  },
+  "6580404867443841257": {
+    "en": "This will permanently delete $CONVERSATION_SUMMARY$ within it.",
+    "tr": "Bu işlem içindeki $CONVERSATION_SUMMARY$ öğesini kalıcı olarak silecektir."
+  },
+  "6618146428384578781": {
+    "en": "{COUNT, plural, =1 {All tools in this MCP server (# tokens) exceeded the customization budget and were excluded from context.} other {All tools in this MCP server (# tokens) exceeded the customization budget and were excluded from context.}}",
+    "tr": "{COUNT, plural, =1 {Bu MCP sunucusundaki tüm araçlar (# belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.} other {Bu MCP sunucusundaki tüm araçlar (# belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.}}"
+  },
+  "6642050535572530984": {
+    "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$",
+    "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç"
+  },
+  "6646128973060700145": {
+    "en": "Scan the code to open this device in Remote Control, or $START_LINK$copy link$END_LINK$.",
+    "tr": "Bu cihazı Uzaktan Kontrol'de açmak için kodu tarayın veya $START_LINK$bağlantıyı kopyalayın$END_LINK$."
+  },
+  "6673917471690827852": {
+    "en": "Workspace",
+    "tr": "Çalışma Alanı"
+  },
+  "6678753066951874406": {
+    "en": "Import could not be completed. Review your selection and try again.",
+    "tr": "İçe aktarma tamamlanamadı. Seçiminizi gözden geçirip tekrar deneyin."
+  },
+  "6691175382394555543": {
+    "en": "Your models and quota now reflect your new plan.",
+    "tr": "Modelleriniz ve kotanız artık yeni planınızı yansıtıyor."
+  },
+  "6736527503486542821": {
+    "en": "Completed",
+    "tr": "Tamamlandı"
+  },
+  "6737332830796389600": {
+    "en": "Enter a URL above to open a tab here, attach an open tab from this window, or place it side-by-side with Split View.",
+    "tr": "Burada bir sekme açmak, bu pencereden açık bir sekme eklemek veya Bölünmüş Görünüm ile yan yana yerleştirmek için yukarıya bir URL girin."
+  },
+  "6745705492409304767": {
+    "en": "Apps",
+    "tr": "Uygulamalar"
+  },
+  "6750775432580447430": {
+    "en": "Suggested plugin: $PLUGIN_ID$",
+    "tr": "Önerilen eklenti: $PLUGIN_ID$"
+  },
+  "6759855200564974482": {
+    "en": "Ask a side question",
+    "tr": "Yan soru sor"
+  },
+  "6791978007467315177": {
+    "en": "Open to review and confirm",
+    "tr": "İncelemek ve onaylamak için aç"
+  },
+  "6803616852438318362": {
+    "en": "$LOCATION_LABEL$ is offline.",
+    "tr": "$LOCATION_LABEL$ çevrimdışı."
+  },
+  "6813391621754366173": {
+    "en": "Failed to return conversation to Inbox",
+    "tr": "Görüşme Gelen Kutusuna döndürülemedi"
+  },
+  "682537407052234439": {
+    "en": "Show in Sidebar",
+    "tr": "Kenar Çubuğunda Göster"
+  },
+  "6836468193372967959": {
+    "en": "Dismiss",
+    "tr": "Kapat"
+  },
+  "6837860082057459494": {
+    "en": "Not now",
+    "tr": "Şimdi değil"
+  },
+  "6839861727448828547": {
+    "en": "Failed to delete plugin. Please try again.",
+    "tr": "Eklenti silinemedi. Lütfen tekrar deneyin."
+  },
+  "6851169884314365257": {
+    "en": "{COUNT, plural, =1 {# on for this conversation} other {# on for this conversation}}",
+    "tr": "{COUNT, plural, =1 {bu görüşme için # açık} other {bu görüşme için # açık}}"
+  },
+  "6877070944360246233": {
+    "en": "{COUNT, plural, =1 {Choose whether to show it in your sidebar.} other {Choose which ones to show in your sidebar.}}",
+    "tr": "{COUNT, plural, =1 {Kenar çubuğunuzda gösterilip gösterilmeyeceğini seçin.} other {Kenar çubuğunuzda hangilerinin gösterileceğini seçin.}}"
+  },
+  "6886856478372580233": {
+    "en": "You can view or manage plugins, skills, and servers once this machine is connected and available.",
+    "tr": "Bu makine bağlandığında ve kullanılabilir olduğunda eklentileri, becerileri ve sunucuları görüntüleyebilir veya yönetebilirsiniz."
+  },
+  "6908415558922188235": {
+    "en": "Failed to load your plugins. Please try again.",
+    "tr": "Eklentileriniz yüklenemedi. Lütfen tekrar deneyin."
+  },
+  "6909441921842263926": {
+    "en": "{COUNT, plural, =1 {1 agent invitation} other {# agent invitations}}",
+    "tr": "{COUNT, plural, =1 {1 ajan daveti} other {# ajan daveti}}"
+  },
+  "6917423027869121941": {
+    "en": "Refresh plan and quota",
+    "tr": "Planı ve kotayı yenile"
+  },
+  "6918475712882273026": {
+    "en": "Runs $SCHEDULE$ on this computer.",
+    "tr": "Bu bilgisayarda $SCHEDULE$ çalışır."
+  },
+  "6928005621415035996": {
+    "en": "Open app",
+    "tr": "Uygulamayı aç"
+  },
+  "6978072771466646380": {
+    "en": "Accept",
+    "tr": "Kabul Et"
+  },
+  "6996216950716080905": {
+    "en": "The plugin marketplace is disabled by your organization.",
+    "tr": "Eklenti pazar yeri kuruluşunuz tarafından devre dışı bırakıldı."
+  },
+  "7004083050262287712": {
+    "en": "Code search is only available for local workspaces.",
+    "tr": "Kod araması yalnızca yerel çalışma alanları için kullanılabilir."
+  },
+  "7016512659392900761": {
+    "en": "Link copied",
+    "tr": "Bağlantı kopyalandı"
+  },
+  "7035178263167482317": {
+    "en": "Terms and Privacy: $START_TERMS_LINK$Google $PRODUCT_NAME$ Terms of Service$END_TERMS_LINK$ and $START_PRIVACY_LINK$Google Privacy Policy$END_PRIVACY_LINK$.",
+    "tr": "Şartlar ve Gizlilik: $START_TERMS_LINK$Google $PRODUCT_NAME$ Hizmet Şartları$END_TERMS_LINK$ ve $START_PRIVACY_LINK$Google Gizlilik Politikası$END_PRIVACY_LINK$."
+  },
+  "7042444076448053013": {
+    "en": "{COUNT, plural, =1 {# file changed} other {# files changed}}",
+    "tr": "{COUNT, plural, =1 {# dosya değiştirildi} other {# dosya değiştirildi}}"
+  },
+  "7057641715155280875": {
+    "en": "Basic",
+    "tr": "Temel"
+  },
+  "7058930716413551481": {
+    "en": "File name is required",
+    "tr": "Dosya adı gerekli"
+  },
+  "7066901605912377853": {
+    "en": "Plugins",
+    "tr": "Eklentiler"
+  },
+  "7095935864440137550": {
+    "en": "Plugin removal is not available.",
+    "tr": "Eklenti kaldırma kullanılamıyor."
+  },
+  "7141185145128963636": {
+    "en": "Side question message",
+    "tr": "Yan soru mesajı"
+  },
+  "7183461645390374783": {
+    "en": "Unread mention",
+    "tr": "Okunmamış bahsetme"
+  },
+  "7184787410816197180": {
+    "en": "Close invitations popover",
+    "tr": "Davet penceresini kapat"
+  },
+  "7214626481512681818": {
+    "en": "What to import",
+    "tr": "Ne içe aktarılacak"
+  },
+  "7219222710227819998": {
+    "en": "Runs a command in $PROJECT_NAME$, always on.",
+    "tr": "$PROJECT_NAME$ içinde bir komut çalıştırır, her zaman açık."
+  },
+  "7224780682549244951": {
+    "en": "Blocked external navigation",
+    "tr": "Harici gezinme engellendi"
+  },
+  "7226052853795633887": {
+    "en": "Failed",
+    "tr": "Başarısız"
+  },
+  "7229864787539920834": {
+    "en": "Allow Google to collect and use your Interactions data, subject to the $START_TERMS_LINK$Google $PRODUCT_NAME$ Terms of Service$END_TERMS_LINK$ and $START_PRIVACY_LINK$Google Privacy Policy$END_PRIVACY_LINK$. You can control this from your settings at any point.",
+    "tr": "Google'ın $START_TERMS_LINK$Google $PRODUCT_NAME$ Hizmet Şartları$END_TERMS_LINK$ ve $START_PRIVACY_LINK$Google Gizlilik Politikası$END_PRIVACY_LINK$ kapsamında Etkileşim verilerinizi toplamasına ve kullanmasına izin verin. Bunu istediğiniz zaman ayarlarınızdan kontrol edebilirsiniz."
+  },
+  "725556407035082809": {
+    "en": "<1m",
+    "tr": "<1dk"
+  },
+  "7315026337879173992": {
+    "en": "Added plugins are available on your next message and sync with Antigravity app.",
+    "tr": "Eklenen eklentiler bir sonraki mesajınızda kullanılabilir ve Antigravity uygulamasıyla eşitlenir."
+  },
+  "7323607127456410714": {
+    "en": "{COUNT, plural, =1 {# call · {size}} other {# calls · {size}}}",
+    "tr": "{COUNT, plural, =1 {# arama · {size}} other {# arama · {size}}}"
+  },
+  "7328272364640473557": {
+    "en": "Refresh models",
+    "tr": "Modelleri yenile"
+  },
+  "7335489161446670161": {
+    "en": "{COUNT, plural, =1 {Use banked reset (# left)} other {Use banked reset (# left)}}",
+    "tr": "{COUNT, plural, =1 {Birikmiş sıfırlamayı kullan (# kaldı)} other {Birikmiş sıfırlamayı kullan (# kaldı)}}"
+  },
+  "7350633721796661999": {
+    "en": "No bundle found for $BUNDLE_ID$.",
+    "tr": "$BUNDLE_ID$ için paket bulunamadı."
+  },
+  "7362870766140746641": {
+    "en": "{COUNT, plural, =1 {1 comment} other {# comments}}",
+    "tr": "{COUNT, plural, =1 {1 yorum} other {# yorum}}"
+  },
+  "7374571534511169617": {
+    "en": "$START_BOLD$Weekdays$END_BOLD$ around $TIME$",
+    "tr": "$START_BOLD$Hafta içi$END_BOLD$ yaklaşık $TIME$"
+  },
+  "7419935743466864718": {
+    "en": "Online",
+    "tr": "Çevrimiçi"
+  },
+  "7424389577238517001": {
+    "en": "Project Folders",
+    "tr": "Proje Klasörleri"
+  },
+  "743836580765242415": {
+    "en": "Install",
+    "tr": "Yükle"
+  },
+  "7452119706833825334": {
+    "en": "Task completed",
+    "tr": "Görev tamamlandı"
+  },
+  "7459167624830079129": {
+    "en": "Accept an invitation to add the shared agent to your sidebar.",
+    "tr": "Paylaşılan ajanı kenar çubuğunuza eklemek için daveti kabul edin."
+  },
+  "7490865150524926764": {
+    "en": "Search conversations, commands, and settings...",
+    "tr": "Görüşmelerde, komutlarda ve ayarlarda ara..."
+  },
+  "7504969470693332144": {
+    "en": "Captured DOM tree for $PAGE_ID$.",
+    "tr": "$PAGE_ID$ için DOM ağacı yakalandı."
+  },
+  "7507747588944224728": {
+    "en": "Agent can $ACTION_PICKER$ for $SCOPE_INPUT$",
+    "tr": "Ajan $SCOPE_INPUT$ için $ACTION_PICKER$ yapabilir"
+  },
+  "7621290919381614094": {
+    "en": "{COUNT, plural, =1 {# line above hidden} other {# lines above hidden}}",
+    "tr": "{COUNT, plural, =1 {yukarıdaki # satır gizlendi} other {yukarıdaki # satır gizlendi}}"
+  },
+  "7631313678855570620": {
+    "en": "Back to modes, choose model for $MODE$",
+    "tr": "Modlara dön, $MODE$ için model seç"
+  },
+  "7671888485277104658": {
+    "en": "{COUNT, plural, =1 {# skill, MCP server, or tool from selected apps} other {# skills, MCP servers, and tools from selected apps}}",
+    "tr": "{COUNT, plural, =1 {seçili uygulamalardan # beceri, MCP sunucusu veya araç} other {seçili uygulamalardan # beceri, MCP sunucusu ve araç}}"
+  },
+  "7690474549779347707": {
+    "en": "$MINS$m",
+    "tr": "$MINS$dk"
+  },
+  "7701554096211216168": {
+    "en": "Failed to reorder queued messages",
+    "tr": "Sıraya alınan mesajlar yeniden sıralanamadı"
+  },
+  "7708019650151132128": {
+    "en": "{COUNT, plural, =1 {# insertion (+)} other {# insertions (+)}}",
+    "tr": "{COUNT, plural, =1 {# ekleme (+)} other {# ekleme (+)}}"
+  },
+  "7737603275781704602": {
+    "en": "Your Chrome tabs",
+    "tr": "Chrome sekmeleriniz"
+  },
+  "7849966769758138434": {
+    "en": "$BADGE$, review project invitations",
+    "tr": "$BADGE$, proje davetlerini incele"
+  },
+  "7851209443648564315": {
+    "en": "Change $MODE$ model, currently $MODEL$. $WARNING$",
+    "tr": "$MODE$ modelini değiştir, şu anki: $MODEL$. $WARNING$"
+  },
+  "7854117848563694104": {
+    "en": "Signed in as $ACCOUNT_LABEL$. To use another account, add it in the $START_LINK$Accounts tab$END_LINK$ and make it the default.",
+    "tr": "$ACCOUNT_LABEL$ olarak oturum açıldı. Başka bir hesap kullanmak için $START_LINK$Hesaplar sekmesinden$END_LINK$ ekleyin ve varsayılan yapın."
+  },
+  "7873737716277005103": {
+    "en": "Are you sure you want to delete the project $PROJECT_NAME$?",
+    "tr": "$PROJECT_NAME$ projesini silmek istediğinizden emin misiniz?"
+  },
+  "7878464855639189677": {
+    "en": "Local chats",
+    "tr": "Yerel sohbetler"
+  },
+  "7882798563269530297": {
+    "en": "Hooks",
+    "tr": "Hook'lar"
+  },
+  "7888211559359291476": {
+    "en": "Preparing tool calls",
+    "tr": "Araç çağrıları hazırlanıyor"
+  },
+  "7906346207827564884": {
+    "en": "Navigate to $URL$",
+    "tr": "$URL$ adresine git"
+  },
+  "7909179697800076585": {
+    "en": "{COUNT, plural, =1 {Proceed with implementation plan and # comment} other {Proceed with implementation plan and # comments}}",
+    "tr": "{COUNT, plural, =1 {Uygulama planı ve # yorum ile devam et} other {Uygulama planı ve # yorum ile devam et}}"
+  },
+  "7921546468274957285": {
+    "en": "Added plugins are available in new conversations",
+    "tr": "Eklenen eklentiler yeni görüşmelerde kullanılabilir"
+  },
+  "7930040152205166406": {
+    "en": "Close project invitations popover",
+    "tr": "Proje davetleri penceresini kapat"
+  },
+  "7932128132555820086": {
+    "en": "For Antigravity Business consumption options, see $START_LINK$documentation$END_LINK$.",
+    "tr": "Antigravity Business kullanım seçenekleri için $START_LINK$belgelere$END_LINK$ bakın."
+  },
+  "7935367330019165362": {
+    "en": "Could not scan local configurations. Try again.",
+    "tr": "Yerel yapılandırmalar taranamadı. Tekrar deneyin."
+  },
+  "7938196058277084463": {
+    "en": "Rules",
+    "tr": "Kurallar"
+  },
+  "7939602648711078994": {
+    "en": "Learn more by visiting our $START_LINK$FAQ$END_LINK$.",
+    "tr": "Daha fazla bilgi için $START_LINK$SSS$END_LINK$ sayfamızı ziyaret edin."
+  },
+  "794852831667933469": {
+    "en": "Open image $IMAGE_INDEX$ of $TOTAL_IMAGES$, $ITEM_LABEL$, $EXTRA_COUNT$ more",
+    "tr": "$IMAGE_INDEX$ / $TOTAL_IMAGES$ görselini aç, $ITEM_LABEL$, $EXTRA_COUNT$ tane daha"
+  },
+  "7980614246417138577": {
+    "en": "Design Doc",
+    "tr": "Tasarım Belgesi"
+  },
+  "799578949340280981": {
+    "en": "{COUNT, plural, =1 {# item could not be stopped: {errorMessage}} other {# items could not be stopped: {errorMessage}}}",
+    "tr": "{COUNT, plural, =1 {# öğe durdurulamadı: {errorMessage}} other {# öğe durdurulamadı: {errorMessage}}}"
+  },
+  "8002054030536964": {
+    "en": "Queued messages updated before reorder completed",
+    "tr": "Yeniden sıralama tamamlanmadan önce sıradaki mesajlar güncellendi"
+  },
+  "8038785807630896564": {
+    "en": "{COUNT, plural, =1 {and # more} other {and # more}}",
+    "tr": "{COUNT, plural, =1 {ve # tane daha} other {ve # tane daha}}"
+  },
+  "8041333089361287404": {
+    "en": "{COUNT, plural, =1 {Show # earlier step} other {Show # earlier steps}}",
+    "tr": "{COUNT, plural, =1 {Önceki # adımı göster} other {Önceki # adımı göster}}"
+  },
+  "805863940136182174": {
+    "en": "{COUNT, plural, =1 {# tokens} other {# tokens}}",
+    "tr": "{COUNT, plural, =1 {# belirteç} other {# belirteç}}"
+  },
+  "8059226129372994691": {
+    "en": "Workspace Folders",
+    "tr": "Çalışma Alanı Klasörleri"
+  },
+  "8060086178738763545": {
+    "en": "Declined invite to $NAME$",
+    "tr": "$NAME$ daveti reddedildi"
+  },
+  "8097986023716760597": {
+    "en": "Migrate your stuff?",
+    "tr": "Verileriniz aktarılsın mı?"
+  },
+  "8101715218351154244": {
+    "en": "Pages load without iframe restrictions. Take control at any time to pause the agent, or open a $LOCAL_BROWSER$ tab when a site needs your personal sign-in or security key.",
+    "tr": "Sayfalar iframe kısıtlaması olmadan yüklenir. Ajanı duraklatmak için istediğiniz zaman kontrolü devralın veya bir site kişisel oturum açma ya da güvenlik anahtarı gerektirdiğinde bir $LOCAL_BROWSER$ sekmesi açın."
+  },
+  "8136673550890828549": {
+    "en": "{COUNT, plural, =1 {# question} other {# questions}}",
+    "tr": "{COUNT, plural, =1 {# soru} other {# soru}}"
+  },
+  "8158350807613126817": {
+    "en": "Are you sure you want to delete $TASK_NAME$? This action cannot be undone.",
+    "tr": "$TASK_NAME$ görevini silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
+  },
+  "816301079308978121": {
+    "en": "{COUNT, plural, =1 {# tool disabled} other {# tools disabled}}",
+    "tr": "{COUNT, plural, =1 {# araç devre dışı} other {# araç devre dışı}}"
+  },
+  "8169116113925789000": {
+    "en": "Server URL must start with https:// (for example, https://server.example.com/mcp).",
+    "tr": "Sunucu URL'si https:// ile başlamalıdır (örneğin, https://sunucu.ornek.com/mcp)."
+  },
+  "8185955064761251258": {
+    "en": "Zoom final result",
+    "tr": "Sonucu yakınlaştır"
+  },
+  "8206682976990711756": {
+    "en": "Added \"$PLUGIN_NAME$\". Please continue.",
+    "tr": "\"$PLUGIN_NAME$\" eklendi. Lütfen devam edin."
+  },
+  "8208963597451941368": {
+    "en": "Search conversations, commands, settings, and code...",
+    "tr": "Görüşmelerde, komutlarda, ayarlarda ve kodda ara..."
+  },
+  "8213496208253953597": {
+    "en": "This request requires approval in the desktop app.",
+    "tr": "Bu istek masaüstü uygulamasında onay gerektiriyor."
+  },
+  "8236686010615334560": {
+    "en": "File name must be valid UTF-8",
+    "tr": "Dosya adı geçerli UTF-8 olmalıdır"
+  },
+  "8260057580021283534": {
+    "en": "Moved $AGENT_NAME$ up",
+    "tr": "$AGENT_NAME$ yukarı taşındı"
+  },
+  "8263402459516293907": {
+    "en": "Collapse threads for $AGENT_NAME$",
+    "tr": "$AGENT_NAME$ iş parçacıklarını daralt"
+  },
+  "826623932151595193": {
+    "en": "Review hooks before installing",
+    "tr": "Yüklemeden önce hook'ları incele"
+  },
+  "8295383947577136974": {
+    "en": "The folder \"$FOLDER_NAME$\" exceeds the $MAX_SIZE$ upload limit.",
+    "tr": "\"$FOLDER_NAME$\" klasörü $MAX_SIZE$ yükleme sınırını aşıyor."
+  },
+  "8317197806757501159": {
+    "en": "$ESCAPE_KEY$ to exit",
+    "tr": "Çıkmak için $ESCAPE_KEY$"
+  },
+  "8364050443001323633": {
+    "en": "{COUNT, plural, =1 {Modified in $START_MENU$# project$END_MENU$} other {Modified in $START_MENU$# projects$END_MENU$}}",
+    "tr": "{COUNT, plural, =1 {$START_MENU$# projede$END_MENU$ değiştirildi} other {$START_MENU$# projede$END_MENU$ değiştirildi}}"
+  },
+  "8364802816748193285": {
+    "en": "Back to Customizations",
+    "tr": "Özelleştirmelere Dön"
+  },
+  "8367208838211104325": {
+    "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$, $EXTRA_COUNT$ more",
+    "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç, $EXTRA_COUNT$ tane daha"
+  },
+  "8370867872248553179": {
+    "en": "Powered by Gemini Live · You can change this in $START_LINK$Settings$END_LINK$ later.",
+    "tr": "Gemini Live tarafından desteklenmektedir · Bunu daha sonra $START_LINK$Ayarlar$END_LINK$ bölümünden değiştirebilirsiniz."
+  },
+  "8379342923196720841": {
+    "en": "Open any web app or dev server in an isolated browser tab shared with the agent.",
+    "tr": "Ajanla paylaşılan yalıtılmış bir tarayıcı sekmesinde herhangi bir web uygulamasını veya geliştirme sunucusunu açın."
+  },
+  "8402263601891128043": {
+    "en": "Connected \"$PLUGIN_NAME$\". Please continue.",
+    "tr": "\"$PLUGIN_NAME$\" bağlandı. Lütfen devam edin."
+  },
+  "8407347946672734509": {
+    "en": "{COUNT, plural, =1 {+# more line} other {+# more lines}}",
+    "tr": "{COUNT, plural, =1 {+# satır daha} other {+# satır daha}}"
+  },
+  "8427548504359567018": {
+    "en": "Installed plugins sync with Antigravity app.",
+    "tr": "Yüklü eklentiler Antigravity uygulamasıyla eşitlenir."
+  },
+  "8445979642850955120": {
+    "en": "{COUNT, plural, =1 {See # more} other {See # more}}",
+    "tr": "{COUNT, plural, =1 {# tane daha gör} other {# tane daha gör}}"
+  },
+  "8453521347858976309": {
+    "en": "Remote Control isn't active on this instance. Enable it in $START_LINK$Settings$END_LINK$, then reopen this dialog.",
+    "tr": "Bu örnekte Uzaktan Kontrol etkin değil. $START_LINK$Ayarlar$END_LINK$ bölümünden etkinleştirip bu iletişim kutusunu yeniden açın."
+  },
+  "8461696956648827287": {
+    "en": "Added plugins are available on your next message",
+    "tr": "Eklenen eklentiler bir sonraki mesajınızda kullanılabilir"
+  },
+  "8482398660429619178": {
+    "en": "\"$FILE_NAME$\" is corrupted or not a valid file",
+    "tr": "\"$FILE_NAME$\" bozuk veya geçerli bir dosya değil"
+  },
+  "8507668496962338094": {
+    "en": "Subagent",
+    "tr": "Alt Ajan"
+  },
+  "8509249373232418432": {
+    "en": "Runs $SCHEDULE$ in $PROJECT_NAME$ with $MODEL_NAME$ on this computer.",
+    "tr": "Bu bilgisayarda $PROJECT_NAME$ içinde $MODEL_NAME$ ile $SCHEDULE$ çalışır."
+  },
+  "8525084348009891983": {
+    "en": "{COUNT, plural, =1 {# on} other {# on}}",
+    "tr": "{COUNT, plural, =1 {# açık} other {# açık}}"
+  },
+  "8528677691760274116": {
+    "en": "Choose model for $MODE$",
+    "tr": "$MODE$ için model seç"
+  },
+  "8537580020624595784": {
+    "en": "{COUNT, plural, =1 {{used} of {total} tokens} other {{used} of {total} tokens}}",
+    "tr": "{COUNT, plural, =1 {{total} belirteçten {used} tanesi} other {{total} belirteçten {used} tanesi}}"
+  },
+  "8547290248101061745": {
+    "en": "Admin",
+    "tr": "Yönetici"
+  },
+  "8551403614046956691": {
+    "en": "{COUNT, plural, =1 {(# step)} other {(# steps)}}",
+    "tr": "{COUNT, plural, =1 {(# adım)} other {(# adım)}}"
+  },
+  "856391635783707748": {
+    "en": "Pick a page element. Arrow keys move the pointer, Enter adds the element under it to the chat, and Escape cancels.",
+    "tr": "Bir sayfa öğesi seçin. Ok tuşları imleci hareket ettirir, Enter altındaki öğeyi sohbete ekler, Escape iptal eder."
+  },
+  "8568365749417840489": {
+    "en": "Add a page element to chat",
+    "tr": "Sohbete bir sayfa öğesi ekle"
+  },
+  "8573962281036187916": {
+    "en": "Server URL must use the default HTTPS port (443).",
+    "tr": "Sunucu URL'si varsayılan HTTPS bağlantı noktasını (443) kullanmalıdır."
+  },
+  "8575164214502954738": {
+    "en": "Refresh",
+    "tr": "Yenile"
+  },
+  "858693977658268898": {
+    "en": "{COUNT, plural, =1 {# account} other {# accounts}}",
+    "tr": "{COUNT, plural, =1 {# hesap} other {# hesap}}"
+  },
+  "8608402729424766302": {
+    "en": "No arguments.",
+    "tr": "Bağımsız değişken yok."
+  },
+  "8613606527641036407": {
+    "en": "{COUNT, plural, =1 {# tool in this MCP server ({tokenCount} tokens) exceeded the customization budget and were excluded from context.} other {# tools in this MCP server ({tokenCount} tokens) exceeded the customization budget and were excluded from context.}}",
+    "tr": "{COUNT, plural, =1 {Bu MCP sunucusundaki # araç ({tokenCount} belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.} other {Bu MCP sunucusundaki # araç ({tokenCount} belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.}}"
+  },
+  "8632508419562049865": {
+    "en": "$START_LABEL$Tip:$END_LABEL$ Press $SHORTCUT_KEYS$ to switch to the Gemini app. Your agents keep working in the background.",
+    "tr": "$START_LABEL$İpucu:$END_LABEL$ Gemini uygulamasına geçmek için $SHORTCUT_KEYS$ tuşlarına basın. Ajanlarınız arka planda çalışmaya devam eder."
+  },
+  "8639185428391291108": {
+    "en": "Got it",
+    "tr": "Anladım"
+  },
+  "8670872270626706081": {
+    "en": "{COUNT, plural, =1 {# archived conversation} other {# archived conversations}}",
+    "tr": "{COUNT, plural, =1 {# arşivlenmiş görüşme} other {# arşivlenmiş görüşme}}"
+  },
+  "8709123157701291816": {
+    "en": "Take control of $LABEL$",
+    "tr": "$LABEL$ kontrolünü devral"
+  },
+  "8709941528823098632": {
+    "en": "Runs after tool calls",
+    "tr": "Araç çağrılarından sonra çalışır"
+  },
+  "8713235634687213374": {
+    "en": "Refresh",
+    "tr": "Yenile"
+  },
+  "8723577265180412160": {
+    "en": "Select a model to send message",
+    "tr": "Mesaj göndermek için bir model seçin"
+  },
+  "8730434107678979545": {
+    "en": "Search conversations and commands...",
+    "tr": "Görüşmelerde ve komutlarda ara..."
+  },
+  "8734641294352948453": {
+    "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$, $ITEM_LABEL$",
+    "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç, $ITEM_LABEL$"
+  },
+  "875974359043127606": {
+    "en": "Include default plugins, such as default skills.",
+    "tr": "Varsayılan beceriler gibi varsayılan eklentileri dahil et."
+  },
+  "8786440753501393162": {
+    "en": "Add a skill",
+    "tr": "Beceri ekle"
+  },
+  "8842549026033332894": {
+    "en": "{COUNT, plural, =1 {(# tokens) {percentage}%} other {(# tokens) {percentage}%}}",
+    "tr": "{COUNT, plural, =1 {(# belirteç) %{percentage}} other {(# belirteç) %{percentage}}}"
+  },
+  "8856975547234129344": {
+    "en": "This file exceeds the $MAX_SIZE$ upload limit.",
+    "tr": "Bu dosya $MAX_SIZE$ yükleme sınırını aşıyor."
+  },
+  "8870753621342013011": {
+    "en": "Close expanded screenshot",
+    "tr": "Genişletilmiş ekran görüntüsünü kapat"
+  },
+  "8877145546759217982": {
+    "en": "Invited by $HANDLE$",
+    "tr": "$HANDLE$ tarafından davet edildi"
+  },
+  "8888859382044525399": {
+    "en": "No plugin found for $PLUGIN_ID$.",
+    "tr": "$PLUGIN_ID$ için eklenti bulunamadı."
+  },
+  "8901168055063428329": {
+    "en": "{MAX_ATTACHMENTS, plural, =1 {Direct upload limits: up to 1 file and {MAX_TOTAL_SIZE} per message, or {MAX_FOLDER_FILES} files per folder.} other {Direct upload limits: up to # files and {MAX_TOTAL_SIZE} per message, or {MAX_FOLDER_FILES} files per folder.}}",
+    "tr": "{MAX_ATTACHMENTS, plural, =1 {Doğrudan yükleme sınırları: mesaj başına en fazla 1 dosya ve {MAX_TOTAL_SIZE} veya klasör başına {MAX_FOLDER_FILES} dosya.} other {Doğrudan yükleme sınırları: mesaj başına en fazla # dosya ve {MAX_TOTAL_SIZE} veya klasör başına {MAX_FOLDER_FILES} dosya.}}"
+  },
+  "8901306458786392964": {
+    "en": "$START_LABEL$Forked from$END_LABEL$$PARENT_CONVERSATION$",
+    "tr": "$START_LABEL$Çatallanan kaynak:$END_LABEL$$PARENT_CONVERSATION$"
+  },
+  "8921175874201095844": {
+    "en": "Member",
+    "tr": "Üye"
+  },
+  "8929855539243189805": {
+    "en": "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).",
+    "tr": "Yalnızca https://, bağlantı noktası, yol veya sorgu parametreleri olmadan alan adını girin (örneğin, sirket.ornek.com)."
+  },
+  "8971285197489796444": {
+    "en": "{COUNT, plural, =1 {Showing first # references} other {Showing first # references}}",
+    "tr": "{COUNT, plural, =1 {İlk # referans gösteriliyor} other {İlk # referans gösteriliyor}}"
+  },
+  "8971303829278618206": {
+    "en": "{COUNT, plural, =1 {(# tokens)} other {(# tokens)}}",
+    "tr": "{COUNT, plural, =1 {(# belirteç)} other {(# belirteç)}}"
+  },
+  "89740316244110418": {
+    "en": "Failed to snooze conversation",
+    "tr": "Görüşme ertelenemedi"
+  },
+  "9010158331981248462": {
+    "en": "Messages now send immediately. Configure in $START_LINK$settings$END_LINK$.",
+    "tr": "Mesajlar artık hemen gönderiliyor. $START_LINK$Ayarlardan$END_LINK$ yapılandırın."
+  },
+  "9031143811000829834": {
+    "en": "Agent can run $WORKFLOWS_INPUT$ at ref $REFS_INPUT$",
+    "tr": "Ajan $REFS_INPUT$ referansında $WORKFLOWS_INPUT$ çalıştırabilir"
+  },
+  "9046682089404472502": {
+    "en": "{COUNT, plural, =1 {Commit # file change to $TARGET_BRANCH$} other {Commit # file changes to $TARGET_BRANCH$}}",
+    "tr": "{COUNT, plural, =1 {# dosya değişikliğini $TARGET_BRANCH$ dalına işle} other {# dosya değişikliğini $TARGET_BRANCH$ dalına işle}}"
+  },
+  "9052080235966678387": {
+    "en": "Failed to delete plugin.",
+    "tr": "Eklenti silinemedi."
+  },
+  "9055457228593416770": {
+    "en": "Show all ($COUNT$)",
+    "tr": "Tümünü göster ($COUNT$)"
+  },
+  "9059217283758371476": {
+    "en": "{COUNT, plural, =1 {Show # more...} other {Show # more...}}",
+    "tr": "{COUNT, plural, =1 {# tane daha göster...} other {# tane daha göster...}}"
+  },
+  "9153013172795759496": {
+    "en": "Workspace Browser",
+    "tr": "Çalışma Alanı Tarayıcısı"
+  },
+  "915549617286448264": {
+    "en": "Please verify your account, then sign in again to continue. Learn more by visiting our $START_LINK$FAQ$END_LINK$.",
+    "tr": "Lütfen hesabınızı doğrulayın, ardından devam etmek için tekrar oturum açın. Daha fazla bilgi için $START_LINK$SSS$END_LINK$ sayfamızı ziyaret edin."
+  },
+  "91635599151490210": {
+    "en": "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.",
+    "tr": "Bu makinede yerel Claude Code, OpenAI Codex veya Cursor yapılandırması bulunamadı."
+  },
+  "9179435522905831998": {
+    "en": "Signed in to Gemini Enterprise",
+    "tr": "Gemini Enterprise'da oturum açıldı"
+  },
+  "9201268549201151803": {
+    "en": "Completed applications",
+    "tr": "Tamamlanan uygulamalar"
+  },
+  "979333595904460552": {
+    "en": "Out of quota · resets in $DURATION$",
+    "tr": "Kota doldu · $DURATION$ içinde sıfırlanır"
+  },
+  "979516326738595158": {
+    "en": "MCP servers are disabled by your organization's administrator.",
+    "tr": "MCP sunucuları kuruluşunuzun yöneticisi tarafından devre dışı bırakıldı."
+  },
+  "984295646691838518": {
+    "en": "About thinking effort",
+    "tr": "Düşünme çabası hakkında"
+  },
+  "986323674661638789": {
+    "en": "Runs $SCHEDULE$ in $PROJECT_NAME$ on this computer.",
+    "tr": "Bu bilgisayarda $PROJECT_NAME$ içinde $SCHEDULE$ çalışır."
+  },
+  "987817881130274839": {
+    "en": "Copy as Markdown",
+    "tr": "Markdown olarak kopyala"
+  },
+  "98985929205442863": {
+    "en": "{COUNT, plural, =1 {Show # breakdown} other {Show # breakdowns}}",
+    "tr": "{COUNT, plural, =1 {# dökümü göster} other {# dökümü göster}}"
+  },
+  "994845591769058229": {
+    "en": "Runs a command, always on.",
+    "tr": "Bir komut çalıştırır, her zaman açık."
+  },
+  "99574776557238115": {
+    "en": "{COUNT, plural, =1 {# tools} other {# tools}}",
+    "tr": "{COUNT, plural, =1 {# araç} other {# araç}}"
+  },
+  "1032393836512837180": {
+    "en": "This host cannot create a workspace there.",
+    "tr": "Bu ana bilgisayar orada bir çalışma alanı oluşturamaz."
+  },
+  "1055153798355752827": {
+    "en": "Using computer · $APPS$ · $STEP_INTENT$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$ ($SECONDS$ sn)"
+  },
+  "1067247942650467297": {
+    "en": "Checking Remote Control…",
+    "tr": "Uzaktan Kontrol denetleniyor…"
+  },
+  "1124142540877238510": {
+    "en": "Control what the agent can access and run without asking for approval.",
+    "tr": "Ajanın onay istemeden nelere erişebileceğini ve neleri çalıştırabileceğini denetleyin."
+  },
+  "1642584001545035947": {
+    "en": "Environment paused",
+    "tr": "Ortam duraklatıldı"
+  },
+  "1698995441495846123": {
+    "en": "Remote Control is still starting up. Try again in a moment.",
+    "tr": "Uzaktan Kontrol hâlâ başlatılıyor. Kısa süre sonra tekrar deneyin."
+  },
+  "1771116117091058086": {
+    "en": "Couldn't start signing in. Try again.",
+    "tr": "Oturum açma başlatılamadı. Tekrar deneyin."
+  },
+  "1796952818358769713": {
+    "en": "Resume it to browse this folder.",
+    "tr": "Bu klasöre göz atmak için devam ettirin."
+  },
+  "1798504081126971167": {
+    "en": "Open automation",
+    "tr": "Otomasyonu aç"
+  },
+  "18774657746674053": {
+    "en": "Stop current turn and send now",
+    "tr": "Mevcut turu durdur ve şimdi gönder"
+  },
+  "1892173627192762413": {
+    "en": "This chat's environment is paused. Click to resume and load media.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve medyayı yüklemek için tıklayın."
+  },
+  "1894380469068153156": {
+    "en": "Expires in $TIME$",
+    "tr": "$TIME$ içinde süresi dolar"
+  },
+  "2023457333427767688": {
+    "en": "Using computer ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor ($SECONDS$ sn)"
+  },
+  "2098687934488161053": {
+    "en": "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.",
+    "tr": "Erişim reddedildi: görüşmeleriniz yüklenemedi. Hesabınızın bu proje için etkin bir Gemini Enterprise lisansına sahip olduğunu doğrulayın veya kuruluş yöneticinizle iletişime geçin."
+  },
+  "2183056486017324195": {
+    "en": "One-time Remote Control pairing link",
+    "tr": "Tek kullanımlık Uzaktan Kontrol eşleştirme bağlantısı"
+  },
+  "2193159794113012630": {
+    "en": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires $START_LINK$Google Chrome$END_LINK$.",
+    "tr": "Tarayıcı alt ajanı (/browser ile çağrılır) için izin verilen ve reddedilen URL'leri yapılandırın. $START_LINK$Google Chrome$END_LINK$ gerektirir."
+  },
+  "2238721722980835614": {
+    "en": "Zoom $PERCENT$, reset to fit",
+    "tr": "Yakınlaştırma $PERCENT$, sığdırılacak şekilde sıfırla"
+  },
+  "2251029327120824113": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName}.} other {Imported # cookies from Chrome {profileName}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı.} other {Chrome {profileName} profilinden # çerez içe aktarıldı.}}"
+  },
+  "2345440498340179967": {
+    "en": "{COUNT, plural, =1 {# cookie} other {# cookies}}",
+    "tr": "{COUNT, plural, =1 {# çerez} other {# çerez}}"
+  },
+  "2391188047719282922": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}.} other {Imported # cookies for {site} from Chrome {profileName}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.}}"
+  },
+  "2418363992883201953": {
+    "en": "Copied",
+    "tr": "Kopyalandı"
+  },
+  "2506506409257701075": {
+    "en": "Resume it to load this PDF.",
+    "tr": "Bu PDF'i yüklemek için devam ettirin."
+  },
+  "2582657369377725027": {
+    "en": "Using computer · $APPS$ · Thinking…",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor…"
+  },
+  "2588757580335066490": {
+    "en": "Failed to load diff contents.",
+    "tr": "Fark içerikleri yüklenemedi."
+  },
+  "2622006007677663699": {
+    "en": "Enable",
+    "tr": "Etkinleştir"
+  },
+  "2669905019610887251": {
+    "en": "Resuming environment to load $ITEM_LABEL$",
+    "tr": "$ITEM_LABEL$ öğesini yüklemek için ortam devam ettiriliyor"
+  },
+  "2724456008707815112": {
+    "en": "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.",
+    "tr": "Tarayıcınız oturum açma sayfasını engelledi. Tekrar denemek için paket sayfasında Oturum aç'ı seçin."
+  },
+  "2756193864179380547": {
+    "en": "Resuming…",
+    "tr": "Devam ettiriliyor…"
+  },
+  "2779401465772884829": {
+    "en": "Resume environment to load media",
+    "tr": "Medyayı yüklemek için ortamı devam ettir"
+  },
+  "2802992537295327222": {
+    "en": "Using computer · Thinking…",
+    "tr": "Bilgisayar kullanılıyor · Düşünüyor…"
+  },
+  "2808208723995263728": {
+    "en": "Unverified signature (may be unsigned or ad-hoc)",
+    "tr": "Doğrulanmamış imza (imzasız veya geçici olabilir)"
+  },
+  "2858970446679907276": {
+    "en": "Using computer · $STEP_INTENT$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$ ($SECONDS$ sn)"
+  },
+  "2936920611743314393": {
+    "en": "Your network blocked voice dictation. Ask your admin to exempt $HOST$ from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ adresini TLS denetiminden muaf tutmasını isteyin."
+  },
+  "2981274847831454976": {
+    "en": "Open in Remote Control",
+    "tr": "Uzaktan Kontrol'de aç"
+  },
+  "3271000228049061318": {
+    "en": "Environments",
+    "tr": "Ortamlar"
+  },
+  "3281309713734199178": {
+    "en": "Resuming this chat's environment to load media.",
+    "tr": "Medyayı yüklemek için bu sohbetin ortamı devam ettiriliyor."
+  },
+  "329859610175317771": {
+    "en": "System",
+    "tr": "Sistem"
+  },
+  "345012112188761351": {
+    "en": "Agent",
+    "tr": "Ajan"
+  },
+  "348082336868651683": {
+    "en": "{COUNT, plural, =1 {Allow for # minute} other {Allow for # minutes}}",
+    "tr": "{COUNT, plural, =1 {# dakika izin ver} other {# dakika izin ver}}"
+  },
+  "3533523721925757510": {
+    "en": "This plugin view runs inside a conversation. Start a new conversation, then open it again.",
+    "tr": "Bu eklenti görünümü bir görüşme içinde çalışır. Yeni bir görüşme başlatıp tekrar açın."
+  },
+  "3591303759831278347": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome.} other {Imported # cookies for {site} from Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı.} other {Chrome'dan {site} için # çerez içe aktarıldı.}}"
+  },
+  "3600603667210268048": {
+    "en": "This chat's environment is paused. Close this preview and click a tile to resume.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Bu önizlemeyi kapatın ve devam ettirmek için bir kutucuğa tıklayın."
+  },
+  "3643437132647849589": {
+    "en": "Unpair this device? It will be disconnected and will need to pair again to connect.",
+    "tr": "Bu cihazın eşleştirmesi kaldırılsın mı? Bağlantısı kesilecek ve yeniden bağlanmak için tekrar eşleştirilmesi gerekecektir."
+  },
+  "3710427110020741105": {
+    "en": "Deny",
+    "tr": "Reddet"
+  },
+  "3728219175817507991": {
+    "en": "Settings → Permissions",
+    "tr": "Ayarlar → İzinler"
+  },
+  "375061241785293983": {
+    "en": "Resuming…",
+    "tr": "Devam ettiriliyor…"
+  },
+  "381313832380206962": {
+    "en": "Using computer · $APPS$ · $STEP_INTENT$",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$"
+  },
+  "3838185121894848141": {
+    "en": "Disabled until you review and enable this plugin.",
+    "tr": "Bu eklentiyi inceleyip etkinleştirene kadar devre dışı."
+  },
+  "3839896321082174284": {
+    "en": "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.",
+    "tr": "Cihazın eşleştirmesi kaldırılamadı. Tekrar deneyin veya Ayarlar'dan Uzaktan Kontrol'ü kapatın."
+  },
+  "3840288336788958671": {
+    "en": "Open Plugins",
+    "tr": "Eklentileri Aç"
+  },
+  "384829269931799378": {
+    "en": "Remote devices connected",
+    "tr": "Uzak cihazlar bağlı"
+  },
+  "3883312190303790545": {
+    "en": "Keyboard Shortcuts",
+    "tr": "Klavye Kısayolları"
+  },
+  "3923327910547173229": {
+    "en": "Zoom",
+    "tr": "Yakınlaştır"
+  },
+  "3936884332117183280": {
+    "en": "Dismiss",
+    "tr": "Kapat"
+  },
+  "3939941833861745482": {
+    "en": "Review hooks before enabling",
+    "tr": "Etkinleştirmeden önce hook'ları incele"
+  },
+  "396639236696597305": {
+    "en": "Signed by $AUTHORITY$",
+    "tr": "İmzalayan: $AUTHORITY$"
+  },
+  "3980668520316310203": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı Google Chrome gerektirir."
+  },
+  "4000846515713770037": {
+    "en": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to $HOST$.",
+    "tr": "Ağınızın proxy sunucusu sesli dikteyi engelledi. Yöneticinizden $HOST$ adresine bağlantılara izin vermesini isteyin."
+  },
+  "4093077312413710520": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome and reloaded {host}.} other {Imported # cookies from Chrome and reloaded {host}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
+  },
+  "4095583948076353798": {
+    "en": "Enable",
+    "tr": "Etkinleştir"
+  },
+  "4184201836704357872": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$ and exempt it from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
+  },
+  "4295068425029057120": {
+    "en": "Voice dictation is busy right now. Try again in a few minutes.",
+    "tr": "Sesli dikte şu anda meşgul. Birkaç dakika içinde tekrar deneyin."
+  },
+  "4307967135585336252": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
+  },
+  "4323085676961152012": {
+    "en": "{COUNT, plural, =1 {Updated # site.} other {Updated # sites.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi.} other {# site güncellendi.}}"
+  },
+  "4379450862681826652": {
+    "en": "Creating worktree",
+    "tr": "Çalışma ağacı oluşturuluyor"
+  },
+  "445032682470280289": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
+  "4455215094575418710": {
+    "en": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into $PRODUCT_NAME$.",
+    "tr": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri $PRODUCT_NAME$ içine aktarın."
+  },
+  "448007231709230084": {
+    "en": "Couldn't generate a new pairing code. Try again.",
+    "tr": "Yeni bir eşleştirme kodu oluşturulamadı. Tekrar deneyin."
+  },
+  "4481661841417724580": {
+    "en": "Configure your interface layout, chat input, application behavior, and workspace defaults.",
+    "tr": "Arayüz düzeninizi, sohbet girişini, uygulama davranışını ve çalışma alanı varsayılanlarını yapılandırın."
+  },
+  "4526448167954491369": {
+    "en": "Using browser and computer",
+    "tr": "Tarayıcı ve bilgisayar kullanılıyor"
+  },
+  "4619005302997284642": {
+    "en": "Unpair $DEVICE_NAME$ ($CLIENT_ID$)",
+    "tr": "$DEVICE_NAME$ ($CLIENT_ID$) cihazının eşleştirmesini kaldır"
+  },
+  "4628739333107730901": {
+    "en": "Configure remote control, network secrets, environment variables, and runtime settings for your local and $SURFACE_NAME$ environments.",
+    "tr": "Yerel ve $SURFACE_NAME$ ortamlarınız için uzaktan kontrol, ağ gizli anahtarları, ortam değişkenleri ve çalışma zamanı ayarlarını yapılandırın."
+  },
+  "4636737725105444629": {
+    "en": "Models & Usage",
+    "tr": "Modeller ve Kullanım"
+  },
+  "4663760856591709091": {
+    "en": "Cancel",
+    "tr": "İptal"
+  },
+  "4702144626257625008": {
+    "en": "Always isn't offered for $APP_NAME$: it runs as a standalone executable without an app bundle.",
+    "tr": "$APP_NAME$ için Her Zaman seçeneği sunulmuyor: uygulama paketi olmadan tek başına bir yürütülebilir dosya olarak çalışır."
+  },
+  "4728483936045511133": {
+    "en": "Import",
+    "tr": "İçe Aktar"
+  },
+  "474353008079941277": {
+    "en": "Your organization's AI spending limit was reached. Ask your admin to raise it.",
+    "tr": "Kuruluşunuzun Yapay Zeka harcama sınırına ulaşıldı. Yöneticinizden artırmasını isteyin."
+  },
+  "4771842561887634584": {
+    "en": "Sign in",
+    "tr": "Oturum aç"
+  },
+  "4794912675877552633": {
+    "en": "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.",
+    "tr": "Tek bir cihaz için tek kullanımlıktır; kod veya QR bağlantısından birini kullanmak ikisinin de süresini doldurur. Geçerli bir kod veya bağlantı içermeyen istekler otomatik olarak reddedilir."
+  },
+  "4807029251384182382": {
+    "en": "Resume to load",
+    "tr": "Yüklemek için devam ettir"
+  },
+  "4822461301179908084": {
+    "en": "{COUNT, plural, =1 {Remote device connected} other {Remote active (#)}}",
+    "tr": "{COUNT, plural, =1 {Uzak cihaz bağlı} other {Uzak bağlantı etkin (#)}}"
+  },
+  "4835814642706730770": {
+    "en": "Scan the QR code or enter the one-time code on your other device to pair automatically.",
+    "tr": "Otomatik eşleştirmek için QR kodunu tarayın veya diğer cihazınızda tek kullanımlık kodu girin."
+  },
+  "4869706068395968667": {
+    "en": "Failed to cancel task",
+    "tr": "Görev iptal edilemedi"
+  },
+  "4910264424429591646": {
+    "en": "Reset zoom (0)",
+    "tr": "Yakınlaştırmayı sıfırla (0)"
+  },
+  "4926176356564562043": {
+    "en": "Resume it to load this recording.",
+    "tr": "Bu kaydı yüklemek için devam ettirin."
+  },
+  "494631719802008543": {
+    "en": "Couldn't import cookies for $SITE$. Try again.",
+    "tr": "$SITE$ için çerezler içe aktarılamadı. Tekrar deneyin."
+  },
+  "499358906049361266": {
+    "en": "Continue your work from another device with Remote Control. Scan the QR code or open the link below.",
+    "tr": "Uzaktan Kontrol ile çalışmanıza başka bir cihazdan devam edin. QR kodunu tarayın veya aşağıdaki bağlantıyı açın."
+  },
+  "5005162089898256510": {
+    "en": "Device unpaired.",
+    "tr": "Cihazın eşleştirmesi kaldırıldı."
+  },
+  "5014758441226241975": {
+    "en": "Configure voice mode and speech dictation preferences.",
+    "tr": "Ses modunu ve konuşma diktesi tercihlerini yapılandırın."
+  },
+  "5057587421187127899": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
+  },
+  "5209538127902331": {
+    "en": "{COUNT, plural, =1 {Couldn't import cookies for # site. Try again.} other {Couldn't import cookies for # sites. Try again.}}",
+    "tr": "{COUNT, plural, =1 {# site için çerezler içe aktarılamadı. Tekrar deneyin.} other {# site için çerezler içe aktarılamadı. Tekrar deneyin.}}"
+  },
+  "5245458190491298905": {
+    "en": "Permissions & domains",
+    "tr": "İzinler ve alan adları"
+  },
+  "5386818823255162781": {
+    "en": "Always allow",
+    "tr": "Her zaman izin ver"
+  },
+  "5446230807387792893": {
+    "en": "Unpair",
+    "tr": "Eşleştirmeyi Kaldır"
+  },
+  "546818768675965174": {
+    "en": "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.",
+    "tr": "Pazar Yeri yüklemeleri uzaktan kullanılamaz. Bu eklentiyi eklemek için bu sohbeti eşleştirilmiş bilgisayarda açın."
+  },
+  "5555152928001011405": {
+    "en": "Application",
+    "tr": "Uygulama"
+  },
+  "561661289264179190": {
+    "en": "No local Chrome profile available. Managed and work profiles are excluded.",
+    "tr": "Kullanılabilir yerel Chrome profili yok. Yönetilen ve iş profilleri hariç tutulur."
+  },
+  "563324567379024353": {
+    "en": "Remote Control link",
+    "tr": "Uzaktan Kontrol bağlantısı"
+  },
+  "5713132358916426968": {
+    "en": "Pairing code expired",
+    "tr": "Eşleştirme kodunun süresi doldu"
+  },
+  "5754677699136656726": {
+    "en": "Resume it to load this artifact.",
+    "tr": "Bu yapıtı yüklemek için devam ettirin."
+  },
+  "5765429936922526690": {
+    "en": "New conversation",
+    "tr": "Yeni görüşme"
+  },
+  "5776689962305908000": {
+    "en": "{COUNT, plural, =1 {Imported # cookie.} other {Imported # cookies.}}",
+    "tr": "{COUNT, plural, =1 {# çerez içe aktarıldı.} other {# çerez içe aktarıldı.}}"
+  },
+  "5793044632772845203": {
+    "en": "Back to Permissions",
+    "tr": "İzinlere Dön"
+  },
+  "5892303954393426062": {
+    "en": "Using computer · $STEP_INTENT$",
+    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$"
+  },
+  "5950100291775452738": {
+    "en": "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.",
+    "tr": "Sesli dikte bu hesap için kullanılamıyor. Hesabınızı kuruluşunuz yönetiyorsa yöneticinizden lisansınızı kontrol etmesini isteyin."
+  },
+  "6043924426462023256": {
+    "en": "Resume it to load this image.",
+    "tr": "Bu görseli yüklemek için devam ettirin."
+  },
+  "6094401447772260166": {
+    "en": "This chat's environment is paused. Click to resume and load this image.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve bu görseli yüklemek için tıklayın."
+  },
+  "6303745758199117605": {
+    "en": "{COUNT, plural, =1 {Updated # site; couldn't import {failedSites}.} other {Updated # sites; couldn't import {failedSites}.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi; {failedSites} içe aktarılamadı.} other {# site güncellendi; {failedSites} içe aktarılamadı.}}"
+  },
+  "6325927621497328993": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalışır, bu nedenle ayrı bir tarayıcı kurulumu gerekmez."
+  },
+  "6378658642688834171": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
+  },
+  "6644337157078237600": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini isteyin."
+  },
+  "6653715117040410178": {
+    "en": "Start a conversation to open this view",
+    "tr": "Bu görünümü açmak için bir görüşme başlatın"
+  },
+  "6701777905940620964": {
+    "en": "Link copied to clipboard",
+    "tr": "Bağlantı panoya kopyalandı"
+  },
+  "6734819067238228978": {
+    "en": "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.",
+    "tr": "Sesli dikte faturalandırması dikkat gerektiriyor. Yöneticinizden kuruluşunuzun faturalandırma ayarlarını kontrol etmesini isteyin."
+  },
+  "6735596843415437593": {
+    "en": "Allow once",
+    "tr": "Bir kez izin ver"
+  },
+  "6867543885865472905": {
+    "en": "Remote device connected",
+    "tr": "Uzak cihaz bağlandı"
+  },
+  "6873746609545273426": {
+    "en": "readDir is not supported by the file system provider",
+    "tr": "readDir dosya sistemi sağlayıcısı tarafından desteklenmiyor"
+  },
+  "688201527145465822": {
+    "en": "Resume it to load this media.",
+    "tr": "Bu medyayı yüklemek için devam ettirin."
+  },
+  "688554520331512298": {
+    "en": "Stop & send",
+    "tr": "Durdur ve gönder"
+  },
+  "689741756541733769": {
+    "en": "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.",
+    "tr": "Ajanın ziyaret edebileceği veya okuyabileceği tüm web siteleri için tek liste. Hem İzinler hem de Tarayıcı bölümünden erişilebilir."
+  },
+  "6936758424511954609": {
+    "en": "Enable $NAME$",
+    "tr": "$NAME$ etkinleştir"
+  },
+  "6955195964993275024": {
+    "en": "Resume it to load this audio file.",
+    "tr": "Bu ses dosyasını yüklemek için devam ettirin."
+  },
+  "6997860937953513232": {
+    "en": "Generate a one-time pairing code or QR link to connect another device.",
+    "tr": "Başka bir cihaz bağlamak için tek kullanımlık eşleştirme kodu veya QR bağlantısı oluşturun."
+  },
+  "6998808325133946561": {
+    "en": "Accept suggestion (Tab)",
+    "tr": "Öneriyi kabul et (Tab)"
+  },
+  "703555195872920335": {
+    "en": "Using computer · $APPS$",
+    "tr": "Bilgisayar kullanılıyor · $APPS$"
+  },
+  "7047965045504099194": {
+    "en": "The voice dictation quota for this account is used up. Try again later.",
+    "tr": "Bu hesap için sesli dikte kotası doldu. Daha sonra tekrar deneyin."
+  },
+  "7098821259630272266": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
+  "7216536496978098181": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName} and reloaded {host}.} other {Imported # cookies from Chrome {profileName} and reloaded {host}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
+  },
+  "7297497266980708729": {
+    "en": "Resume it to browse workspace files.",
+    "tr": "Çalışma alanı dosyalarına göz atmak için devam ettirin."
+  },
+  "732418902753408147": {
+    "en": "The list of remote devices is not available right now. Devices may still be connected.",
+    "tr": "Uzak cihazlar listesi şu anda kullanılamıyor. Cihazlar hâlâ bağlı olabilir."
+  },
+  "7358715509674341277": {
+    "en": "Using computer · $APPS$ · Thinking ($SECONDS$s)…",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor ($SECONDS$ sn)…"
+  },
+  "7524263385829537268": {
+    "en": "Needs review",
+    "tr": "İnceleme gerekiyor"
+  },
+  "7569867879409378435": {
+    "en": "One-time link — don't share in chat",
+    "tr": "Tek kullanımlık bağlantı — sohbette paylaşmayın"
+  },
+  "7620074361090005585": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires $START_LINK$Google Chrome$END_LINK$.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı $START_LINK$Google Chrome$END_LINK$ gerektirir."
+  },
+  "7665560881127716962": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for 1 site; couldn't import {failedSites}.} other {Imported # cookies for 1 site; couldn't import {failedSites}.}}",
+    "tr": "{COUNT, plural, =1 {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.} other {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.}}"
+  },
+  "7707103414423481088": {
+    "en": "Preferences",
+    "tr": "Tercihler"
+  },
+  "7712237408260541704": {
+    "en": "Always on",
+    "tr": "Her zaman açık"
+  },
+  "7760426636554076679": {
+    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts, and reuse $REUSED_RESOURCES$",
+    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
+  },
+  "7777877650652886251": {
+    "en": "Path unavailable",
+    "tr": "Yol kullanılamıyor"
+  },
+  "7826610741168115706": {
+    "en": "This plugin may be uninstalled, disabled, or unavailable in your current conversation.",
+    "tr": "Bu eklenti kaldırılmış, devre dışı bırakılmış veya geçerli görüşmenizde kullanılamıyor olabilir."
+  },
+  "7834774376018253394": {
+    "en": "Permissions",
+    "tr": "İzinler"
+  },
+  "7894637259385807105": {
+    "en": "{COUNT, plural, =1 {# app} other {# apps}}",
+    "tr": "{COUNT, plural, =1 {# uygulama} other {# uygulama}}"
+  },
+  "7907746109680373655": {
+    "en": "Using computer · Thinking ($SECONDS$s)…",
+    "tr": "Bilgisayar kullanılıyor · Düşünüyor ($SECONDS$ sn)…"
+  },
+  "7955419686319548323": {
+    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts",
+    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur"
+  },
+  "8004208478229098321": {
+    "en": "Using computer · $APPS$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ ($SECONDS$ sn)"
+  },
+  "8007790104604814909": {
+    "en": "{COUNT, plural, =1 {Allow for # hour} other {Allow for # hours}}",
+    "tr": "{COUNT, plural, =1 {# saat izin ver} other {# saat izin ver}}"
+  },
+  "802633163469456459": {
+    "en": "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.",
+    "tr": "Önceki 10 haneli kod değiştirildi. Daha önceki kullanılmamış QR bağlantıları süreleri dolana kadar geçerli kalır."
+  },
+  "8053857304041752546": {
+    "en": "Voice",
+    "tr": "Ses"
+  },
+  "8214749916995685911": {
+    "en": "10-digit pairing code",
+    "tr": "10 haneli eşleştirme kodu"
+  },
+  "8292242048873528977": {
+    "en": "Preparing pairing code…",
+    "tr": "Eşleştirme kodu hazırlanıyor…"
+  },
+  "8309531407070670016": {
+    "en": "Open $NAME$ automation details",
+    "tr": "$NAME$ otomasyon ayrıntılarını aç"
+  },
+  "8355879113977266649": {
+    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts, and reuse $REUSED_RESOURCES$",
+    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
+  },
+  "8361758500361317914": {
+    "en": "Copy code",
+    "tr": "Kodu kopyala"
+  },
+  "8436904574568267536": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome.} other {Imported # cookies from Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı.} other {Chrome'dan # çerez içe aktarıldı.}}"
+  },
+  "8454658528981788667": {
+    "en": "Import",
+    "tr": "İçe Aktar"
+  },
+  "8548169246951359360": {
+    "en": "New code",
+    "tr": "Yeni kod"
+  },
+  "8584512639648013561": {
+    "en": "Generate new code",
+    "tr": "Yeni kod oluştur"
+  },
+  "8627755213116333014": {
+    "en": "Click to resume",
+    "tr": "Devam ettirmek için tıklayın"
+  },
+  "8732855400693446848": {
+    "en": "Voice",
+    "tr": "Ses"
+  },
+  "8805965982805277669": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
+  },
+  "8814867342377341775": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
+  "8854413849871226586": {
+    "en": "Unpairing…",
+    "tr": "Eşleştirme kaldırılıyor…"
+  },
+  "8879338715999371972": {
+    "en": "Plugin view unavailable",
+    "tr": "Eklenti görünümü kullanılamıyor"
+  },
+  "8921965537745291633": {
+    "en": "Unable to load image: $ERROR$",
+    "tr": "Görsel yüklenemiyor: $ERROR$"
+  },
+  "8965444998792632376": {
+    "en": "{COUNT, plural, =1 {Updated # site. No cookies found for {emptySites} in Chrome.} other {Updated # sites. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.} other {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.}}"
+  },
+  "9029964588534721086": {
+    "en": "Couldn't prepare a pairing code. Try again.",
+    "tr": "Eşleştirme kodu hazırlanamadı. Tekrar deneyin."
+  },
+  "9073035632505576866": {
+    "en": "Include $PLUGIN_NAME$ in bundle",
+    "tr": "$PLUGIN_NAME$ eklentisini pakete dahil et"
+  },
+  "9137091546875428754": {
+    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts",
+    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur"
+  },
+  "9170554594916299913": {
+    "en": "Continue",
+    "tr": "Devam Et"
+  },
+  "9172649165808686822": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden sesli dikte hizmeti için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
+  },
+  "9192178776576062543": {
+    "en": "Always allow '$PATTERN$'",
+    "tr": "'$PATTERN$' için her zaman izin ver"
+  }
+}
