@@ -1,0 +1,23 @@
+# Değişiklik Günlüğü / Changelog
+
+Bu projedeki önemli değişiklikler bu dosyada belgelenmektedir. Format [Keep a Changelog](https://keepachangelog.com/tr/1.0.0/) ilkelerini temel alır.
+
+All notable changes to this project are documented in this file. Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+---
+
+## [1.0.0] - 2026-12-22
+
+### Doğrulanan Sürümler / Verified Versions
+- **Google Antigravity Desktop:** `2.42.0`
+- **Google Antigravity IDE:** `2.10.0`
+
+### Eklenenler / Added
+- **Desktop Yerelleştirme (`%98,24`):** Google'ın gömülü resmi `i18n/tr.json` kataloğu etkinleştirildi ve eksik kalan `722` anahtar `tr_overrides.json` ile tamamlandı (`7.182 / 7.311` anahtar).
+- **Electron Kabuk Çevirileri (`%100`):** Üst menüler (*Dosya, Düzen, Görünüm, Pencere, Yardım*), WSL menüsü, sistem tepsisi ajan sayacı, güncelleyici iletişim kutuları ve Ayarlar düzen kartları (*Bilgi Çalışması / Yazılım Mühendisliği*) Türkçeleştirildi.
+- **Kapsam Kilitli Pazar Yeri & Beceriler Katmanı (`104` çeviri):** Sunucudan canlı gelen Pazar Yeri rafları, resmi/partner eklentiler ve yerleşik beceriler `marketplace_tr.json` ile çevrildi. Sohbet mesajlarına ve kod bloklarına dokunmaz; çevrilen metnin üzerine fareyle gelindiğinde orijinal İngilizce metni `title` ipucu olarak gösterir.
+- **IDE Yerelleştirme (`%91,9`):** Resmi VS Code Türkçe dil paketi (`ms-ceintl.vscode-language-pack-tr-*`) ile `230` Antigravity'ye özel çeviri (`ide_tr_overrides.json`) birleştirilerek `[Unsupported]` uyarısı vermeden uygulandı (`15.214 / 16.558` metin).
+- **Sıfır Bağımlılıklı Saf Python Motor (`patcher.py`):** Node.js veya harici paket gerektirmeden ASAR yeniden paketleme, SHA-256 blok bütünlüğü doğrulama, otomatik yedekleme ve güncelleme sonrası eski yedeğin yeni sürümün üzerine yazılmasını engelleyen güvenlik kilidi.
+- **Tek Tıkla Kurulum ve Geri Dönüş:** `Türkçeyama.bat` ve `Orijinalinedön.bat` başlatıcıları (Antigravity'nin gömülü Python çalışma zamanını otomatik algılar).
+- **Otomatik Testler ve CI:** Python standart kütüphanesiyle yazılmış `unittest` test paketi (`tests/test_patcher.py`) ve Windows / Ubuntu matrisli GitHub Actions iş akışı (`.github/workflows/ci.yml`).
+- **Sürüm Paketleme ve Dokümantasyon:** `docs/preview.svg` önce/sonra önizleme görseli, README rozetleri, `CHANGELOG.md` ve `SHA256SUMS.txt` doğrulamalı `v1.0.0` sürüm paketi.

@@ -1,10 +1,23 @@
 # Google Antigravity Türkçe Yama / Turkish Localization Patch
 
+<div align="center">
+
+[![CI Tests](https://github.com/CayefYasin/antigravity-turkce-yama/actions/workflows/ci.yml/badge.svg)](https://github.com/CayefYasin/antigravity-turkce-yama/actions/workflows/ci.yml)
+[![Latest Release](https://img.shields.io/github/v/release/CayefYasin/antigravity-turkce-yama?color=blue&label=Release)](https://github.com/CayefYasin/antigravity-turkce-yama/releases/latest)
+[![Desktop 2.42.0](https://img.shields.io/badge/Desktop-2.42.0-38bdf8.svg)](CHANGELOG.md)
+[![IDE 2.10.0](https://img.shields.io/badge/IDE-2.10.0-818cf8.svg)](CHANGELOG.md)
+[![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-Pure%20Python-22c55e.svg)](#kurulum-adımları)
+[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
+
+[📥 **Son Sürümü İndir (Releases)**](https://github.com/CayefYasin/antigravity-turkce-yama/releases/latest) • [📋 **Değişiklik Günlüğü (Changelog)**](CHANGELOG.md) • [🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english)
+
+</div>
+
 > **Antigravity Desktop (2.42.0)** & **Antigravity IDE (2.10.0)** için sıfır dış bağımlılıklı, şeffaf, tek tıkla kurulabilen ve tamamen geri alınabilir Türkçe yerelleştirme yaması.
 >
 > *Zero-dependency, transparent, one-click, and fully reversible Turkish localization patch for **Google Antigravity Desktop (2.42.0)** and **Antigravity IDE (2.10.0)**.*
 
-[🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english)
+![Google Antigravity Türkçe Yama Önizleme](docs/preview.svg)
 
 ---
 
@@ -27,7 +40,7 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 - **%100 Çevrimdışı ve Anlık:** Çeviriler doğrudan `marketplace_tr.json` üzerinden yerel olarak uygulanır; harici çeviri API'lerine hiçbir istek gönderilmez.
 
 ### Kurulum Adımları
-1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve **ZIP dosyasını mutlaka bir klasöre çıkarın** *(ZIP içinden doğrudan çalıştırmayın)*.
+1. [**Releases (Son Sürüm)**](https://github.com/CayefYasin/antigravity-turkce-yama/releases/latest) sayfasından hazır yama ZIP dosyasını (`antigravity-turkce-yama-v*.zip`) indirin *(isterseniz `SHA256SUMS.txt` ile bütünlüğünü doğrulayabilirsiniz; alternatif olarak `git clone` da kullanabilirsiniz)* ve **ZIP dosyasını mutlaka bir klasöre çıkarın** *(ZIP içinden doğrudan çalıştırmayın)*.
 2. **Node.js veya harici paket gerekmez:** Sisteminizde Python 3 kurulu olmasa bile yama betiği Antigravity'nin kendi içindeki yerleşik Python'ı otomatik olarak kullanır.
 3. **Antigravity** (ve kullanıyorsanız **Antigravity IDE**) uygulamasını sağ alttaki sistem tepsisi simgesi dahil tamamen kapatın. *(Program açıkken işlem güvenlik nedeniyle otomatik olarak durdurulur.)*
 4. **`Türkçeyama.bat`** dosyasına çift tıklayın.
@@ -46,6 +59,10 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 - `tr_overrides.json` — Google'ın yerel `i18n/tr.json` kataloğunda eksik kalan 722 metin için ek Türkçe çeviriler.
 - `marketplace_tr.json` — Pazar Yeri kategori rafları, resmi/partner eklentiler ve yerleşik beceriler için 104 kapsam kilitli çeviri.
 - `ide_tr_overrides.json` — Antigravity IDE'ye özel 230 arayüz çevirisi.
+- `CHANGELOG.md` — Doğrulanan Antigravity sürümleri ve değişiklik günlüğü.
+- `docs/preview.svg` — README önce/sonra önizleme görseli.
+- `tests/test_patcher.py` — Standart kütüphane tabanlı otomatik birim test paketi (katalog, placeholder, ASAR, yama/geri yükleme testleri).
+- `.github/workflows/ci.yml` — Windows ve Ubuntu üzerinde çalışan GitHub Actions CI iş akışı.
 - `backups/` — İlk çalıştırmada yerel olarak oluşturulur (depoya dahil edilmez).
 
 ---
@@ -69,7 +86,7 @@ Because Marketplace plugin and skill descriptions are fetched dynamically from t
 - **100% Offline & Instant:** Powered locally by `marketplace_tr.json` with zero external API calls.
 
 ### Installation Steps
-1. Download this repository (**Code → Download ZIP** or `git clone`) and **extract the ZIP to a folder** *(do not run directly from inside a ZIP archive)*.
+1. Download the ready-to-use patch ZIP (`antigravity-turkce-yama-v*.zip`) from [**Releases (Latest)**](https://github.com/CayefYasin/antigravity-turkce-yama/releases/latest) *(optionally verify its checksum using `SHA256SUMS.txt`, or use `git clone` as an alternative)* and **extract the ZIP to a folder** *(do not run directly from inside a ZIP archive)*.
 2. **No Node.js or external dependencies required:** Even if Python 3 is not installed globally, the batch launcher automatically detects and uses Antigravity's bundled Python runtime.
 3. Completely close **Antigravity** (and **Antigravity IDE**, if installed), including the system tray icon. *(The patcher safely aborts if either process is running.)*
 4. Double-click **`Türkçeyama.bat`**.
@@ -88,6 +105,10 @@ Because Marketplace plugin and skill descriptions are fetched dynamically from t
 - `tr_overrides.json` — 722 additional Turkish translations complementing Google's built-in `i18n/tr.json`.
 - `marketplace_tr.json` — 104 scoped translations for Marketplace shelves, plugins, and built-in skills.
 - `ide_tr_overrides.json` — 230 Antigravity IDE-specific translations.
+- `CHANGELOG.md` — Verified Antigravity versions and release changelog.
+- `docs/preview.svg` — Before/after visual preview shown in the README.
+- `tests/test_patcher.py` — Pure stdlib automated unit test suite (catalogs, placeholders, ASAR round-trip, patch/restore guards).
+- `.github/workflows/ci.yml` — GitHub Actions CI workflow running on Windows and Ubuntu.
 - `backups/` — Created locally on first run (ignored by Git).
 
 ---
