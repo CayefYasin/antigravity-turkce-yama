@@ -33,7 +33,7 @@
 | **Electron Üst Menüleri & Sistem Tepsisi** | **%100** | Dosya/Düzen/Görünüm/Pencere/Yardım menüleri, WSL menüsü, sistem tepsisi ajan sayacı ve güncelleyici mesajları |
 | **Sabit Arayüz Düzeni Kartları** | **%100** | Ayarlar'daki *Knowledge Work* (*Bilgi Çalışması*) / *Software Engineering* (*Yazılım Mühendisliği*) kartları |
 | **Pazar Yeri & Beceriler (Yeni)** | **104 çeviri** (Kapsam Kilitli) | Tüm 10 Pazar Yeri kategori rafı, resmi/partner eklentiler ve yerleşik beceriler (`marketplace_tr.json`) |
-| **Antigravity IDE (`2.10.0`)** | **%91,9** (`15.214 / 16.558` metin) | VS Code resmi Türkçe dil paketi + 230 Antigravity'ye özel çeviri (`ide_tr_overrides.json`) — `[Unsupported]` uyarısı vermez |
+| **Antigravity IDE (`2.10.0`)** | **%91,9** (`15.214 / 16.558` metin) | VS Code resmi Türkçe dil paketi + 239 Antigravity'ye özel çeviri (`ide_tr_overrides.json`, üst menü dahil) + gömülü Ajan Paneli `i18n/tr.json` yönlendirmesi (`out/main.js`) — `[Unsupported]` uyarısı vermez |
 
 ### Öne Çıkan Yenilik: Kapsam Kilitli Pazar Yeri ve Beceri Çeviri Katmanı
 Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olarak geldiği için normal yerel dil dosyasında yer almaz. Bu yama, performansı ve sohbet deneyimini korumak için özel bir **Kapsam Kilitli (Scoped)** çeviri katmanı kullanır:
@@ -48,7 +48,7 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 4. **`Türkçeyama.bat`** dosyasına çift tıklayın.
 5. İşlem tamamlandı mesajını gördükten sonra Antigravity'yi yeniden açın.
 
-> **Not (Antigravity IDE için):** Bilgisayarınızda resmi VS Code Türkçe dil paketi (`ms-ceintl.vscode-language-pack-tr-*`) kuruluysa IDE arayüzü **%91,9** oranında Türkçeleşir; kurulu değilse yalnızca Antigravity'ye özel 230 metin uygulanır.
+> **Not (Antigravity IDE için):** Bilgisayarınızda resmi VS Code Türkçe dil paketi (`ms-ceintl.vscode-language-pack-tr-*`) kuruluysa IDE arayüzü **%91,9** oranında Türkçeleşir; kurulu değilse yalnızca Antigravity'ye özel 239 metin uygulanır. Gömülü Ajan Paneli (`out/main.js`) her iki durumda da Türkçe `i18n/tr.json` ve ek çevirilerle açılır.
 
 ### Güncelleme Sonrası ve Orijinaline Dönme
 - **Yeni Sürüm Güncellemeleri:** Google Antigravity yeni bir sürüme güncellendiğinde uygulama dosyaları (`app.asar` / `nls.messages.json`) doğal olarak orijinal İngilizce hâline sıfırlanır. Güncelleme sonrası uygulamayı kapatıp **`Türkçeyama.bat`** dosyasını yeniden çalıştırmanız yeterlidir; araç yeni sürümün orijinalini otomatik yedekler ve yamayı tekrar uygular. Yeni Antigravity sürümleri çıktıkça bu depo da yeni metinlerle güncellenecektir.
@@ -60,7 +60,7 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 - `patcher.py` — Saf Python (standart kütüphane) ile ASAR paketleme, SHA-256 doğrulama, yedekleme ve IDE dil dosyası oluşturucu.
 - `tr_overrides.json` — Google'ın yerel `i18n/tr.json` kataloğunda eksik kalan 722 metin için ek Türkçe çeviriler.
 - `marketplace_tr.json` — Pazar Yeri kategori rafları, resmi/partner eklentiler ve yerleşik beceriler için 104 kapsam kilitli çeviri.
-- `ide_tr_overrides.json` — Antigravity IDE'ye özel 230 arayüz çevirisi.
+- `ide_tr_overrides.json` — Antigravity IDE'ye özel 239 arayüz çevirisi (üst menü çubuğu dahil).
 - `CHANGELOG.md` — Doğrulanan Antigravity sürümleri ve değişiklik günlüğü.
 - `docs/screenshot-settings.png` & `docs/screenshot-marketplace.jpg` — README ekran görüntüleri (Ayarlar ve Pazar Yeri).
 - `tests/test_patcher.py` — Standart kütüphane tabanlı otomatik birim test paketi (katalog, placeholder, ASAR, yama/geri yükleme testleri).
@@ -79,7 +79,7 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 | **Electron Top Menus & System Tray** | **100%** | File/Edit/View/Window/Help menus, WSL menu, tray agent counter, and updater messages |
 | **Hardcoded Interface Layout Cards** | **100%** | *Knowledge Work* / *Software Engineering* mode cards in Settings |
 | **Marketplace & Skills (New)** | **104 translations** (Scoped) | All 10 Marketplace shelves, official/partner plugins, and built-in skills (`marketplace_tr.json`) |
-| **Antigravity IDE (`2.10.0`)** | **91.9%** (`15,214 / 16,558` strings) | Combines VS Code Turkish Language Pack + 230 Antigravity-specific overrides (`ide_tr_overrides.json`) — zero `[Unsupported]` checksum warnings |
+| **Antigravity IDE (`2.10.0`)** | **91.9%** (`15,214 / 16,558` strings) | Combines VS Code Turkish Language Pack + 239 Antigravity-specific overrides (`ide_tr_overrides.json`, incl. top menu bar) + embedded Agent Side Panel `i18n/tr.json` redirect (`out/main.js`) — zero `[Unsupported]` checksum warnings |
 
 ### Highlight: Scoped Marketplace & Skills Translation Layer
 Because Marketplace plugin and skill descriptions are fetched dynamically from the server, they are not part of the local i18n JSON bundle. This patch introduces a lightweight **Scoped DOM Translation Layer**:
@@ -94,7 +94,7 @@ Because Marketplace plugin and skill descriptions are fetched dynamically from t
 4. Double-click **`Türkçeyama.bat`**.
 5. Once you see the completion message, reopen Antigravity.
 
-> **Note (Antigravity IDE):** If the official VS Code Turkish Language Pack (`ms-ceintl.vscode-language-pack-tr-*`) is installed on your machine, the IDE reaches **91.9%** Turkish coverage; otherwise, the 230 Antigravity-specific strings are still translated.
+> **Note (Antigravity IDE):** If the official VS Code Turkish Language Pack (`ms-ceintl.vscode-language-pack-tr-*`) is installed on your machine, the IDE reaches **91.9%** Turkish coverage; otherwise, the 239 Antigravity-specific strings are still translated. The embedded Agent Side Panel (`out/main.js`) receives Turkish `i18n/tr.json` and overrides in either case.
 
 ### After App Updates & Restoring Original Files
 - **App Updates:** Whenever Google Antigravity updates to a new version, `app.asar` and `nls.messages.json` are reset to English. Simply close Antigravity and re-run **`Türkçeyama.bat`** — it automatically detects the fresh version, updates your local backup, and re-applies the patch cleanly. This repository will also be updated as new Antigravity releases add new UI strings.
@@ -106,7 +106,7 @@ Because Marketplace plugin and skill descriptions are fetched dynamically from t
 - `patcher.py` — Pure Python (stdlib only) ASAR repacker with SHA-256 integrity recalculation, smart backup manager, and IDE NLS builder.
 - `tr_overrides.json` — 722 additional Turkish translations complementing Google's built-in `i18n/tr.json`.
 - `marketplace_tr.json` — 104 scoped translations for Marketplace shelves, plugins, and built-in skills.
-- `ide_tr_overrides.json` — 230 Antigravity IDE-specific translations.
+- `ide_tr_overrides.json` — 239 Antigravity IDE-specific translations (including top menu bar).
 - `CHANGELOG.md` — Verified Antigravity versions and release changelog.
 - `docs/screenshot-settings.png` & `docs/screenshot-marketplace.jpg` — Real app screenshots shown in the README (Settings and Marketplace).
 - `tests/test_patcher.py` — Pure stdlib automated unit test suite (catalogs, placeholders, ASAR round-trip, patch/restore guards).

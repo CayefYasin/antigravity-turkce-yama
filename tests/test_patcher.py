@@ -181,7 +181,10 @@ class TestTranslationCatalogs(unittest.TestCase):
                     f"IDE placeholder uyuşmazlığı: {mod}/{key} ({en_text!r} vs {tr_text!r})",
                 )
                 total += 1
-        self.assertEqual(total, 230)
+        self.assertEqual(total, 239)
+        menubar = data.get("vs/workbench/browser/parts/titlebar/menubarControl", {})
+        self.assertIn("mFile", menubar)
+        self.assertIn("mHelp", menubar)
 
     def test_marketplace_tr_valid(self) -> None:
         data = patcher.load_json(os.path.join(REPO_ROOT, "marketplace_tr.json"))
@@ -369,9 +372,17 @@ class TestIdePatchAndRestore(unittest.TestCase):
                 "Keep English",
             ]
             msgs_path = os.path.join(out_dir, "nls.messages.json")
+            main_js_path = os.path.join(out_dir, "main.js")
             patcher.save_json(os.path.join(out_dir, "nls.keys.json"), keys, indent=None)
             patcher.save_json(msgs_path, orig_msgs, indent=None)
+            orig_main_js = (
+                'import{session as $P}from"electron";'
+                "$P.defaultSession.webRequest.onBeforeRequest((m,g)=>{return g({cancel:!1})});\n"
+            )
+            with open(main_js_path, "w", encoding="utf-8") as mf:
+                mf.write(orig_main_js)
             orig_sha = patcher.sha256_file(msgs_path)
+            orig_main_sha = patcher.sha256_file(main_js_path)
 
             ide_overrides = {
                 "vs/mod/antigravity": {
@@ -379,6 +390,8 @@ class TestIdePatchAndRestore(unittest.TestCase):
                     "k.mismatch": {"en": "Delete {0} items from {1}", "tr": "Sil {0}"},
                 }
             }
+            tr_sample = {"1": {"en": "No Project", "tr": "Proje Yok"}}
+            mkt_sample = {"Plugins": "Eklentiler"}
             mock_vs_pack = {
                 "vs/mod/core": {"k.vscode": "Dosyayı Kaydet"},
             }
@@ -387,7 +400,9 @@ class TestIdePatchAndRestore(unittest.TestCase):
             with mock.patch.object(
                 patcher, "find_vscode_tr_pack", return_value=("mock/main.i18n.json", mock_vs_pack)
             ), redirect_stdout(io.StringIO()):
-                patcher.apply_ide(ide_dir, backup_dir, state, ide_overrides)
+                patcher.apply_ide(
+                    ide_dir, backup_dir, state, ide_overrides, tr_sample, mkt_sample
+                )
 
             patched_msgs = patcher.load_json(msgs_path)
             self.assertEqual(
@@ -401,18 +416,40 @@ class TestIdePatchAndRestore(unittest.TestCase):
             )
             self.assertEqual(patcher.get_ide_version(ide_dir), "2.10.0")
 
+            with open(main_js_path, "r", encoding="utf-8") as mf:
+                patched_main_js = mf.read()
+            self.assertIn(patcher.PATCH_MARKER, patched_main_js)
+            self.assertIn('redirectURL:m.url.replace("/i18n/en.json","/i18n/tr.json")', patched_main_js)
+            self.assertIn("session-created", patched_main_js)
+            first_main_patched_sha = patcher.sha256_file(main_js_path)
+
+            # Tekrar uygulama (idempotent, yedekten temiz oluşturma)
+            with mock.patch.object(
+                patcher, "find_vscode_tr_pack", return_value=("mock/main.i18n.json", mock_vs_pack)
+            ), redirect_stdout(io.StringIO()):
+                patcher.apply_ide(
+                    ide_dir, backup_dir, state, ide_overrides, tr_sample, mkt_sample
+                )
+            self.assertEqual(patcher.sha256_file(main_js_path), first_main_patched_sha)
+
             # Geri yükleme
             with redirect_stdout(io.StringIO()):
                 patcher.restore_ide(ide_dir, backup_dir, state, force=False)
             self.assertEqual(patcher.sha256_file(msgs_path), orig_sha)
+            self.assertEqual(patcher.sha256_file(main_js_path), orig_main_sha)
 
             # Güncelleme güvenlik kilidi: dışarıdan değişen dosya üzerine yazılmamalı
             newer_msgs = ["New v2.11 string", "B", "C", "D"]
             patcher.save_json(msgs_path, newer_msgs, indent=None)
             newer_sha = patcher.sha256_file(msgs_path)
+            newer_main_js = "// newer IDE v2.11 main.js\n"
+            with open(main_js_path, "w", encoding="utf-8") as mf:
+                mf.write(newer_main_js)
+            newer_main_sha = patcher.sha256_file(main_js_path)
             with redirect_stdout(io.StringIO()):
                 patcher.restore_ide(ide_dir, backup_dir, state, force=False)
             self.assertEqual(patcher.sha256_file(msgs_path), newer_sha)
+            self.assertEqual(patcher.sha256_file(main_js_path), newer_main_sha)
 
 
 class TestRepoFiles(unittest.TestCase):

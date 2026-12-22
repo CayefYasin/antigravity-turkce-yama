@@ -734,11 +734,90 @@ def apply_desktop(
         print(f"  ! Uyarı: {w}")
 
 
+def patch_ide_main_js_content(
+    main_js: str,
+    tr_overrides: dict[str, dict[str, str]],
+    marketplace_tr: dict[str, str] | None = None,
+) -> tuple[str, list[str]]:
+    """IDE out/main.js içine gömülü Ajan Paneli için i18n yönlendirme ve ek çeviri kancasını ekler."""
+    warnings: list[str] = []
+    pattern = re.compile(
+        r"(\.defaultSession\.webRequest\.onBeforeRequest\(\((\w+),(\w+)\)=>\{)"
+    )
+
+    def inject_redirect(match: re.Match[str]) -> str:
+        prefix, req_var, cb_var = match.group(1), match.group(2), match.group(3)
+        return (
+            f"{prefix}try{{if(({req_var}.url.startsWith(\"http://127.0.0.1:\")||"
+            f"{req_var}.url.startsWith(\"http://localhost:\"))&&"
+            f"{req_var}.url.includes(\"/i18n/en.json\")){{"
+            f"return {cb_var}({{redirectURL:{req_var}.url.replace(\"/i18n/en.json\",\"/i18n/tr.json\")}});}}}}catch{{}}"
+        )
+
+    patched, count = pattern.subn(inject_redirect, main_js, count=1)
+    if count == 0:
+        warnings.append("Beklenen kod parçası bulunamadı (IDE out/main.js:onBeforeRequest)")
+
+    main_world_js = build_main_world_hook_js(tr_overrides, marketplace_tr or {})
+    hook_block = (
+        f"\n{PATCH_MARKER}\n"
+        'import { app as __agyTrApp, webFrameMain as __agyTrWebFrameMain } from "electron";\n'
+        "(() => {\n"
+        "  try {\n"
+        f"    const __AGY_TR_SCRIPT__ = {json.dumps(main_world_js)};\n"
+        '    const __isLocalHubUrl = (u) => typeof u === "string" && (u.startsWith("http://127.0.0.1:") || u.startsWith("http://localhost:"));\n'
+        "    const __injectFrame = (frame) => {\n"
+        "      try {\n"
+        "        if (frame && __isLocalHubUrl(frame.url)) {\n"
+        "          Promise.resolve(frame.executeJavaScript(__AGY_TR_SCRIPT__)).catch(() => {});\n"
+        "        }\n"
+        "      } catch {}\n"
+        "    };\n"
+        '    __agyTrApp.on("session-created", (sess) => {\n'
+        "      try {\n"
+        '        sess.webRequest.onBeforeRequest(\n'
+        '          { urls: ["http://127.0.0.1:*/i18n/en.json*", "http://localhost:*/i18n/en.json*"] },\n'
+        '          (details, callback) => { callback({ redirectURL: details.url.replace("/i18n/en.json", "/i18n/tr.json") }); }\n'
+        "        );\n"
+        "      } catch {}\n"
+        "    });\n"
+        '    __agyTrApp.on("web-contents-created", (_ev, wc) => {\n'
+        "      try {\n"
+        '        wc.on("did-frame-navigate", (_e, url, _code, _status, _isMain, pid, rid) => {\n'
+        "          try {\n"
+        "            if (__isLocalHubUrl(url)) {\n"
+        "              const frame = __agyTrWebFrameMain?.fromId?.(pid, rid);\n"
+        "              if (frame) Promise.resolve(frame.executeJavaScript(__AGY_TR_SCRIPT__)).catch(() => {});\n"
+        "            }\n"
+        "          } catch {}\n"
+        "        });\n"
+        '        wc.on("did-frame-finish-load", (_e, _isMain, pid, rid) => {\n'
+        "          try {\n"
+        "            __injectFrame(__agyTrWebFrameMain?.fromId?.(pid, rid));\n"
+        "          } catch {}\n"
+        "        });\n"
+        '        wc.on("dom-ready", () => {\n'
+        "          try {\n"
+        "            if (__isLocalHubUrl(wc.getURL())) {\n"
+        "              Promise.resolve(wc.executeJavaScript(__AGY_TR_SCRIPT__)).catch(() => {});\n"
+        "            }\n"
+        "          } catch {}\n"
+        "        });\n"
+        "      } catch {}\n"
+        "    });\n"
+        "  } catch {}\n"
+        "})();\n"
+    )
+    return patched + hook_block, warnings
+
+
 def apply_ide(
     ide_dir: str,
     backup_dir: str,
     state: dict[str, Any],
     ide_overrides: dict[str, dict[str, dict[str, str]]],
+    tr_overrides: dict[str, dict[str, str]] | None = None,
+    marketplace_tr: dict[str, str] | None = None,
 ) -> None:
     out_dir = os.path.join(ide_dir, "resources", "app", "out")
     keys_path = os.path.join(out_dir, "nls.keys.json")
@@ -818,6 +897,53 @@ def apply_ide(
         f"[VS Code: {cnt_vscode}, Antigravity özel: {cnt_override}]"
     )
 
+    main_js_path = os.path.join(out_dir, "main.js")
+    if os.path.isfile(main_js_path):
+        backup_main = os.path.join(backup_dir, "ide", "main.js.orig")
+        os.makedirs(os.path.dirname(backup_main), exist_ok=True)
+        with open(main_js_path, "r", encoding="utf-8", errors="replace") as f:
+            cur_main_text = f.read()
+        main_currently_patched = PATCH_MARKER in cur_main_text
+
+        if not main_currently_patched:
+            shutil.copy2(main_js_path, backup_main)
+            main_orig_sha = sha256_file(backup_main)
+            print("[IDE] Orijinal out/main.js yedeklendi.")
+        else:
+            if not os.path.isfile(backup_main):
+                raise RuntimeError(
+                    "IDE out/main.js zaten yamalı görünüyor ancak orijinal yedek bulunamadı! "
+                    "Güncelleme veya yeniden kurulum sonrası tekrar deneyin."
+                )
+            with open(backup_main, "r", encoding="utf-8", errors="replace") as bf:
+                if PATCH_MARKER in bf.read():
+                    raise RuntimeError("Yedek IDE out/main.js bozuk veya yamalı; işlem durduruldu.")
+            main_orig_sha = state.get("ide", {}).get("main_orig_sha256") or sha256_file(backup_main)
+            print("[IDE] Mevcut out/main.js yaması güncelleniyor (orijinal yedekten).")
+
+        with open(backup_main, "r", encoding="utf-8") as bf:
+            orig_main_text = bf.read()
+        patched_main_text, main_warnings = patch_ide_main_js_content(
+            orig_main_text, tr_overrides or {}, marketplace_tr
+        )
+        tmp_main = main_js_path + ".tmp"
+        with open(tmp_main, "w", encoding="utf-8") as out_f:
+            out_f.write(patched_main_text)
+        os.replace(tmp_main, main_js_path)
+        main_patched_sha = sha256_file(main_js_path)
+
+        state["ide"].update(
+            {
+                "main_path": main_js_path,
+                "main_backup_path": backup_main,
+                "main_orig_sha256": main_orig_sha,
+                "main_patched_sha256": main_patched_sha,
+            }
+        )
+        print("[IDE] Ajan paneli (out/main.js) i18n yönlendirmesi ve ek çeviriler uygulandı.")
+        for w in main_warnings:
+            print(f"  ! Uyarı: {w}")
+
 
 def restore_desktop(
     desktop_dir: str, backup_dir: str, state: dict[str, Any], force: bool = False
@@ -845,26 +971,41 @@ def restore_desktop(
 def restore_ide(
     ide_dir: str, backup_dir: str, state: dict[str, Any], force: bool = False
 ) -> None:
-    msgs_path = os.path.join(ide_dir, "resources", "app", "out", "nls.messages.json")
+    out_dir = os.path.join(ide_dir, "resources", "app", "out")
+    msgs_path = os.path.join(out_dir, "nls.messages.json")
     backup_msgs = os.path.join(backup_dir, "ide", "nls.messages.json.orig")
-    if not os.path.isfile(msgs_path):
+    if os.path.isfile(msgs_path):
+        if os.path.isfile(backup_msgs):
+            cur_sha = sha256_file(msgs_path)
+            patched_sha = state.get("ide", {}).get("patched_sha256")
+            if not force and (not patched_sha or cur_sha != patched_sha):
+                print("[IDE] nls.messages.json zaten orijinal durumda veya IDE güncellenmiş; üzerine yazılmadı.")
+            else:
+                tmp = msgs_path + ".restore.tmp"
+                shutil.copy2(backup_msgs, tmp)
+                os.replace(tmp, msgs_path)
+                print("[IDE] Orijinal İngilizce nls.messages.json başarıyla geri yüklendi.")
+        else:
+            print("[IDE] Yedek nls.messages.json bulunamadı; geri yükleme atlandı.")
+    else:
         print(f"[IDE] Kurulum bulunamadı, atlanıyor: {msgs_path}")
-        return
-    if not os.path.isfile(backup_msgs):
-        print("[IDE] Yedek nls.messages.json bulunamadı; geri yükleme atlandı.")
-        return
 
-    cur_sha = sha256_file(msgs_path)
-    patched_sha = state.get("ide", {}).get("patched_sha256")
-    if not force and (not patched_sha or cur_sha != patched_sha):
-        print("[IDE] nls.messages.json zaten orijinal durumda veya IDE güncellenmiş; üzerine yazılmadı.")
-        return
+    main_js_path = os.path.join(out_dir, "main.js")
+    backup_main = os.path.join(backup_dir, "ide", "main.js.orig")
+    if os.path.isfile(main_js_path) and os.path.isfile(backup_main):
+        with open(main_js_path, "r", encoding="utf-8", errors="replace") as f:
+            has_marker = PATCH_MARKER in f.read()
+        cur_main_sha = sha256_file(main_js_path)
+        main_patched_sha = state.get("ide", {}).get("main_patched_sha256")
+        if not force and not has_marker and (not main_patched_sha or cur_main_sha != main_patched_sha):
+            print("[IDE] out/main.js zaten orijinal durumda veya IDE güncellenmiş; üzerine yazılmadı.")
+        else:
+            tmp_main = main_js_path + ".restore.tmp"
+            shutil.copy2(backup_main, tmp_main)
+            os.replace(tmp_main, main_js_path)
+            print("[IDE] Orijinal out/main.js başarıyla geri yüklendi.")
 
-    tmp = msgs_path + ".restore.tmp"
-    shutil.copy2(backup_msgs, tmp)
-    os.replace(tmp, msgs_path)
     state.pop("ide", None)
-    print("[IDE] Orijinal İngilizce nls.messages.json başarıyla geri yüklendi.")
 
 
 def show_status(desktop_dir: str, ide_dir: str, state: dict[str, Any]) -> None:
@@ -946,7 +1087,7 @@ def main() -> int:
             if args.target in ("all", "desktop"):
                 apply_desktop(args.desktop_dir, args.backup_dir, state, tr_overrides, marketplace_tr)
             if args.target in ("all", "ide"):
-                apply_ide(args.ide_dir, args.backup_dir, state, ide_overrides)
+                apply_ide(args.ide_dir, args.backup_dir, state, ide_overrides, tr_overrides, marketplace_tr)
             save_json(state_path, state)
             print("\n[BİLGİ] İşlem başarıyla tamamlandı! Antigravity uygulamasını açabilirsiniz.")
             return 0

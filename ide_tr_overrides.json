@@ -988,5 +988,43 @@
       "en": "Configure global tool approvals",
       "tr": "Genel araç onaylarını yapılandır"
     }
+  },
+  "vs/workbench/browser/parts/titlebar/menubarControl": {
+    "mWorkspace": {
+      "en": "&&Workspace",
+      "tr": "&&Çalışma Alanı"
+    },
+    "mFile": {
+      "en": "&&File",
+      "tr": "&&Dosya"
+    },
+    "mEdit": {
+      "en": "&&Edit",
+      "tr": "&&Düzenle"
+    },
+    "mSelection": {
+      "en": "&&Selection",
+      "tr": "&&Seçim"
+    },
+    "mView": {
+      "en": "&&View",
+      "tr": "&&Görünüm"
+    },
+    "mGoto": {
+      "en": "&&Go",
+      "tr": "&&Git"
+    },
+    "mTerminal": {
+      "en": "&&Terminal",
+      "tr": "&&Terminal"
+    },
+    "mHelp": {
+      "en": "&&Help",
+      "tr": "&&Yardım"
+    },
+    "mPreferences": {
+      "en": "Preferences",
+      "tr": "Tercihler"
+    }
   }
 }

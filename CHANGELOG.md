@@ -6,6 +6,15 @@ All notable changes to this project are documented in this file. Format is based
 
 ---
 
+## [1.0.1] - 2026-12-22
+
+### Düzeltilenler ve Eklenenler / Fixed & Added
+- **Antigravity IDE Üst Menü Çubuğu:** `vs/workbench/browser/parts/titlebar/menubarControl` modülü için 9 yeni çeviri eklendi (`Dosya`, `Düzenle`, `Seçim`, `Görünüm`, `Git`, `Terminal`, `Yardım`, `Çalışma Alanı`, `Tercihler`). Toplam IDE özel çeviri sayısı **`230` → `239`**.
+- **Antigravity IDE Gömülü Ajan Paneli (`out/main.js`):** Sağ taraftaki Ajan Paneli'nin (karşılama ekranı, *Proje Yok*, istem kutusu ve eklenti/pazar yeri katmanı) Türkçe açılması için `out/main.js` içine güvenli `i18n/en.json` → `i18n/tr.json` yönlendirmesi ve ek çeviri kancası eklendi. `product.json` checksum listesinde yer almadığından `[Unsupported]` uyarısı vermez; otomatik yedeklenir ve güncelleme güvenlik kilidiyle geri alınabilir.
+- **Genişletilmiş Testler:** `tests/test_patcher.py` içine IDE `out/main.js` yamalama, idempotency, geri yükleme ve güncelleme güvenliği testleri eklendi.
+
+---
+
 ## [1.0.0] - 2026-12-22
 
 ### Doğrulanan Sürümler / Verified Versions
