@@ -17,7 +17,9 @@
 >
 > *Zero-dependency, transparent, one-click, and fully reversible Turkish localization patch for **Google Antigravity Desktop (2.42.0)** and **Antigravity IDE (2.10.0)**.*
 
-![Google Antigravity Türkçe Yama Önizleme](docs/preview.svg)
+| Ayarlar / Settings (Genel & Arayüz Düzeni) | Pazar Yeri / Marketplace & Eklentiler |
+| :---: | :---: |
+| ![Ayarlar - Genel ve Arayüz Düzeni](docs/screenshot-settings.png) | ![Eklentiler - Pazar Yeri](docs/screenshot-marketplace.jpg) |
 
 ---
 
@@ -60,7 +62,7 @@ Pazar Yeri (Marketplace) ve eklenti/beceri açıklamaları sunucudan canlı olar
 - `marketplace_tr.json` — Pazar Yeri kategori rafları, resmi/partner eklentiler ve yerleşik beceriler için 104 kapsam kilitli çeviri.
 - `ide_tr_overrides.json` — Antigravity IDE'ye özel 230 arayüz çevirisi.
 - `CHANGELOG.md` — Doğrulanan Antigravity sürümleri ve değişiklik günlüğü.
-- `docs/preview.svg` — README önce/sonra önizleme görseli.
+- `docs/screenshot-settings.png` & `docs/screenshot-marketplace.jpg` — README ekran görüntüleri (Ayarlar ve Pazar Yeri).
 - `tests/test_patcher.py` — Standart kütüphane tabanlı otomatik birim test paketi (katalog, placeholder, ASAR, yama/geri yükleme testleri).
 - `.github/workflows/ci.yml` — Windows ve Ubuntu üzerinde çalışan GitHub Actions CI iş akışı.
 - `backups/` — İlk çalıştırmada yerel olarak oluşturulur (depoya dahil edilmez).
@@ -106,7 +108,7 @@ Because Marketplace plugin and skill descriptions are fetched dynamically from t
 - `marketplace_tr.json` — 104 scoped translations for Marketplace shelves, plugins, and built-in skills.
 - `ide_tr_overrides.json` — 230 Antigravity IDE-specific translations.
 - `CHANGELOG.md` — Verified Antigravity versions and release changelog.
-- `docs/preview.svg` — Before/after visual preview shown in the README.
+- `docs/screenshot-settings.png` & `docs/screenshot-marketplace.jpg` — Real app screenshots shown in the README (Settings and Marketplace).
 - `tests/test_patcher.py` — Pure stdlib automated unit test suite (catalogs, placeholders, ASAR round-trip, patch/restore guards).
 - `.github/workflows/ci.yml` — GitHub Actions CI workflow running on Windows and Ubuntu.
 - `backups/` — Created locally on first run (ignored by Git).
