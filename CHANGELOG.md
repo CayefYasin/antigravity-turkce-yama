@@ -6,6 +6,16 @@ All notable changes to this project are documented in this file. Format is based
 
 ---
 
+## [1.0.2] - 2026-12-22
+
+### Eklenenler ve Güncellenenler / Added & Updated
+- **Desktop Eksik Anahtarları (`%98,28`):** Google'ın `i18n/en.json` kataloğunda İngilizce kalan son 3 çevrilebilir metin (`6177135892584594611`, `7715728223986736515`, `8096655690679978025`) `tr_overrides.json` dosyasına eklendi (**`722` → `725` kayıt**, `7.185 / 7.311` anahtar).
+- **Ölçülen IDE Kapsamı Güncellendi (`%91,3`):** Antigravity IDE `2.10.0` ve VS Code Türkçe dil paketi `1.148` üzerinde yeniden ölçüldü: `15.124 / 16.558` metin (`14.858` VS Code + `266` Antigravity özel eşleşmesi, `239` kural).
+- **İsteğe Bağlı `rules/GEMINI.md` Kuralı:** Canlı ajan durum açıklamalarının (`focus`, `toolSummary`, `steps`) da Türkçe görünmesi için isteğe bağlı kural dosyası eklendi ve README'ye kurulum yönergeleri yazıldı.
+- **Testler:** `tests/test_patcher.py` içinde `tr_overrides.json` beklentisi `725` olarak güncellendi ve `rules/GEMINI.md` varlık/UTF-8 testi eklendi.
+
+---
+
 ## [1.0.1] - 2026-12-22
 
 ### Düzeltilenler ve Eklenenler / Fixed & Added

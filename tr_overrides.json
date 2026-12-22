@@ -7,9 +7,17 @@
     "en": "Moved queued message to position $POSITION$ of $TOTAL$",
     "tr": "Sıraya alınan mesaj $POSITION$ / $TOTAL$ konumuna taşındı"
   },
+  "1032393836512837180": {
+    "en": "This host cannot create a workspace there.",
+    "tr": "Bu ana bilgisayar orada bir çalışma alanı oluşturamaz."
+  },
   "1047120091321093217": {
     "en": "Disabled by your organization",
     "tr": "Kuruluşunuz tarafından devre dışı bırakıldı"
+  },
+  "1055153798355752827": {
+    "en": "Using computer · $APPS$ · $STEP_INTENT$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$ ($SECONDS$ sn)"
   },
   "1057831303379545183": {
     "en": "Copy Link",
@@ -26,6 +34,10 @@
   "1065007864334939736": {
     "en": "Blocked by Organization Policy",
     "tr": "Kuruluş Politikası Tarafından Engellendi"
+  },
+  "1067247942650467297": {
+    "en": "Checking Remote Control…",
+    "tr": "Uzaktan Kontrol denetleniyor…"
   },
   "1076015741389933174": {
     "en": "{COUNT, plural, =1 {Show # more} other {Show # more}}",
@@ -62,6 +74,10 @@
   "1122027264684991081": {
     "en": "Open image $IMAGE_INDEX$ of $TOTAL_IMAGES$, $EXTRA_COUNT$ more",
     "tr": "$IMAGE_INDEX$ / $TOTAL_IMAGES$ görselini aç, $EXTRA_COUNT$ tane daha"
+  },
+  "1124142540877238510": {
+    "en": "Control what the agent can access and run without asking for approval.",
+    "tr": "Ajanın onay istemeden nelere erişebileceğini ve neleri çalıştırabileceğini denetleyin."
   },
   "1146741886776636083": {
     "en": "$HOURS$h $MINS$m",
@@ -211,9 +227,17 @@
     "en": "Loading workspace plugins...",
     "tr": "Çalışma alanı eklentileri yükleniyor..."
   },
+  "1642584001545035947": {
+    "en": "Environment paused",
+    "tr": "Ortam duraklatıldı"
+  },
   "1658702263756853503": {
     "en": "To switch accounts, sign out in the $START_LINK$Accounts tab$END_LINK$ and sign in again.",
     "tr": "Hesap değiştirmek için $START_LINK$Hesaplar sekmesinden$END_LINK$ çıkış yapın ve tekrar oturum açın."
+  },
+  "1698995441495846123": {
+    "en": "Remote Control is still starting up. Try again in a moment.",
+    "tr": "Uzaktan Kontrol hâlâ başlatılıyor. Kısa süre sonra tekrar deneyin."
   },
   "1726235523041475306": {
     "en": "Modified in $PROJECT_NAME$",
@@ -227,6 +251,10 @@
     "en": "Reorder: $MESSAGE$",
     "tr": "Yeniden sırala: $MESSAGE$"
   },
+  "1771116117091058086": {
+    "en": "Couldn't start signing in. Try again.",
+    "tr": "Oturum açma başlatılamadı. Tekrar deneyin."
+  },
   "1773757717182081406": {
     "en": "High-stakes browser action",
     "tr": "Yüksek riskli tarayıcı işlemi"
@@ -239,6 +267,14 @@
     "en": "Back to Home",
     "tr": "Ana Sayfaya Dön"
   },
+  "1796952818358769713": {
+    "en": "Resume it to browse this folder.",
+    "tr": "Bu klasöre göz atmak için devam ettirin."
+  },
+  "1798504081126971167": {
+    "en": "Open automation",
+    "tr": "Otomasyonu aç"
+  },
   "1799139888332172371": {
     "en": "$LOCATION_LABEL$ is unavailable.",
     "tr": "$LOCATION_LABEL$ kullanılamıyor."
@@ -250,6 +286,18 @@
   "1821234273201890605": {
     "en": "Models for $MODE$",
     "tr": "$MODE$ için modeller"
+  },
+  "18774657746674053": {
+    "en": "Stop current turn and send now",
+    "tr": "Mevcut turu durdur ve şimdi gönder"
+  },
+  "1892173627192762413": {
+    "en": "This chat's environment is paused. Click to resume and load media.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve medyayı yüklemek için tıklayın."
+  },
+  "1894380469068153156": {
+    "en": "Expires in $TIME$",
+    "tr": "$TIME$ içinde süresi dolar"
   },
   "1902288455012506569": {
     "en": "No app found for $APP_ID$.",
@@ -299,6 +347,10 @@
     "en": "{COUNT, plural, =1 {You have a conversation in progress. Updating will interrupt it, and it will automatically resume once the update completes.} other {You have # conversations in progress. Updating will interrupt them, and they will automatically resume once the update completes.}}",
     "tr": "{COUNT, plural, =1 {Devam eden bir görüşmeniz var. Güncelleme işlemi bunu yarıda kesecek ve güncelleme tamamlandığında otomatik olarak devam edecektir.} other {Devam eden # görüşmeniz var. Güncelleme işlemi bunları yarıda kesecek ve güncelleme tamamlandığında otomatik olarak devam edecektir.}}"
   },
+  "2023457333427767688": {
+    "en": "Using computer ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor ($SECONDS$ sn)"
+  },
   "2058875772315503483": {
     "en": "{COUNT, plural, =1 {{label}: # tokens} other {{label}: # tokens}}",
     "tr": "{COUNT, plural, =1 {{label}: # belirteç} other {{label}: # belirteç}}"
@@ -314,6 +366,10 @@
   "2071125598253538187": {
     "en": "$MINUTES$m ago",
     "tr": "$MINUTES$ dk önce"
+  },
+  "2098687934488161053": {
+    "en": "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.",
+    "tr": "Erişim reddedildi: görüşmeleriniz yüklenemedi. Hesabınızın bu proje için etkin bir Gemini Enterprise lisansına sahip olduğunu doğrulayın veya kuruluş yöneticinizle iletişime geçin."
   },
   "210023824950203442": {
     "en": "Runs before tool calls",
@@ -347,6 +403,10 @@
     "en": "Search plugins...",
     "tr": "Eklentilerde ara..."
   },
+  "2183056486017324195": {
+    "en": "One-time Remote Control pairing link",
+    "tr": "Tek kullanımlık Uzaktan Kontrol eşleştirme bağlantısı"
+  },
   "2187645062876627919": {
     "en": "Workspace",
     "tr": "Çalışma Alanı"
@@ -354,6 +414,10 @@
   "2187674723089693479": {
     "en": "Choose model",
     "tr": "Model seç"
+  },
+  "2193159794113012630": {
+    "en": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires $START_LINK$Google Chrome$END_LINK$.",
+    "tr": "Tarayıcı alt ajanı (/browser ile çağrılır) için izin verilen ve reddedilen URL'leri yapılandırın. $START_LINK$Google Chrome$END_LINK$ gerektirir."
   },
   "2206955910143710919": {
     "en": "Topic: $TITLE$",
@@ -371,6 +435,14 @@
     "en": "Loading...",
     "tr": "Yükleniyor..."
   },
+  "2238721722980835614": {
+    "en": "Zoom $PERCENT$, reset to fit",
+    "tr": "Yakınlaştırma $PERCENT$, sığdırılacak şekilde sıfırla"
+  },
+  "2251029327120824113": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName}.} other {Imported # cookies from Chrome {profileName}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı.} other {Chrome {profileName} profilinden # çerez içe aktarıldı.}}"
+  },
   "2301569933533560621": {
     "en": "File name cannot contain control characters",
     "tr": "Dosya adı kontrol karakterleri içeremez"
@@ -379,13 +451,25 @@
     "en": "$DESCRIPTION$, always on.",
     "tr": "$DESCRIPTION$, her zaman açık."
   },
+  "2345440498340179967": {
+    "en": "{COUNT, plural, =1 {# cookie} other {# cookies}}",
+    "tr": "{COUNT, plural, =1 {# çerez} other {# çerez}}"
+  },
   "236985482941769409": {
     "en": "{COUNT, plural, =1 {# banked reset available} other {# banked resets available}}",
     "tr": "{COUNT, plural, =1 {# birikmiş sıfırlama kullanılabilir} other {# birikmiş sıfırlama kullanılabilir}}"
   },
+  "2391188047719282922": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}.} other {Imported # cookies for {site} from Chrome {profileName}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.}}"
+  },
   "2408739128531356708": {
     "en": "Put large folders or batches of files in Google Drive, then sign in to your Google Drive account to reference them directly with @drive.",
     "tr": "Büyük klasörleri veya toplu dosyaları Google Drive'a koyun, ardından @drive ile doğrudan referans vermek için Google Drive hesabınızda oturum açın."
+  },
+  "2418363992883201953": {
+    "en": "Copied",
+    "tr": "Kopyalandı"
   },
   "2462344323014611": {
     "en": "Queued",
@@ -403,6 +487,10 @@
     "en": "{COUNT, plural, =1 {1 project invitation} other {# project invitations}}",
     "tr": "{COUNT, plural, =1 {1 proje daveti} other {# proje daveti}}"
   },
+  "2506506409257701075": {
+    "en": "Resume it to load this PDF.",
+    "tr": "Bu PDF'i yüklemek için devam ettirin."
+  },
   "2538110712960836359": {
     "en": "Click an element to add it to the chat. Press Esc to cancel.",
     "tr": "Sohbete eklemek için bir öğeye tıklayın. İptal etmek için Esc tuşuna basın."
@@ -418,6 +506,14 @@
   "2577637422144226699": {
     "en": "Workspace Agent",
     "tr": "Çalışma Alanı Ajanı"
+  },
+  "2582657369377725027": {
+    "en": "Using computer · $APPS$ · Thinking…",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor…"
+  },
+  "2588757580335066490": {
+    "en": "Failed to load diff contents.",
+    "tr": "Fark içerikleri yüklenemedi."
   },
   "2594822059596514329": {
     "en": "Skills & MCP",
@@ -439,6 +535,10 @@
     "en": "Select environment",
     "tr": "Ortam seç"
   },
+  "2622006007677663699": {
+    "en": "Enable",
+    "tr": "Etkinleştir"
+  },
   "2632771244962362615": {
     "en": "Stop",
     "tr": "Durdur"
@@ -454,6 +554,10 @@
   "2659604704542683167": {
     "en": "$START_LEAD$Run$END_LEAD$$AUTH_COMMAND$$START_TRAIL$in a terminal$END_TRAIL$",
     "tr": "$START_LEAD$Terminalde$END_LEAD$$AUTH_COMMAND$$START_TRAIL$komutunu çalıştırın$END_TRAIL$"
+  },
+  "2669905019610887251": {
+    "en": "Resuming environment to load $ITEM_LABEL$",
+    "tr": "$ITEM_LABEL$ öğesini yüklemek için ortam devam ettiriliyor"
   },
   "267054046191535353": {
     "en": "Open in $WORKSPACE$",
@@ -471,6 +575,14 @@
     "en": "Mode",
     "tr": "Mod"
   },
+  "2724456008707815112": {
+    "en": "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.",
+    "tr": "Tarayıcınız oturum açma sayfasını engelledi. Tekrar denemek için paket sayfasında Oturum aç'ı seçin."
+  },
+  "2756193864179380547": {
+    "en": "Resuming…",
+    "tr": "Devam ettiriliyor…"
+  },
   "2758011668564940734": {
     "en": "Stop side question",
     "tr": "Yan soruyu durdur"
@@ -483,6 +595,10 @@
     "en": "Couldn't load saved credentials: $ERROR_MESSAGE$",
     "tr": "Kayıtlı kimlik bilgileri yüklenemedi: $ERROR_MESSAGE$"
   },
+  "2779401465772884829": {
+    "en": "Resume environment to load media",
+    "tr": "Medyayı yüklemek için ortamı devam ettir"
+  },
   "2782587353070925035": {
     "en": "Loading…",
     "tr": "Yükleniyor…"
@@ -491,6 +607,14 @@
     "en": "{COUNT, plural, =1 {# tool enabled} other {# tools enabled}}",
     "tr": "{COUNT, plural, =1 {# araç etkin} other {# araç etkin}}"
   },
+  "2802992537295327222": {
+    "en": "Using computer · Thinking…",
+    "tr": "Bilgisayar kullanılıyor · Düşünüyor…"
+  },
+  "2808208723995263728": {
+    "en": "Unverified signature (may be unsigned or ad-hoc)",
+    "tr": "Doğrulanmamış imza (imzasız veya geçici olabilir)"
+  },
   "2822495171078632102": {
     "en": "Uploading $SKILL_NAME$...",
     "tr": "$SKILL_NAME$ yükleniyor..."
@@ -498,6 +622,10 @@
   "2826471069353191036": {
     "en": "Enter a valid public domain name without wildcards (for example, company.example.com).",
     "tr": "Joker karakter içermeyen geçerli bir genel alan adı girin (örneğin, sirket.ornek.com)."
+  },
+  "2858970446679907276": {
+    "en": "Using computer · $STEP_INTENT$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$ ($SECONDS$ sn)"
   },
   "2870601517092998001": {
     "en": "{COUNT, plural, =1 {Marked # conversation as read} other {Marked # conversations as read}}",
@@ -514,6 +642,10 @@
   "2932269662931660480": {
     "en": "Expand final result screenshot",
     "tr": "Sonuç ekran görüntüsünü genişlet"
+  },
+  "2936920611743314393": {
+    "en": "Your network blocked voice dictation. Ask your admin to exempt $HOST$ from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ adresini TLS denetiminden muaf tutmasını isteyin."
   },
   "2953317909968352593": {
     "en": "{COUNT, plural, =1 {1 new team agent} other {# new team agents}}",
@@ -542,6 +674,10 @@
   "298050999648328703": {
     "en": "Setup required",
     "tr": "Kurulum gerekli"
+  },
+  "2981274847831454976": {
+    "en": "Open in Remote Control",
+    "tr": "Uzaktan Kontrol'de aç"
   },
   "2995749675180268697": {
     "en": "{COUNT, plural, =1 {+# more (Show all)} other {+# more (Show all)}}",
@@ -651,9 +787,21 @@
     "en": "{COUNT, plural, =1 {(# tokens)} other {(# tokens)}}",
     "tr": "{COUNT, plural, =1 {(# belirteç)} other {(# belirteç)}}"
   },
+  "3271000228049061318": {
+    "en": "Environments",
+    "tr": "Ortamlar"
+  },
+  "3281309713734199178": {
+    "en": "Resuming this chat's environment to load media.",
+    "tr": "Medyayı yüklemek için bu sohbetin ortamı devam ettiriliyor."
+  },
   "3295888885197146814": {
     "en": "{COUNT, plural, =0 {Submit comment} =1 {Submit comment} other {Submit comments}}",
     "tr": "{COUNT, plural, =0 {Yorum gönder} =1 {Yorum gönder} other {Yorumları gönder}}"
+  },
+  "329859610175317771": {
+    "en": "System",
+    "tr": "Sistem"
   },
   "3317812741278142316": {
     "en": "$START_NOTICE_LINK$Privacy Notice $END_NOTICE_LINK$(excluding product analytics data)",
@@ -691,6 +839,10 @@
     "en": "No MCP servers are currently allowed by your organization.",
     "tr": "Şu anda kuruluşunuz tarafından izin verilen MCP sunucusu yok."
   },
+  "345012112188761351": {
+    "en": "Agent",
+    "tr": "Ajan"
+  },
   "3456233292137966841": {
     "en": "Connection lost. Showing the last loaded version while reconnecting…",
     "tr": "Bağlantı kesildi. Yeniden bağlanılırken son yüklenen sürüm gösteriliyor…"
@@ -698,6 +850,10 @@
   "3464800061339086184": {
     "en": "$START_BOLD$Weekly$END_BOLD$ on $DAY_NAME$ around $TIME$",
     "tr": "$START_BOLD$Her hafta$END_BOLD$ $DAY_NAME$ günü yaklaşık $TIME$"
+  },
+  "348082336868651683": {
+    "en": "{COUNT, plural, =1 {Allow for # minute} other {Allow for # minutes}}",
+    "tr": "{COUNT, plural, =1 {# dakika izin ver} other {# dakika izin ver}}"
   },
   "3482272864804512862": {
     "en": "Hooks run local commands automatically during agent lifecycle events with access to conversation context. Review commands before installing.",
@@ -710,6 +866,10 @@
   "3532973229571872456": {
     "en": "Try again",
     "tr": "Tekrar dene"
+  },
+  "3533523721925757510": {
+    "en": "This plugin view runs inside a conversation. Start a new conversation, then open it again.",
+    "tr": "Bu eklenti görünümü bir görüşme içinde çalışır. Yeni bir görüşme başlatıp tekrar açın."
   },
   "3537873677942168848": {
     "en": "Your organization's allowlist controls which MCP servers can be installed.",
@@ -731,6 +891,14 @@
     "en": "Loading plugins...",
     "tr": "Eklentiler yükleniyor..."
   },
+  "3591303759831278347": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome.} other {Imported # cookies for {site} from Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı.} other {Chrome'dan {site} için # çerez içe aktarıldı.}}"
+  },
+  "3600603667210268048": {
+    "en": "This chat's environment is paused. Close this preview and click a tile to resume.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Bu önizlemeyi kapatın ve devam ettirmek için bir kutucuğa tıklayın."
+  },
   "3600662744025501392": {
     "en": "Too many files to upload",
     "tr": "Yüklenecek çok fazla dosya var"
@@ -751,6 +919,10 @@
     "en": "Open $APP_NAME$",
     "tr": "$APP_NAME$ uygulamasını aç"
   },
+  "3643437132647849589": {
+    "en": "Unpair this device? It will be disconnected and will need to pair again to connect.",
+    "tr": "Bu cihazın eşleştirmesi kaldırılsın mı? Bağlantısı kesilecek ve yeniden bağlanmak için tekrar eşleştirilmesi gerekecektir."
+  },
   "3679106260266455364": {
     "en": "Installed plugins sync with Antigravity remote.",
     "tr": "Yüklü eklentiler Antigravity uzak sunucusuyla eşitlenir."
@@ -763,6 +935,14 @@
     "en": "Attackers might be trying to steal your information from $HOST$ (for example, passwords, messages, or credit cards).",
     "tr": "Saldırganlar $HOST$ üzerinden bilgilerinizi (örneğin şifreler, mesajlar veya kredi kartları) çalmaya çalışıyor olabilir."
   },
+  "3710427110020741105": {
+    "en": "Deny",
+    "tr": "Reddet"
+  },
+  "3728219175817507991": {
+    "en": "Settings → Permissions",
+    "tr": "Ayarlar → İzinler"
+  },
   "3728550692173330786": {
     "en": "This project was created for the $AUTOMATION_NAME$ automation.",
     "tr": "Bu proje $AUTOMATION_NAME$ otomasyonu için oluşturuldu."
@@ -770,6 +950,10 @@
   "373784612147030733": {
     "en": "Gemini platform API",
     "tr": "Gemini platform API'si"
+  },
+  "375061241785293983": {
+    "en": "Resuming…",
+    "tr": "Devam ettiriliyor…"
   },
   "3755944629760529480": {
     "en": "Hook commands could not be loaded for preview.",
@@ -795,6 +979,10 @@
     "en": "{COUNT, plural, =1 {Added 1 team agent to sidebar} other {Added # team agents to sidebar}}",
     "tr": "{COUNT, plural, =1 {Kenar çubuğuna 1 ekip ajanı eklendi} other {Kenar çubuğuna # ekip ajanı eklendi}}"
   },
+  "381313832380206962": {
+    "en": "Using computer · $APPS$ · $STEP_INTENT$",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$"
+  },
   "3824860817085134337": {
     "en": "{COUNT, plural, =1 {# task running} other {# tasks running}}",
     "tr": "{COUNT, plural, =1 {# görev çalışıyor} other {# görev çalışıyor}}"
@@ -811,6 +999,22 @@
     "en": "Thinking effort for $MODEL$",
     "tr": "$MODEL$ için düşünme çabası"
   },
+  "3838185121894848141": {
+    "en": "Disabled until you review and enable this plugin.",
+    "tr": "Bu eklentiyi inceleyip etkinleştirene kadar devre dışı."
+  },
+  "3839896321082174284": {
+    "en": "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.",
+    "tr": "Cihazın eşleştirmesi kaldırılamadı. Tekrar deneyin veya Ayarlar'dan Uzaktan Kontrol'ü kapatın."
+  },
+  "3840288336788958671": {
+    "en": "Open Plugins",
+    "tr": "Eklentileri Aç"
+  },
+  "384829269931799378": {
+    "en": "Remote devices connected",
+    "tr": "Uzak cihazlar bağlı"
+  },
   "3859164352847378398": {
     "en": "Refresh plan and quota",
     "tr": "Planı ve kotayı yenile"
@@ -818,6 +1022,10 @@
   "3881665400264399410": {
     "en": "Reload",
     "tr": "Yeniden Yükle"
+  },
+  "3883312190303790545": {
+    "en": "Keyboard Shortcuts",
+    "tr": "Klavye Kısayolları"
   },
   "3895964951944857695": {
     "en": "Could not load the app view. Try again.",
@@ -827,6 +1035,10 @@
     "en": "Show less",
     "tr": "Daha az göster"
   },
+  "3923327910547173229": {
+    "en": "Zoom",
+    "tr": "Yakınlaştır"
+  },
   "3926510208208597689": {
     "en": "Usage past limits draws from prepaid AI credits.",
     "tr": "Sınırları aşan kullanım ön ödemeli Yapay Zeka kredilerinden düşülür."
@@ -834,6 +1046,14 @@
   "3936552624393593715": {
     "en": "Retry",
     "tr": "Tekrar Dene"
+  },
+  "3936884332117183280": {
+    "en": "Dismiss",
+    "tr": "Kapat"
+  },
+  "3939941833861745482": {
+    "en": "Review hooks before enabling",
+    "tr": "Etkinleştirmeden önce hook'ları incele"
   },
   "3957343923477379320": {
     "en": "Couldn't snooze conversation",
@@ -843,6 +1063,10 @@
     "en": "$START_LINK$Learn more$END_LINK$.",
     "tr": "$START_LINK$Daha fazla bilgi$END_LINK$."
   },
+  "396639236696597305": {
+    "en": "Signed by $AUTHORITY$",
+    "tr": "İmzalayan: $AUTHORITY$"
+  },
   "3973112358755951907": {
     "en": "AI Credits are used when you've exceeded your model quota. Keep track of your current AI Credits in the $START_LINK$Models Tab$END_LINK$.",
     "tr": "Model kotanızı aştığınızda Yapay Zeka Kredileri kullanılır. Mevcut Yapay Zeka Kredilerinizi $START_LINK$Modeller Sekmesinden$END_LINK$ takip edebilirsiniz."
@@ -850,6 +1074,14 @@
   "3976852768028280221": {
     "en": "Arguments",
     "tr": "Bağımsız Değişkenler"
+  },
+  "3980668520316310203": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı Google Chrome gerektirir."
+  },
+  "4000846515713770037": {
+    "en": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to $HOST$.",
+    "tr": "Ağınızın proxy sunucusu sesli dikteyi engelledi. Yöneticinizden $HOST$ adresine bağlantılara izin vermesini isteyin."
   },
   "4014190527940817765": {
     "en": "Install or enable the Google Drive plugin in Plugins to search files with @drive: or paste Drive links",
@@ -875,9 +1107,17 @@
     "en": "{COUNT, plural, =1 {Stop # item?} other {Stop # items?}}",
     "tr": "{COUNT, plural, =1 {# öğe durdurulsun mu?} other {# öğe durdurulsun mu?}}"
   },
+  "4093077312413710520": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome and reloaded {host}.} other {Imported # cookies from Chrome and reloaded {host}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
+  },
   "4094951651927688407": {
     "en": "We couldn't load your available plans. Please try again.",
     "tr": "Kullanılabilir planlarınız yüklenemedi. Lütfen tekrar deneyin."
+  },
+  "4095583948076353798": {
+    "en": "Enable",
+    "tr": "Etkinleştir"
   },
   "4098906319850325789": {
     "en": "Signed in with Google",
@@ -906,6 +1146,10 @@
   "418382463807151834": {
     "en": "{COUNT, plural, =1 {# text resource} other {# text resources}}",
     "tr": "{COUNT, plural, =1 {# metin kaynağı} other {# metin kaynağı}}"
+  },
+  "4184201836704357872": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$ and exempt it from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
   },
   "4232826659189682995": {
     "en": "{COUNT, plural, =1 {# rows} other {# rows}}",
@@ -943,6 +1187,14 @@
     "en": "Choose model for $MODE$",
     "tr": "$MODE$ için model seç"
   },
+  "4295068425029057120": {
+    "en": "Voice dictation is busy right now. Try again in a few minutes.",
+    "tr": "Sesli dikte şu anda meşgul. Birkaç dakika içinde tekrar deneyin."
+  },
+  "4307967135585336252": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
+  },
   "4308103272218863032": {
     "en": "Image and media attachments are not supported with /btw in remote conversations",
     "tr": "Uzak görüşmelerde /btw ile görsel ve medya ekleri desteklenmez"
@@ -950,6 +1202,10 @@
   "431086508292601536": {
     "en": "Try Knowledge Work",
     "tr": "Knowledge Work'ü Dene"
+  },
+  "4323085676961152012": {
+    "en": "{COUNT, plural, =1 {Updated # site.} other {Updated # sites.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi.} other {# site güncellendi.}}"
   },
   "4325608764243678852": {
     "en": "Available in a moment",
@@ -975,6 +1231,10 @@
     "en": "Got it",
     "tr": "Anladım"
   },
+  "4379450862681826652": {
+    "en": "Creating worktree",
+    "tr": "Çalışma ağacı oluşturuluyor"
+  },
   "4379624934599857983": {
     "en": "{COUNT, plural, =1 {# plugin} other {# plugins}}",
     "tr": "{COUNT, plural, =1 {# eklenti} other {# eklenti}}"
@@ -999,9 +1259,25 @@
     "en": "Add",
     "tr": "Ekle"
   },
+  "445032682470280289": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
+  "4455215094575418710": {
+    "en": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into $PRODUCT_NAME$.",
+    "tr": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri $PRODUCT_NAME$ içine aktarın."
+  },
   "4456420591394964048": {
     "en": "Just now",
     "tr": "Az önce"
+  },
+  "448007231709230084": {
+    "en": "Couldn't generate a new pairing code. Try again.",
+    "tr": "Yeni bir eşleştirme kodu oluşturulamadı. Tekrar deneyin."
+  },
+  "4481661841417724580": {
+    "en": "Configure your interface layout, chat input, application behavior, and workspace defaults.",
+    "tr": "Arayüz düzeninizi, sohbet girişini, uygulama davranışını ve çalışma alanı varsayılanlarını yapılandırın."
   },
   "44848041783932997": {
     "en": "Plugins are disabled by your organization. Built-in plugins remain active.",
@@ -1022,6 +1298,10 @@
   "4525753890996324609": {
     "en": "{COUNT, plural, =1 {# rule item from selected apps} other {# rule items from selected apps}}",
     "tr": "{COUNT, plural, =1 {seçili uygulamalardan # kural öğesi} other {seçili uygulamalardan # kural öğesi}}"
+  },
+  "4526448167954491369": {
+    "en": "Using browser and computer",
+    "tr": "Tarayıcı ve bilgisayar kullanılıyor"
   },
   "4558428287863503458": {
     "en": "Environment",
@@ -1055,9 +1335,21 @@
     "en": "Offline",
     "tr": "Çevrimdışı"
   },
+  "4619005302997284642": {
+    "en": "Unpair $DEVICE_NAME$ ($CLIENT_ID$)",
+    "tr": "$DEVICE_NAME$ ($CLIENT_ID$) cihazının eşleştirmesini kaldır"
+  },
   "4622801467395316426": {
     "en": "Choose plugins environment",
     "tr": "Eklenti ortamını seç"
+  },
+  "4628739333107730901": {
+    "en": "Configure remote control, network secrets, environment variables, and runtime settings for your local and $SURFACE_NAME$ environments.",
+    "tr": "Yerel ve $SURFACE_NAME$ ortamlarınız için uzaktan kontrol, ağ gizli anahtarları, ortam değişkenleri ve çalışma zamanı ayarlarını yapılandırın."
+  },
+  "4636737725105444629": {
+    "en": "Models & Usage",
+    "tr": "Modeller ve Kullanım"
   },
   "4647701045091369649": {
     "en": "{COUNT, plural, =1 {1 result} other {# results}}",
@@ -1067,9 +1359,17 @@
     "en": "{COUNT, plural, =1 {{ROOT} · # item ready to import} other {{ROOT} · # items ready to import}}",
     "tr": "{COUNT, plural, =1 {{ROOT} · # öğe içe aktarılmaya hazır} other {{ROOT} · # öğe içe aktarılmaya hazır}}"
   },
+  "4663760856591709091": {
+    "en": "Cancel",
+    "tr": "İptal"
+  },
   "4695208654187134630": {
     "en": "Forward $SECONDS$s",
     "tr": "$SECONDS$ sn ileri"
+  },
+  "4702144626257625008": {
+    "en": "Always isn't offered for $APP_NAME$: it runs as a standalone executable without an app bundle.",
+    "tr": "$APP_NAME$ için Her Zaman seçeneği sunulmuyor: uygulama paketi olmadan tek başına bir yürütülebilir dosya olarak çalışır."
   },
   "4703038249449909408": {
     "en": "No plugins match your search.",
@@ -1079,6 +1379,10 @@
     "en": "Project General",
     "tr": "Proje Genel"
   },
+  "4728483936045511133": {
+    "en": "Import",
+    "tr": "İçe Aktar"
+  },
   "4732405931767580926": {
     "en": "{COUNT, plural, =1 {Show # more subagent} other {Show # more subagents}}",
     "tr": "{COUNT, plural, =1 {# alt ajan daha göster} other {# alt ajan daha göster}}"
@@ -1087,17 +1391,41 @@
     "en": "Expand final result screenshot of $APP_NAME$",
     "tr": "$APP_NAME$ sonuç ekran görüntüsünü genişlet"
   },
+  "474353008079941277": {
+    "en": "Your organization's AI spending limit was reached. Ask your admin to raise it.",
+    "tr": "Kuruluşunuzun Yapay Zeka harcama sınırına ulaşıldı. Yöneticinizden artırmasını isteyin."
+  },
   "4755722644375952154": {
     "en": "Started $TASK_TITLE$",
     "tr": "$TASK_TITLE$ başlatıldı"
+  },
+  "4771842561887634584": {
+    "en": "Sign in",
+    "tr": "Oturum aç"
+  },
+  "4794912675877552633": {
+    "en": "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.",
+    "tr": "Tek bir cihaz için tek kullanımlıktır; kod veya QR bağlantısından birini kullanmak ikisinin de süresini doldurur. Geçerli bir kod veya bağlantı içermeyen istekler otomatik olarak reddedilir."
   },
   "4802401244519994052": {
     "en": "{COUNT, plural, =1 {# tool disabled} other {# tools disabled}}",
     "tr": "{COUNT, plural, =1 {# araç devre dışı} other {# araç devre dışı}}"
   },
+  "4807029251384182382": {
+    "en": "Resume to load",
+    "tr": "Yüklemek için devam ettir"
+  },
+  "4822461301179908084": {
+    "en": "{COUNT, plural, =1 {Remote device connected} other {Remote active (#)}}",
+    "tr": "{COUNT, plural, =1 {Uzak cihaz bağlı} other {Uzak bağlantı etkin (#)}}"
+  },
   "4830700341211271667": {
     "en": "Found $APPS$ on this computer.",
     "tr": "Bu bilgisayarda $APPS$ bulundu."
+  },
+  "4835814642706730770": {
+    "en": "Scan the QR code or enter the one-time code on your other device to pair automatically.",
+    "tr": "Otomatik eşleştirmek için QR kodunu tarayın veya diğer cihazınızda tek kullanımlık kodu girin."
   },
   "4839995910515052722": {
     "en": "Are you sure you want to delete the workspace $PROJECT_NAME$?",
@@ -1110,6 +1438,10 @@
   "4853324833179310810": {
     "en": "Commit $SHA$",
     "tr": "İşleme $SHA$"
+  },
+  "4869706068395968667": {
+    "en": "Failed to cancel task",
+    "tr": "Görev iptal edilemedi"
   },
   "4878874720164400729": {
     "en": "{COUNT, plural, =0 {This will restore your $COVERAGE$ back to 100% using your banked reset ($RESET_NAME$). You will have $START_REMAINING$no banked resets$END_REMAINING$ remaining afterwards.} =1 {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$). You will have $START_REMAINING$# banked reset$END_REMAINING$ remaining afterwards.} other {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$). You will have $START_REMAINING$# banked resets$END_REMAINING$ remaining afterwards.}}",
@@ -1126,6 +1458,18 @@
   "489497552211941712": {
     "en": "Couldn’t read that element. Try again.",
     "tr": "Bu öğe okunamadı. Tekrar deneyin."
+  },
+  "4910264424429591646": {
+    "en": "Reset zoom (0)",
+    "tr": "Yakınlaştırmayı sıfırla (0)"
+  },
+  "4926176356564562043": {
+    "en": "Resume it to load this recording.",
+    "tr": "Bu kaydı yüklemek için devam ettirin."
+  },
+  "494631719802008543": {
+    "en": "Couldn't import cookies for $SITE$. Try again.",
+    "tr": "$SITE$ için çerezler içe aktarılamadı. Tekrar deneyin."
   },
   "4952057905351270944": {
     "en": "{COUNT, plural, =1 {This deletes # call recording ({size}) from your machine. You can't undo this.} other {This deletes # call recordings ({size}) from your machine. You can't undo this.}}",
@@ -1159,6 +1503,18 @@
     "en": "{COUNT, plural, =1 {You can attach up to 1 file per message.} other {You can attach up to # files per message.}}",
     "tr": "{COUNT, plural, =1 {Mesaj başına en fazla 1 dosya ekleyebilirsiniz.} other {Mesaj başına en fazla # dosya ekleyebilirsiniz.}}"
   },
+  "499358906049361266": {
+    "en": "Continue your work from another device with Remote Control. Scan the QR code or open the link below.",
+    "tr": "Uzaktan Kontrol ile çalışmanıza başka bir cihazdan devam edin. QR kodunu tarayın veya aşağıdaki bağlantıyı açın."
+  },
+  "5005162089898256510": {
+    "en": "Device unpaired.",
+    "tr": "Cihazın eşleştirmesi kaldırıldı."
+  },
+  "5014758441226241975": {
+    "en": "Configure voice mode and speech dictation preferences.",
+    "tr": "Ses modunu ve konuşma diktesi tercihlerini yapılandırın."
+  },
   "5027546177721226840": {
     "en": "{COUNT, plural, =1 {Show # more} other {Show # more}}",
     "tr": "{COUNT, plural, =1 {# tane daha göster} other {# tane daha göster}}"
@@ -1166,6 +1522,10 @@
   "5051397220890870685": {
     "en": "Hide all",
     "tr": "Tümünü gizle"
+  },
+  "5057587421187127899": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
   },
   "5066800439851907757": {
     "en": "Runs before every agent turn",
@@ -1183,6 +1543,10 @@
     "en": "Failed to toggle plugin. Please try again.",
     "tr": "Eklenti durumu değiştirilemedi. Lütfen tekrar deneyin."
   },
+  "5209538127902331": {
+    "en": "{COUNT, plural, =1 {Couldn't import cookies for # site. Try again.} other {Couldn't import cookies for # sites. Try again.}}",
+    "tr": "{COUNT, plural, =1 {# site için çerezler içe aktarılamadı. Tekrar deneyin.} other {# site için çerezler içe aktarılamadı. Tekrar deneyin.}}"
+  },
   "5224348848572879535": {
     "en": "{COUNT, plural, =1 {Hidden 1 team agent from sidebar} other {Hidden # team agents from sidebar}}",
     "tr": "{COUNT, plural, =1 {1 ekip ajanı kenar çubuğundan gizlendi} other {# ekip ajanı kenar çubuğundan gizlendi}}"
@@ -1190,6 +1554,10 @@
   "5245060194236092715": {
     "en": "Expanded table",
     "tr": "Genişletilmiş tablo"
+  },
+  "5245458190491298905": {
+    "en": "Permissions & domains",
+    "tr": "İzinler ve alan adları"
   },
   "5277403319418501719": {
     "en": "Upload exceeds size limit",
@@ -1227,6 +1595,10 @@
     "en": "Blocked",
     "tr": "Engellendi"
   },
+  "5386818823255162781": {
+    "en": "Always allow",
+    "tr": "Her zaman izin ver"
+  },
   "5389619774211463429": {
     "en": "{COUNT, plural, =0 {This will restore your $COVERAGE$ back to 100% using your banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$no banked resets$END_REMAINING$ remaining afterwards.} =1 {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$# banked reset$END_REMAINING$ remaining afterwards.} other {This will restore your $COVERAGE$ back to 100% using your soonest-expiring banked reset ($RESET_NAME$, expires {expiryDate}). You will have $START_REMAINING$# banked resets$END_REMAINING$ remaining afterwards.}}",
     "tr": "{COUNT, plural, =0 {Bu işlem birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$hiç birikmiş sıfırlamanız kalmayacak$END_REMAINING$.} =1 {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.} other {Bu işlem süresi en yakında dolacak birikmiş sıfırlamanızı ($RESET_NAME$, bitiş: {expiryDate}) kullanarak $COVERAGE$ kotanızı %100'e geri yükleyecektir. Sonrasında $START_REMAINING$# birikmiş sıfırlamanız$END_REMAINING$ kalacak.}}"
@@ -1235,6 +1607,10 @@
     "en": "Failed to reorder queued messages",
     "tr": "Sıraya alınan mesajlar yeniden sıralanamadı"
   },
+  "5446230807387792893": {
+    "en": "Unpair",
+    "tr": "Eşleştirmeyi Kaldır"
+  },
   "5452207740199802063": {
     "en": "No models available",
     "tr": "Kullanılabilir model yok"
@@ -1242,6 +1618,10 @@
   "545760991558910162": {
     "en": "Managed by plugin $PLUGIN_NAME$",
     "tr": "$PLUGIN_NAME$ eklentisi tarafından yönetiliyor"
+  },
+  "546818768675965174": {
+    "en": "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.",
+    "tr": "Pazar Yeri yüklemeleri uzaktan kullanılamaz. Bu eklentiyi eklemek için bu sohbeti eşleştirilmiş bilgisayarda açın."
   },
   "5468299295659500904": {
     "en": "Available on your next message",
@@ -1267,6 +1647,10 @@
     "en": "Open in $WORKSPACE$",
     "tr": "$WORKSPACE$ içinde aç"
   },
+  "5555152928001011405": {
+    "en": "Application",
+    "tr": "Uygulama"
+  },
   "5558991397762119335": {
     "en": "This project was created for an automation.",
     "tr": "Bu proje bir otomasyon için oluşturuldu."
@@ -1279,6 +1663,10 @@
     "en": "Plugins",
     "tr": "Eklentiler"
   },
+  "561661289264179190": {
+    "en": "No local Chrome profile available. Managed and work profiles are excluded.",
+    "tr": "Kullanılabilir yerel Chrome profili yok. Yönetilen ve iş profilleri hariç tutulur."
+  },
   "5619422618822686117": {
     "en": "Resets in $DURATION$",
     "tr": "$DURATION$ içinde sıfırlanır"
@@ -1290,6 +1678,10 @@
   "5629213265963296877": {
     "en": "Plugins",
     "tr": "Eklentiler"
+  },
+  "563324567379024353": {
+    "en": "Remote Control link",
+    "tr": "Uzaktan Kontrol bağlantısı"
   },
   "5641054170063358427": {
     "en": "Runs $SCHEDULE$ in $PROJECT_NAME$ with $MODEL_NAME$ on this computer, $START_CONVERSATION$in the same conversation$END_CONVERSATION$.",
@@ -1311,9 +1703,21 @@
     "en": "Refresh plan and quota",
     "tr": "Planı ve kotayı yenile"
   },
+  "5713132358916426968": {
+    "en": "Pairing code expired",
+    "tr": "Eşleştirme kodunun süresi doldu"
+  },
   "5747836345720356157": {
     "en": "Joined $NAME$",
     "tr": "$NAME$ çalışma alanına katılındı"
+  },
+  "5754677699136656726": {
+    "en": "Resume it to load this artifact.",
+    "tr": "Bu yapıtı yüklemek için devam ettirin."
+  },
+  "5765429936922526690": {
+    "en": "New conversation",
+    "tr": "Yeni görüşme"
   },
   "5770936348168749999": {
     "en": "Your quota for this model has been reached.",
@@ -1323,9 +1727,17 @@
     "en": "Pay-as-you-go enabled.",
     "tr": "Kullandıkça öde etkin."
   },
+  "5776689962305908000": {
+    "en": "{COUNT, plural, =1 {Imported # cookie.} other {Imported # cookies.}}",
+    "tr": "{COUNT, plural, =1 {# çerez içe aktarıldı.} other {# çerez içe aktarıldı.}}"
+  },
   "5780424091372728180": {
     "en": "$PRODUCT_NAME$ does not collect any of your prompts, content, or model responses but will still collect general usage patterns (e.g., feature adoption, active user counts).",
     "tr": "$PRODUCT_NAME$ istemlerinizi, içeriklerinizi veya model yanıtlarınızı toplamaz; ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam eder."
+  },
+  "5793044632772845203": {
+    "en": "Back to Permissions",
+    "tr": "İzinlere Dön"
   },
   "5832514782345399195": {
     "en": "Next completed app",
@@ -1351,6 +1763,10 @@
     "en": "When enabled, the agent will include default plugins, including default skills.",
     "tr": "Etkinleştirildiğinde ajan, varsayılan beceriler dahil varsayılan eklentileri içerir."
   },
+  "5892303954393426062": {
+    "en": "Using computer · $STEP_INTENT$",
+    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$"
+  },
   "5925255589771149812": {
     "en": "Failed to accept invitation.",
     "tr": "Davet kabul edilemedi."
@@ -1358,6 +1774,10 @@
   "592897093773967916": {
     "en": "Tools: $TOOLS$",
     "tr": "Araçlar: $TOOLS$"
+  },
+  "5950100291775452738": {
+    "en": "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.",
+    "tr": "Sesli dikte bu hesap için kullanılamıyor. Hesabınızı kuruluşunuz yönetiyorsa yöneticinizden lisansınızı kontrol etmesini isteyin."
   },
   "5958393749918105440": {
     "en": "By using this app, you agree to its $START_LINK$Terms of Service$END_LINK$",
@@ -1379,6 +1799,10 @@
     "en": "Hold $SHIFT_KEY$ to upload",
     "tr": "Yüklemek için $SHIFT_KEY$ tuşunu basılı tutun"
   },
+  "6043924426462023256": {
+    "en": "Resume it to load this image.",
+    "tr": "Bu görseli yüklemek için devam ettirin."
+  },
   "6050946970668446208": {
     "en": "Inspect live bindings or record custom key chords filtered to $COMMAND_PREFIX$ commands.",
     "tr": "$COMMAND_PREFIX$ komutlarına göre filtrelenmiş canlı kısayolları inceleyin veya özel tuş kombinasyonları kaydedin."
@@ -1390,6 +1814,10 @@
   "6067908367533625634": {
     "en": "Retry",
     "tr": "Tekrar Dene"
+  },
+  "6094401447772260166": {
+    "en": "This chat's environment is paused. Click to resume and load this image.",
+    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve bu görseli yüklemek için tıklayın."
   },
   "6119278723728687692": {
     "en": "Your quota for this model has been reached.",
@@ -1406,6 +1834,10 @@
   "6174659275892597052": {
     "en": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into Antigravity.",
     "tr": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri Antigravity'ye aktarın."
+  },
+  "6177135892584594611": {
+    "en": "Resume environment to load $ITEM_LABEL$",
+    "tr": "$ITEM_LABEL$ öğesini yüklemek için ortamı sürdürün"
   },
   "6215624759203048717": {
     "en": "Local Chrome",
@@ -1431,9 +1863,17 @@
     "en": "Decline",
     "tr": "Reddet"
   },
+  "6303745758199117605": {
+    "en": "{COUNT, plural, =1 {Updated # site; couldn't import {failedSites}.} other {Updated # sites; couldn't import {failedSites}.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi; {failedSites} içe aktarılamadı.} other {# site güncellendi; {failedSites} içe aktarılamadı.}}"
+  },
   "6309203900734643783": {
     "en": "Visit $START_LINK$Legal Help$END_LINK$ to ask for content changes for legal reasons.",
     "tr": "Yasal nedenlerle içerik değişikliği istemek için $START_LINK$Yasal Yardım$END_LINK$ sayfasını ziyaret edin."
+  },
+  "6325927621497328993": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalışır, bu nedenle ayrı bir tarayıcı kurulumu gerekmez."
   },
   "6347449048300691633": {
     "en": "Runs $SCHEDULE$ with $MODEL_NAME$ on this computer.",
@@ -1442,6 +1882,10 @@
   "6372379546067077919": {
     "en": "{COUNT, plural, =1 {# selected} other {# selected}}",
     "tr": "{COUNT, plural, =1 {# seçili} other {# seçili}}"
+  },
+  "6378658642688834171": {
+    "en": "Retry",
+    "tr": "Tekrar Dene"
   },
   "6397928829968093734": {
     "en": "Plugins",
@@ -1511,9 +1955,17 @@
     "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$",
     "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç"
   },
+  "6644337157078237600": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini isteyin."
+  },
   "6646128973060700145": {
     "en": "Scan the code to open this device in Remote Control, or $START_LINK$copy link$END_LINK$.",
     "tr": "Bu cihazı Uzaktan Kontrol'de açmak için kodu tarayın veya $START_LINK$bağlantıyı kopyalayın$END_LINK$."
+  },
+  "6653715117040410178": {
+    "en": "Start a conversation to open this view",
+    "tr": "Bu görünümü açmak için bir görüşme başlatın"
   },
   "6673917471690827852": {
     "en": "Workspace",
@@ -1526,6 +1978,18 @@
   "6691175382394555543": {
     "en": "Your models and quota now reflect your new plan.",
     "tr": "Modelleriniz ve kotanız artık yeni planınızı yansıtıyor."
+  },
+  "6701777905940620964": {
+    "en": "Link copied to clipboard",
+    "tr": "Bağlantı panoya kopyalandı"
+  },
+  "6734819067238228978": {
+    "en": "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.",
+    "tr": "Sesli dikte faturalandırması dikkat gerektiriyor. Yöneticinizden kuruluşunuzun faturalandırma ayarlarını kontrol etmesini isteyin."
+  },
+  "6735596843415437593": {
+    "en": "Allow once",
+    "tr": "Bir kez izin ver"
   },
   "6736527503486542821": {
     "en": "Completed",
@@ -1579,13 +2043,33 @@
     "en": "{COUNT, plural, =1 {# on for this conversation} other {# on for this conversation}}",
     "tr": "{COUNT, plural, =1 {bu görüşme için # açık} other {bu görüşme için # açık}}"
   },
+  "6867543885865472905": {
+    "en": "Remote device connected",
+    "tr": "Uzak cihaz bağlandı"
+  },
+  "6873746609545273426": {
+    "en": "readDir is not supported by the file system provider",
+    "tr": "readDir dosya sistemi sağlayıcısı tarafından desteklenmiyor"
+  },
   "6877070944360246233": {
     "en": "{COUNT, plural, =1 {Choose whether to show it in your sidebar.} other {Choose which ones to show in your sidebar.}}",
     "tr": "{COUNT, plural, =1 {Kenar çubuğunuzda gösterilip gösterilmeyeceğini seçin.} other {Kenar çubuğunuzda hangilerinin gösterileceğini seçin.}}"
   },
+  "688201527145465822": {
+    "en": "Resume it to load this media.",
+    "tr": "Bu medyayı yüklemek için devam ettirin."
+  },
+  "688554520331512298": {
+    "en": "Stop & send",
+    "tr": "Durdur ve gönder"
+  },
   "6886856478372580233": {
     "en": "You can view or manage plugins, skills, and servers once this machine is connected and available.",
     "tr": "Bu makine bağlandığında ve kullanılabilir olduğunda eklentileri, becerileri ve sunucuları görüntüleyebilir veya yönetebilirsiniz."
+  },
+  "689741756541733769": {
+    "en": "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.",
+    "tr": "Ajanın ziyaret edebileceği veya okuyabileceği tüm web siteleri için tek liste. Hem İzinler hem de Tarayıcı bölümünden erişilebilir."
   },
   "6908415558922188235": {
     "en": "Failed to load your plugins. Please try again.",
@@ -1607,6 +2091,14 @@
     "en": "Open app",
     "tr": "Uygulamayı aç"
   },
+  "6936758424511954609": {
+    "en": "Enable $NAME$",
+    "tr": "$NAME$ etkinleştir"
+  },
+  "6955195964993275024": {
+    "en": "Resume it to load this audio file.",
+    "tr": "Bu ses dosyasını yüklemek için devam ettirin."
+  },
   "6978072771466646380": {
     "en": "Accept",
     "tr": "Kabul Et"
@@ -1614,6 +2106,14 @@
   "6996216950716080905": {
     "en": "The plugin marketplace is disabled by your organization.",
     "tr": "Eklenti pazar yeri kuruluşunuz tarafından devre dışı bırakıldı."
+  },
+  "6997860937953513232": {
+    "en": "Generate a one-time pairing code or QR link to connect another device.",
+    "tr": "Başka bir cihaz bağlamak için tek kullanımlık eşleştirme kodu veya QR bağlantısı oluşturun."
+  },
+  "6998808325133946561": {
+    "en": "Accept suggestion (Tab)",
+    "tr": "Öneriyi kabul et (Tab)"
   },
   "7004083050262287712": {
     "en": "Code search is only available for local workspaces.",
@@ -1627,9 +2127,17 @@
     "en": "Terms and Privacy: $START_TERMS_LINK$Google $PRODUCT_NAME$ Terms of Service$END_TERMS_LINK$ and $START_PRIVACY_LINK$Google Privacy Policy$END_PRIVACY_LINK$.",
     "tr": "Şartlar ve Gizlilik: $START_TERMS_LINK$Google $PRODUCT_NAME$ Hizmet Şartları$END_TERMS_LINK$ ve $START_PRIVACY_LINK$Google Gizlilik Politikası$END_PRIVACY_LINK$."
   },
+  "703555195872920335": {
+    "en": "Using computer · $APPS$",
+    "tr": "Bilgisayar kullanılıyor · $APPS$"
+  },
   "7042444076448053013": {
     "en": "{COUNT, plural, =1 {# file changed} other {# files changed}}",
     "tr": "{COUNT, plural, =1 {# dosya değiştirildi} other {# dosya değiştirildi}}"
+  },
+  "7047965045504099194": {
+    "en": "The voice dictation quota for this account is used up. Try again later.",
+    "tr": "Bu hesap için sesli dikte kotası doldu. Daha sonra tekrar deneyin."
   },
   "7057641715155280875": {
     "en": "Basic",
@@ -1647,6 +2155,10 @@
     "en": "Plugin removal is not available.",
     "tr": "Eklenti kaldırma kullanılamıyor."
   },
+  "7098821259630272266": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
   "7141185145128963636": {
     "en": "Side question message",
     "tr": "Yan soru mesajı"
@@ -1662,6 +2174,10 @@
   "7214626481512681818": {
     "en": "What to import",
     "tr": "Ne içe aktarılacak"
+  },
+  "7216536496978098181": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName} and reloaded {host}.} other {Imported # cookies from Chrome {profileName} and reloaded {host}.}}",
+    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
   },
   "7219222710227819998": {
     "en": "Runs a command in $PROJECT_NAME$, always on.",
@@ -1683,6 +2199,10 @@
     "en": "<1m",
     "tr": "<1dk"
   },
+  "7297497266980708729": {
+    "en": "Resume it to browse workspace files.",
+    "tr": "Çalışma alanı dosyalarına göz atmak için devam ettirin."
+  },
   "7315026337879173992": {
     "en": "Added plugins are available on your next message and sync with Antigravity app.",
     "tr": "Eklenen eklentiler bir sonraki mesajınızda kullanılabilir ve Antigravity uygulamasıyla eşitlenir."
@@ -1690,6 +2210,10 @@
   "7323607127456410714": {
     "en": "{COUNT, plural, =1 {# call · {size}} other {# calls · {size}}}",
     "tr": "{COUNT, plural, =1 {# arama · {size}} other {# arama · {size}}}"
+  },
+  "732418902753408147": {
+    "en": "The list of remote devices is not available right now. Devices may still be connected.",
+    "tr": "Uzak cihazlar listesi şu anda kullanılamıyor. Cihazlar hâlâ bağlı olabilir."
   },
   "7328272364640473557": {
     "en": "Refresh models",
@@ -1702,6 +2226,10 @@
   "7350633721796661999": {
     "en": "No bundle found for $BUNDLE_ID$.",
     "tr": "$BUNDLE_ID$ için paket bulunamadı."
+  },
+  "7358715509674341277": {
+    "en": "Using computer · $APPS$ · Thinking ($SECONDS$s)…",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor ($SECONDS$ sn)…"
   },
   "7362870766140746641": {
     "en": "{COUNT, plural, =1 {1 comment} other {# comments}}",
@@ -1743,6 +2271,18 @@
     "en": "Agent can $ACTION_PICKER$ for $SCOPE_INPUT$",
     "tr": "Ajan $SCOPE_INPUT$ için $ACTION_PICKER$ yapabilir"
   },
+  "7524263385829537268": {
+    "en": "Needs review",
+    "tr": "İnceleme gerekiyor"
+  },
+  "7569867879409378435": {
+    "en": "One-time link — don't share in chat",
+    "tr": "Tek kullanımlık bağlantı — sohbette paylaşmayın"
+  },
+  "7620074361090005585": {
+    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires $START_LINK$Google Chrome$END_LINK$.",
+    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı $START_LINK$Google Chrome$END_LINK$ gerektirir."
+  },
   "7621290919381614094": {
     "en": "{COUNT, plural, =1 {# line above hidden} other {# lines above hidden}}",
     "tr": "{COUNT, plural, =1 {yukarıdaki # satır gizlendi} other {yukarıdaki # satır gizlendi}}"
@@ -1750,6 +2290,10 @@
   "7631313678855570620": {
     "en": "Back to modes, choose model for $MODE$",
     "tr": "Modlara dön, $MODE$ için model seç"
+  },
+  "7665560881127716962": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for 1 site; couldn't import {failedSites}.} other {Imported # cookies for 1 site; couldn't import {failedSites}.}}",
+    "tr": "{COUNT, plural, =1 {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.} other {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.}}"
   },
   "7671888485277104658": {
     "en": "{COUNT, plural, =1 {# skill, MCP server, or tool from selected apps} other {# skills, MCP servers, and tools from selected apps}}",
@@ -1763,13 +2307,41 @@
     "en": "Failed to reorder queued messages",
     "tr": "Sıraya alınan mesajlar yeniden sıralanamadı"
   },
+  "7707103414423481088": {
+    "en": "Preferences",
+    "tr": "Tercihler"
+  },
   "7708019650151132128": {
     "en": "{COUNT, plural, =1 {# insertion (+)} other {# insertions (+)}}",
     "tr": "{COUNT, plural, =1 {# ekleme (+)} other {# ekleme (+)}}"
   },
+  "7712237408260541704": {
+    "en": "Always on",
+    "tr": "Her zaman açık"
+  },
+  "7715728223986736515": {
+    "en": "Copied to clipboard",
+    "tr": "Panoya kopyalandı"
+  },
   "7737603275781704602": {
     "en": "Your Chrome tabs",
     "tr": "Chrome sekmeleriniz"
+  },
+  "7760426636554076679": {
+    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts, and reuse $REUSED_RESOURCES$",
+    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
+  },
+  "7777877650652886251": {
+    "en": "Path unavailable",
+    "tr": "Yol kullanılamıyor"
+  },
+  "7826610741168115706": {
+    "en": "This plugin may be uninstalled, disabled, or unavailable in your current conversation.",
+    "tr": "Bu eklenti kaldırılmış, devre dışı bırakılmış veya geçerli görüşmenizde kullanılamıyor olabilir."
+  },
+  "7834774376018253394": {
+    "en": "Permissions",
+    "tr": "İzinler"
   },
   "7849966769758138434": {
     "en": "$BADGE$, review project invitations",
@@ -1799,9 +2371,17 @@
     "en": "Preparing tool calls",
     "tr": "Araç çağrıları hazırlanıyor"
   },
+  "7894637259385807105": {
+    "en": "{COUNT, plural, =1 {# app} other {# apps}}",
+    "tr": "{COUNT, plural, =1 {# uygulama} other {# uygulama}}"
+  },
   "7906346207827564884": {
     "en": "Navigate to $URL$",
     "tr": "$URL$ adresine git"
+  },
+  "7907746109680373655": {
+    "en": "Using computer · Thinking ($SECONDS$s)…",
+    "tr": "Bilgisayar kullanılıyor · Düşünüyor ($SECONDS$ sn)…"
   },
   "7909179697800076585": {
     "en": "{COUNT, plural, =1 {Proceed with implementation plan and # comment} other {Proceed with implementation plan and # comments}}",
@@ -1835,6 +2415,10 @@
     "en": "Open image $IMAGE_INDEX$ of $TOTAL_IMAGES$, $ITEM_LABEL$, $EXTRA_COUNT$ more",
     "tr": "$IMAGE_INDEX$ / $TOTAL_IMAGES$ görselini aç, $ITEM_LABEL$, $EXTRA_COUNT$ tane daha"
   },
+  "7955419686319548323": {
+    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts",
+    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur"
+  },
   "7980614246417138577": {
     "en": "Design Doc",
     "tr": "Tasarım Belgesi"
@@ -1847,6 +2431,18 @@
     "en": "Queued messages updated before reorder completed",
     "tr": "Yeniden sıralama tamamlanmadan önce sıradaki mesajlar güncellendi"
   },
+  "8004208478229098321": {
+    "en": "Using computer · $APPS$ ($SECONDS$s)",
+    "tr": "Bilgisayar kullanılıyor · $APPS$ ($SECONDS$ sn)"
+  },
+  "8007790104604814909": {
+    "en": "{COUNT, plural, =1 {Allow for # hour} other {Allow for # hours}}",
+    "tr": "{COUNT, plural, =1 {# saat izin ver} other {# saat izin ver}}"
+  },
+  "802633163469456459": {
+    "en": "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.",
+    "tr": "Önceki 10 haneli kod değiştirildi. Daha önceki kullanılmamış QR bağlantıları süreleri dolana kadar geçerli kalır."
+  },
   "8038785807630896564": {
     "en": "{COUNT, plural, =1 {and # more} other {and # more}}",
     "tr": "{COUNT, plural, =1 {ve # tane daha} other {ve # tane daha}}"
@@ -1854,6 +2450,10 @@
   "8041333089361287404": {
     "en": "{COUNT, plural, =1 {Show # earlier step} other {Show # earlier steps}}",
     "tr": "{COUNT, plural, =1 {Önceki # adımı göster} other {Önceki # adımı göster}}"
+  },
+  "8053857304041752546": {
+    "en": "Voice",
+    "tr": "Ses"
   },
   "805863940136182174": {
     "en": "{COUNT, plural, =1 {# tokens} other {# tokens}}",
@@ -1866,6 +2466,10 @@
   "8060086178738763545": {
     "en": "Declined invite to $NAME$",
     "tr": "$NAME$ daveti reddedildi"
+  },
+  "8096655690679978025": {
+    "en": "Resuming environment to load media",
+    "tr": "Medyayı yüklemek için ortam sürdürülüyor"
   },
   "8097986023716760597": {
     "en": "Migrate your stuff?",
@@ -1907,6 +2511,10 @@
     "en": "This request requires approval in the desktop app.",
     "tr": "Bu istek masaüstü uygulamasında onay gerektiriyor."
   },
+  "8214749916995685911": {
+    "en": "10-digit pairing code",
+    "tr": "10 haneli eşleştirme kodu"
+  },
   "8236686010615334560": {
     "en": "File name must be valid UTF-8",
     "tr": "Dosya adı geçerli UTF-8 olmalıdır"
@@ -1923,13 +2531,29 @@
     "en": "Review hooks before installing",
     "tr": "Yüklemeden önce hook'ları incele"
   },
+  "8292242048873528977": {
+    "en": "Preparing pairing code…",
+    "tr": "Eşleştirme kodu hazırlanıyor…"
+  },
   "8295383947577136974": {
     "en": "The folder \"$FOLDER_NAME$\" exceeds the $MAX_SIZE$ upload limit.",
     "tr": "\"$FOLDER_NAME$\" klasörü $MAX_SIZE$ yükleme sınırını aşıyor."
   },
+  "8309531407070670016": {
+    "en": "Open $NAME$ automation details",
+    "tr": "$NAME$ otomasyon ayrıntılarını aç"
+  },
   "8317197806757501159": {
     "en": "$ESCAPE_KEY$ to exit",
     "tr": "Çıkmak için $ESCAPE_KEY$"
+  },
+  "8355879113977266649": {
+    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts, and reuse $REUSED_RESOURCES$",
+    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
+  },
+  "8361758500361317914": {
+    "en": "Copy code",
+    "tr": "Kodu kopyala"
   },
   "8364050443001323633": {
     "en": "{COUNT, plural, =1 {Modified in $START_MENU$# project$END_MENU$} other {Modified in $START_MENU$# projects$END_MENU$}}",
@@ -1963,6 +2587,10 @@
     "en": "Installed plugins sync with Antigravity app.",
     "tr": "Yüklü eklentiler Antigravity uygulamasıyla eşitlenir."
   },
+  "8436904574568267536": {
+    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome.} other {Imported # cookies from Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı.} other {Chrome'dan # çerez içe aktarıldı.}}"
+  },
   "8445979642850955120": {
     "en": "{COUNT, plural, =1 {See # more} other {See # more}}",
     "tr": "{COUNT, plural, =1 {# tane daha gör} other {# tane daha gör}}"
@@ -1970,6 +2598,10 @@
   "8453521347858976309": {
     "en": "Remote Control isn't active on this instance. Enable it in $START_LINK$Settings$END_LINK$, then reopen this dialog.",
     "tr": "Bu örnekte Uzaktan Kontrol etkin değil. $START_LINK$Ayarlar$END_LINK$ bölümünden etkinleştirip bu iletişim kutusunu yeniden açın."
+  },
+  "8454658528981788667": {
+    "en": "Import",
+    "tr": "İçe Aktar"
   },
   "8461696956648827287": {
     "en": "Added plugins are available on your next message",
@@ -2003,6 +2635,10 @@
     "en": "Admin",
     "tr": "Yönetici"
   },
+  "8548169246951359360": {
+    "en": "New code",
+    "tr": "Yeni kod"
+  },
   "8551403614046956691": {
     "en": "{COUNT, plural, =1 {(# step)} other {(# steps)}}",
     "tr": "{COUNT, plural, =1 {(# adım)} other {(# adım)}}"
@@ -2023,6 +2659,10 @@
     "en": "Refresh",
     "tr": "Yenile"
   },
+  "8584512639648013561": {
+    "en": "Generate new code",
+    "tr": "Yeni kod oluştur"
+  },
   "858693977658268898": {
     "en": "{COUNT, plural, =1 {# account} other {# accounts}}",
     "tr": "{COUNT, plural, =1 {# hesap} other {# hesap}}"
@@ -2034,6 +2674,10 @@
   "8613606527641036407": {
     "en": "{COUNT, plural, =1 {# tool in this MCP server ({tokenCount} tokens) exceeded the customization budget and were excluded from context.} other {# tools in this MCP server ({tokenCount} tokens) exceeded the customization budget and were excluded from context.}}",
     "tr": "{COUNT, plural, =1 {Bu MCP sunucusundaki # araç ({tokenCount} belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.} other {Bu MCP sunucusundaki # araç ({tokenCount} belirteç) özelleştirme bütçesini aştığı için bağlamdan çıkarıldı.}}"
+  },
+  "8627755213116333014": {
+    "en": "Click to resume",
+    "tr": "Devam ettirmek için tıklayın"
   },
   "8632508419562049865": {
     "en": "$START_LABEL$Tip:$END_LABEL$ Press $SHORTCUT_KEYS$ to switch to the Gemini app. Your agents keep working in the background.",
@@ -2067,6 +2711,10 @@
     "en": "Search conversations and commands...",
     "tr": "Görüşmelerde ve komutlarda ara..."
   },
+  "8732855400693446848": {
+    "en": "Voice",
+    "tr": "Ses"
+  },
   "8734641294352948453": {
     "en": "Open video $VIDEO_INDEX$ of $TOTAL_ITEMS$, $ITEM_LABEL$",
     "tr": "$VIDEO_INDEX$ / $TOTAL_ITEMS$ videosunu aç, $ITEM_LABEL$"
@@ -2079,9 +2727,21 @@
     "en": "Add a skill",
     "tr": "Beceri ekle"
   },
+  "8805965982805277669": {
+    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
+  },
+  "8814867342377341775": {
+    "en": "Pair a new device",
+    "tr": "Yeni bir cihaz eşleştir"
+  },
   "8842549026033332894": {
     "en": "{COUNT, plural, =1 {(# tokens) {percentage}%} other {(# tokens) {percentage}%}}",
     "tr": "{COUNT, plural, =1 {(# belirteç) %{percentage}} other {(# belirteç) %{percentage}}}"
+  },
+  "8854413849871226586": {
+    "en": "Unpairing…",
+    "tr": "Eşleştirme kaldırılıyor…"
   },
   "8856975547234129344": {
     "en": "This file exceeds the $MAX_SIZE$ upload limit.",
@@ -2094,6 +2754,10 @@
   "8877145546759217982": {
     "en": "Invited by $HANDLE$",
     "tr": "$HANDLE$ tarafından davet edildi"
+  },
+  "8879338715999371972": {
+    "en": "Plugin view unavailable",
+    "tr": "Eklenti görünümü kullanılamıyor"
   },
   "8888859382044525399": {
     "en": "No plugin found for $PLUGIN_ID$.",
@@ -2111,9 +2775,17 @@
     "en": "Member",
     "tr": "Üye"
   },
+  "8921965537745291633": {
+    "en": "Unable to load image: $ERROR$",
+    "tr": "Görsel yüklenemiyor: $ERROR$"
+  },
   "8929855539243189805": {
     "en": "Enter only the domain name without https://, a port, a path, or query parameters (for example, company.example.com).",
     "tr": "Yalnızca https://, bağlantı noktası, yol veya sorgu parametreleri olmadan alan adını girin (örneğin, sirket.ornek.com)."
+  },
+  "8965444998792632376": {
+    "en": "{COUNT, plural, =1 {Updated # site. No cookies found for {emptySites} in Chrome.} other {Updated # sites. No cookies found for {emptySites} in Chrome.}}",
+    "tr": "{COUNT, plural, =1 {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.} other {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.}}"
   },
   "8971285197489796444": {
     "en": "{COUNT, plural, =1 {Showing first # references} other {Showing first # references}}",
@@ -2130,6 +2802,10 @@
   "9010158331981248462": {
     "en": "Messages now send immediately. Configure in $START_LINK$settings$END_LINK$.",
     "tr": "Mesajlar artık hemen gönderiliyor. $START_LINK$Ayarlardan$END_LINK$ yapılandırın."
+  },
+  "9029964588534721086": {
+    "en": "Couldn't prepare a pairing code. Try again.",
+    "tr": "Eşleştirme kodu hazırlanamadı. Tekrar deneyin."
   },
   "9031143811000829834": {
     "en": "Agent can run $WORKFLOWS_INPUT$ at ref $REFS_INPUT$",
@@ -2151,6 +2827,14 @@
     "en": "{COUNT, plural, =1 {Show # more...} other {Show # more...}}",
     "tr": "{COUNT, plural, =1 {# tane daha göster...} other {# tane daha göster...}}"
   },
+  "9073035632505576866": {
+    "en": "Include $PLUGIN_NAME$ in bundle",
+    "tr": "$PLUGIN_NAME$ eklentisini pakete dahil et"
+  },
+  "9137091546875428754": {
+    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts",
+    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur"
+  },
   "9153013172795759496": {
     "en": "Workspace Browser",
     "tr": "Çalışma Alanı Tarayıcısı"
@@ -2163,9 +2847,21 @@
     "en": "No local Claude Code, OpenAI Codex, or Cursor configurations were found on this machine.",
     "tr": "Bu makinede yerel Claude Code, OpenAI Codex veya Cursor yapılandırması bulunamadı."
   },
+  "9170554594916299913": {
+    "en": "Continue",
+    "tr": "Devam Et"
+  },
+  "9172649165808686822": {
+    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.",
+    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden sesli dikte hizmeti için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
+  },
   "9179435522905831998": {
     "en": "Signed in to Gemini Enterprise",
     "tr": "Gemini Enterprise'da oturum açıldı"
+  },
+  "9192178776576062543": {
+    "en": "Always allow '$PATTERN$'",
+    "tr": "'$PATTERN$' için her zaman izin ver"
   },
   "9201268549201151803": {
     "en": "Completed applications",
@@ -2202,689 +2898,5 @@
   "99574776557238115": {
     "en": "{COUNT, plural, =1 {# tools} other {# tools}}",
     "tr": "{COUNT, plural, =1 {# araç} other {# araç}}"
-  },
-  "1032393836512837180": {
-    "en": "This host cannot create a workspace there.",
-    "tr": "Bu ana bilgisayar orada bir çalışma alanı oluşturamaz."
-  },
-  "1055153798355752827": {
-    "en": "Using computer · $APPS$ · $STEP_INTENT$ ($SECONDS$s)",
-    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$ ($SECONDS$ sn)"
-  },
-  "1067247942650467297": {
-    "en": "Checking Remote Control…",
-    "tr": "Uzaktan Kontrol denetleniyor…"
-  },
-  "1124142540877238510": {
-    "en": "Control what the agent can access and run without asking for approval.",
-    "tr": "Ajanın onay istemeden nelere erişebileceğini ve neleri çalıştırabileceğini denetleyin."
-  },
-  "1642584001545035947": {
-    "en": "Environment paused",
-    "tr": "Ortam duraklatıldı"
-  },
-  "1698995441495846123": {
-    "en": "Remote Control is still starting up. Try again in a moment.",
-    "tr": "Uzaktan Kontrol hâlâ başlatılıyor. Kısa süre sonra tekrar deneyin."
-  },
-  "1771116117091058086": {
-    "en": "Couldn't start signing in. Try again.",
-    "tr": "Oturum açma başlatılamadı. Tekrar deneyin."
-  },
-  "1796952818358769713": {
-    "en": "Resume it to browse this folder.",
-    "tr": "Bu klasöre göz atmak için devam ettirin."
-  },
-  "1798504081126971167": {
-    "en": "Open automation",
-    "tr": "Otomasyonu aç"
-  },
-  "18774657746674053": {
-    "en": "Stop current turn and send now",
-    "tr": "Mevcut turu durdur ve şimdi gönder"
-  },
-  "1892173627192762413": {
-    "en": "This chat's environment is paused. Click to resume and load media.",
-    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve medyayı yüklemek için tıklayın."
-  },
-  "1894380469068153156": {
-    "en": "Expires in $TIME$",
-    "tr": "$TIME$ içinde süresi dolar"
-  },
-  "2023457333427767688": {
-    "en": "Using computer ($SECONDS$s)",
-    "tr": "Bilgisayar kullanılıyor ($SECONDS$ sn)"
-  },
-  "2098687934488161053": {
-    "en": "Access denied: couldn't load your conversations. Check that your account has an active Gemini Enterprise license for this project, or contact your organization administrator.",
-    "tr": "Erişim reddedildi: görüşmeleriniz yüklenemedi. Hesabınızın bu proje için etkin bir Gemini Enterprise lisansına sahip olduğunu doğrulayın veya kuruluş yöneticinizle iletişime geçin."
-  },
-  "2183056486017324195": {
-    "en": "One-time Remote Control pairing link",
-    "tr": "Tek kullanımlık Uzaktan Kontrol eşleştirme bağlantısı"
-  },
-  "2193159794113012630": {
-    "en": "Configure allowed and denied URLs for the browser subagent (invoked with /browser). Requires $START_LINK$Google Chrome$END_LINK$.",
-    "tr": "Tarayıcı alt ajanı (/browser ile çağrılır) için izin verilen ve reddedilen URL'leri yapılandırın. $START_LINK$Google Chrome$END_LINK$ gerektirir."
-  },
-  "2238721722980835614": {
-    "en": "Zoom $PERCENT$, reset to fit",
-    "tr": "Yakınlaştırma $PERCENT$, sığdırılacak şekilde sıfırla"
-  },
-  "2251029327120824113": {
-    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName}.} other {Imported # cookies from Chrome {profileName}.}}",
-    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı.} other {Chrome {profileName} profilinden # çerez içe aktarıldı.}}"
-  },
-  "2345440498340179967": {
-    "en": "{COUNT, plural, =1 {# cookie} other {# cookies}}",
-    "tr": "{COUNT, plural, =1 {# çerez} other {# çerez}}"
-  },
-  "2391188047719282922": {
-    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}.} other {Imported # cookies for {site} from Chrome {profileName}.}}",
-    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı.}}"
-  },
-  "2418363992883201953": {
-    "en": "Copied",
-    "tr": "Kopyalandı"
-  },
-  "2506506409257701075": {
-    "en": "Resume it to load this PDF.",
-    "tr": "Bu PDF'i yüklemek için devam ettirin."
-  },
-  "2582657369377725027": {
-    "en": "Using computer · $APPS$ · Thinking…",
-    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor…"
-  },
-  "2588757580335066490": {
-    "en": "Failed to load diff contents.",
-    "tr": "Fark içerikleri yüklenemedi."
-  },
-  "2622006007677663699": {
-    "en": "Enable",
-    "tr": "Etkinleştir"
-  },
-  "2669905019610887251": {
-    "en": "Resuming environment to load $ITEM_LABEL$",
-    "tr": "$ITEM_LABEL$ öğesini yüklemek için ortam devam ettiriliyor"
-  },
-  "2724456008707815112": {
-    "en": "Your browser blocked the sign-in page. Select Sign in on the bundle's page to try again.",
-    "tr": "Tarayıcınız oturum açma sayfasını engelledi. Tekrar denemek için paket sayfasında Oturum aç'ı seçin."
-  },
-  "2756193864179380547": {
-    "en": "Resuming…",
-    "tr": "Devam ettiriliyor…"
-  },
-  "2779401465772884829": {
-    "en": "Resume environment to load media",
-    "tr": "Medyayı yüklemek için ortamı devam ettir"
-  },
-  "2802992537295327222": {
-    "en": "Using computer · Thinking…",
-    "tr": "Bilgisayar kullanılıyor · Düşünüyor…"
-  },
-  "2808208723995263728": {
-    "en": "Unverified signature (may be unsigned or ad-hoc)",
-    "tr": "Doğrulanmamış imza (imzasız veya geçici olabilir)"
-  },
-  "2858970446679907276": {
-    "en": "Using computer · $STEP_INTENT$ ($SECONDS$s)",
-    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$ ($SECONDS$ sn)"
-  },
-  "2936920611743314393": {
-    "en": "Your network blocked voice dictation. Ask your admin to exempt $HOST$ from TLS inspection.",
-    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ adresini TLS denetiminden muaf tutmasını isteyin."
-  },
-  "2981274847831454976": {
-    "en": "Open in Remote Control",
-    "tr": "Uzaktan Kontrol'de aç"
-  },
-  "3271000228049061318": {
-    "en": "Environments",
-    "tr": "Ortamlar"
-  },
-  "3281309713734199178": {
-    "en": "Resuming this chat's environment to load media.",
-    "tr": "Medyayı yüklemek için bu sohbetin ortamı devam ettiriliyor."
-  },
-  "329859610175317771": {
-    "en": "System",
-    "tr": "Sistem"
-  },
-  "345012112188761351": {
-    "en": "Agent",
-    "tr": "Ajan"
-  },
-  "348082336868651683": {
-    "en": "{COUNT, plural, =1 {Allow for # minute} other {Allow for # minutes}}",
-    "tr": "{COUNT, plural, =1 {# dakika izin ver} other {# dakika izin ver}}"
-  },
-  "3533523721925757510": {
-    "en": "This plugin view runs inside a conversation. Start a new conversation, then open it again.",
-    "tr": "Bu eklenti görünümü bir görüşme içinde çalışır. Yeni bir görüşme başlatıp tekrar açın."
-  },
-  "3591303759831278347": {
-    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome.} other {Imported # cookies for {site} from Chrome.}}",
-    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı.} other {Chrome'dan {site} için # çerez içe aktarıldı.}}"
-  },
-  "3600603667210268048": {
-    "en": "This chat's environment is paused. Close this preview and click a tile to resume.",
-    "tr": "Bu sohbetin ortamı duraklatıldı. Bu önizlemeyi kapatın ve devam ettirmek için bir kutucuğa tıklayın."
-  },
-  "3643437132647849589": {
-    "en": "Unpair this device? It will be disconnected and will need to pair again to connect.",
-    "tr": "Bu cihazın eşleştirmesi kaldırılsın mı? Bağlantısı kesilecek ve yeniden bağlanmak için tekrar eşleştirilmesi gerekecektir."
-  },
-  "3710427110020741105": {
-    "en": "Deny",
-    "tr": "Reddet"
-  },
-  "3728219175817507991": {
-    "en": "Settings → Permissions",
-    "tr": "Ayarlar → İzinler"
-  },
-  "375061241785293983": {
-    "en": "Resuming…",
-    "tr": "Devam ettiriliyor…"
-  },
-  "381313832380206962": {
-    "en": "Using computer · $APPS$ · $STEP_INTENT$",
-    "tr": "Bilgisayar kullanılıyor · $APPS$ · $STEP_INTENT$"
-  },
-  "3838185121894848141": {
-    "en": "Disabled until you review and enable this plugin.",
-    "tr": "Bu eklentiyi inceleyip etkinleştirene kadar devre dışı."
-  },
-  "3839896321082174284": {
-    "en": "Couldn't unpair the device. Try again, or turn off Remote Control in Settings.",
-    "tr": "Cihazın eşleştirmesi kaldırılamadı. Tekrar deneyin veya Ayarlar'dan Uzaktan Kontrol'ü kapatın."
-  },
-  "3840288336788958671": {
-    "en": "Open Plugins",
-    "tr": "Eklentileri Aç"
-  },
-  "384829269931799378": {
-    "en": "Remote devices connected",
-    "tr": "Uzak cihazlar bağlı"
-  },
-  "3883312190303790545": {
-    "en": "Keyboard Shortcuts",
-    "tr": "Klavye Kısayolları"
-  },
-  "3923327910547173229": {
-    "en": "Zoom",
-    "tr": "Yakınlaştır"
-  },
-  "3936884332117183280": {
-    "en": "Dismiss",
-    "tr": "Kapat"
-  },
-  "3939941833861745482": {
-    "en": "Review hooks before enabling",
-    "tr": "Etkinleştirmeden önce hook'ları incele"
-  },
-  "396639236696597305": {
-    "en": "Signed by $AUTHORITY$",
-    "tr": "İmzalayan: $AUTHORITY$"
-  },
-  "3980668520316310203": {
-    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires Google Chrome.",
-    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı Google Chrome gerektirir."
-  },
-  "4000846515713770037": {
-    "en": "Your network's proxy blocked voice dictation. Ask your admin to allow connections to $HOST$.",
-    "tr": "Ağınızın proxy sunucusu sesli dikteyi engelledi. Yöneticinizden $HOST$ adresine bağlantılara izin vermesini isteyin."
-  },
-  "4093077312413710520": {
-    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome and reloaded {host}.} other {Imported # cookies from Chrome and reloaded {host}.}}",
-    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome'dan # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
-  },
-  "4095583948076353798": {
-    "en": "Enable",
-    "tr": "Etkinleştir"
-  },
-  "4184201836704357872": {
-    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$ and exempt it from TLS inspection.",
-    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
-  },
-  "4295068425029057120": {
-    "en": "Voice dictation is busy right now. Try again in a few minutes.",
-    "tr": "Sesli dikte şu anda meşgul. Birkaç dakika içinde tekrar deneyin."
-  },
-  "4307967135585336252": {
-    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome {profileName}. No cookies found for {emptySites} in Chrome.}}",
-    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome {profileName} profilinden {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
-  },
-  "4323085676961152012": {
-    "en": "{COUNT, plural, =1 {Updated # site.} other {Updated # sites.}}",
-    "tr": "{COUNT, plural, =1 {# site güncellendi.} other {# site güncellendi.}}"
-  },
-  "4379450862681826652": {
-    "en": "Creating worktree",
-    "tr": "Çalışma ağacı oluşturuluyor"
-  },
-  "445032682470280289": {
-    "en": "Pair a new device",
-    "tr": "Yeni bir cihaz eşleştir"
-  },
-  "4455215094575418710": {
-    "en": "Bring rules, skills, MCP servers, and recent local chats from other coding apps into $PRODUCT_NAME$.",
-    "tr": "Diğer kodlama uygulamalarındaki kuralları, becerileri, MCP sunucularını ve son yerel sohbetleri $PRODUCT_NAME$ içine aktarın."
-  },
-  "448007231709230084": {
-    "en": "Couldn't generate a new pairing code. Try again.",
-    "tr": "Yeni bir eşleştirme kodu oluşturulamadı. Tekrar deneyin."
-  },
-  "4481661841417724580": {
-    "en": "Configure your interface layout, chat input, application behavior, and workspace defaults.",
-    "tr": "Arayüz düzeninizi, sohbet girişini, uygulama davranışını ve çalışma alanı varsayılanlarını yapılandırın."
-  },
-  "4526448167954491369": {
-    "en": "Using browser and computer",
-    "tr": "Tarayıcı ve bilgisayar kullanılıyor"
-  },
-  "4619005302997284642": {
-    "en": "Unpair $DEVICE_NAME$ ($CLIENT_ID$)",
-    "tr": "$DEVICE_NAME$ ($CLIENT_ID$) cihazının eşleştirmesini kaldır"
-  },
-  "4628739333107730901": {
-    "en": "Configure remote control, network secrets, environment variables, and runtime settings for your local and $SURFACE_NAME$ environments.",
-    "tr": "Yerel ve $SURFACE_NAME$ ortamlarınız için uzaktan kontrol, ağ gizli anahtarları, ortam değişkenleri ve çalışma zamanı ayarlarını yapılandırın."
-  },
-  "4636737725105444629": {
-    "en": "Models & Usage",
-    "tr": "Modeller ve Kullanım"
-  },
-  "4663760856591709091": {
-    "en": "Cancel",
-    "tr": "İptal"
-  },
-  "4702144626257625008": {
-    "en": "Always isn't offered for $APP_NAME$: it runs as a standalone executable without an app bundle.",
-    "tr": "$APP_NAME$ için Her Zaman seçeneği sunulmuyor: uygulama paketi olmadan tek başına bir yürütülebilir dosya olarak çalışır."
-  },
-  "4728483936045511133": {
-    "en": "Import",
-    "tr": "İçe Aktar"
-  },
-  "474353008079941277": {
-    "en": "Your organization's AI spending limit was reached. Ask your admin to raise it.",
-    "tr": "Kuruluşunuzun Yapay Zeka harcama sınırına ulaşıldı. Yöneticinizden artırmasını isteyin."
-  },
-  "4771842561887634584": {
-    "en": "Sign in",
-    "tr": "Oturum aç"
-  },
-  "4794912675877552633": {
-    "en": "Single-use for one device; using either the code or QR link expires both. Requests without a valid code or link are automatically denied.",
-    "tr": "Tek bir cihaz için tek kullanımlıktır; kod veya QR bağlantısından birini kullanmak ikisinin de süresini doldurur. Geçerli bir kod veya bağlantı içermeyen istekler otomatik olarak reddedilir."
-  },
-  "4807029251384182382": {
-    "en": "Resume to load",
-    "tr": "Yüklemek için devam ettir"
-  },
-  "4822461301179908084": {
-    "en": "{COUNT, plural, =1 {Remote device connected} other {Remote active (#)}}",
-    "tr": "{COUNT, plural, =1 {Uzak cihaz bağlı} other {Uzak bağlantı etkin (#)}}"
-  },
-  "4835814642706730770": {
-    "en": "Scan the QR code or enter the one-time code on your other device to pair automatically.",
-    "tr": "Otomatik eşleştirmek için QR kodunu tarayın veya diğer cihazınızda tek kullanımlık kodu girin."
-  },
-  "4869706068395968667": {
-    "en": "Failed to cancel task",
-    "tr": "Görev iptal edilemedi"
-  },
-  "4910264424429591646": {
-    "en": "Reset zoom (0)",
-    "tr": "Yakınlaştırmayı sıfırla (0)"
-  },
-  "4926176356564562043": {
-    "en": "Resume it to load this recording.",
-    "tr": "Bu kaydı yüklemek için devam ettirin."
-  },
-  "494631719802008543": {
-    "en": "Couldn't import cookies for $SITE$. Try again.",
-    "tr": "$SITE$ için çerezler içe aktarılamadı. Tekrar deneyin."
-  },
-  "499358906049361266": {
-    "en": "Continue your work from another device with Remote Control. Scan the QR code or open the link below.",
-    "tr": "Uzaktan Kontrol ile çalışmanıza başka bir cihazdan devam edin. QR kodunu tarayın veya aşağıdaki bağlantıyı açın."
-  },
-  "5005162089898256510": {
-    "en": "Device unpaired.",
-    "tr": "Cihazın eşleştirmesi kaldırıldı."
-  },
-  "5014758441226241975": {
-    "en": "Configure voice mode and speech dictation preferences.",
-    "tr": "Ses modunu ve konuşma diktesi tercihlerini yapılandırın."
-  },
-  "5057587421187127899": {
-    "en": "Retry",
-    "tr": "Tekrar Dene"
-  },
-  "5209538127902331": {
-    "en": "{COUNT, plural, =1 {Couldn't import cookies for # site. Try again.} other {Couldn't import cookies for # sites. Try again.}}",
-    "tr": "{COUNT, plural, =1 {# site için çerezler içe aktarılamadı. Tekrar deneyin.} other {# site için çerezler içe aktarılamadı. Tekrar deneyin.}}"
-  },
-  "5245458190491298905": {
-    "en": "Permissions & domains",
-    "tr": "İzinler ve alan adları"
-  },
-  "5386818823255162781": {
-    "en": "Always allow",
-    "tr": "Her zaman izin ver"
-  },
-  "5446230807387792893": {
-    "en": "Unpair",
-    "tr": "Eşleştirmeyi Kaldır"
-  },
-  "546818768675965174": {
-    "en": "Marketplace installs aren't available remotely. Open this chat on the paired computer to add this plugin.",
-    "tr": "Pazar Yeri yüklemeleri uzaktan kullanılamaz. Bu eklentiyi eklemek için bu sohbeti eşleştirilmiş bilgisayarda açın."
-  },
-  "5555152928001011405": {
-    "en": "Application",
-    "tr": "Uygulama"
-  },
-  "561661289264179190": {
-    "en": "No local Chrome profile available. Managed and work profiles are excluded.",
-    "tr": "Kullanılabilir yerel Chrome profili yok. Yönetilen ve iş profilleri hariç tutulur."
-  },
-  "563324567379024353": {
-    "en": "Remote Control link",
-    "tr": "Uzaktan Kontrol bağlantısı"
-  },
-  "5713132358916426968": {
-    "en": "Pairing code expired",
-    "tr": "Eşleştirme kodunun süresi doldu"
-  },
-  "5754677699136656726": {
-    "en": "Resume it to load this artifact.",
-    "tr": "Bu yapıtı yüklemek için devam ettirin."
-  },
-  "5765429936922526690": {
-    "en": "New conversation",
-    "tr": "Yeni görüşme"
-  },
-  "5776689962305908000": {
-    "en": "{COUNT, plural, =1 {Imported # cookie.} other {Imported # cookies.}}",
-    "tr": "{COUNT, plural, =1 {# çerez içe aktarıldı.} other {# çerez içe aktarıldı.}}"
-  },
-  "5793044632772845203": {
-    "en": "Back to Permissions",
-    "tr": "İzinlere Dön"
-  },
-  "5892303954393426062": {
-    "en": "Using computer · $STEP_INTENT$",
-    "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$"
-  },
-  "5950100291775452738": {
-    "en": "Voice dictation isn't available for this account. If your organization manages your account, ask your admin to check your license.",
-    "tr": "Sesli dikte bu hesap için kullanılamıyor. Hesabınızı kuruluşunuz yönetiyorsa yöneticinizden lisansınızı kontrol etmesini isteyin."
-  },
-  "6043924426462023256": {
-    "en": "Resume it to load this image.",
-    "tr": "Bu görseli yüklemek için devam ettirin."
-  },
-  "6094401447772260166": {
-    "en": "This chat's environment is paused. Click to resume and load this image.",
-    "tr": "Bu sohbetin ortamı duraklatıldı. Devam ettirmek ve bu görseli yüklemek için tıklayın."
-  },
-  "6303745758199117605": {
-    "en": "{COUNT, plural, =1 {Updated # site; couldn't import {failedSites}.} other {Updated # sites; couldn't import {failedSites}.}}",
-    "tr": "{COUNT, plural, =1 {# site güncellendi; {failedSites} içe aktarılamadı.} other {# site güncellendi; {failedSites} içe aktarılamadı.}}"
-  },
-  "6325927621497328993": {
-    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.",
-    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalışır, bu nedenle ayrı bir tarayıcı kurulumu gerekmez."
-  },
-  "6378658642688834171": {
-    "en": "Retry",
-    "tr": "Tekrar Dene"
-  },
-  "6644337157078237600": {
-    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to $HOST$.",
-    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden $HOST$ için HTTP/2'ye izin vermesini isteyin."
-  },
-  "6653715117040410178": {
-    "en": "Start a conversation to open this view",
-    "tr": "Bu görünümü açmak için bir görüşme başlatın"
-  },
-  "6701777905940620964": {
-    "en": "Link copied to clipboard",
-    "tr": "Bağlantı panoya kopyalandı"
-  },
-  "6734819067238228978": {
-    "en": "Billing for voice dictation needs attention. Ask your admin to check your organization's billing settings.",
-    "tr": "Sesli dikte faturalandırması dikkat gerektiriyor. Yöneticinizden kuruluşunuzun faturalandırma ayarlarını kontrol etmesini isteyin."
-  },
-  "6735596843415437593": {
-    "en": "Allow once",
-    "tr": "Bir kez izin ver"
-  },
-  "6867543885865472905": {
-    "en": "Remote device connected",
-    "tr": "Uzak cihaz bağlandı"
-  },
-  "6873746609545273426": {
-    "en": "readDir is not supported by the file system provider",
-    "tr": "readDir dosya sistemi sağlayıcısı tarafından desteklenmiyor"
-  },
-  "688201527145465822": {
-    "en": "Resume it to load this media.",
-    "tr": "Bu medyayı yüklemek için devam ettirin."
-  },
-  "688554520331512298": {
-    "en": "Stop & send",
-    "tr": "Durdur ve gönder"
-  },
-  "689741756541733769": {
-    "en": "One list for all websites the agent can visit or read. Accessible from both Permissions and Browser.",
-    "tr": "Ajanın ziyaret edebileceği veya okuyabileceği tüm web siteleri için tek liste. Hem İzinler hem de Tarayıcı bölümünden erişilebilir."
-  },
-  "6936758424511954609": {
-    "en": "Enable $NAME$",
-    "tr": "$NAME$ etkinleştir"
-  },
-  "6955195964993275024": {
-    "en": "Resume it to load this audio file.",
-    "tr": "Bu ses dosyasını yüklemek için devam ettirin."
-  },
-  "6997860937953513232": {
-    "en": "Generate a one-time pairing code or QR link to connect another device.",
-    "tr": "Başka bir cihaz bağlamak için tek kullanımlık eşleştirme kodu veya QR bağlantısı oluşturun."
-  },
-  "6998808325133946561": {
-    "en": "Accept suggestion (Tab)",
-    "tr": "Öneriyi kabul et (Tab)"
-  },
-  "703555195872920335": {
-    "en": "Using computer · $APPS$",
-    "tr": "Bilgisayar kullanılıyor · $APPS$"
-  },
-  "7047965045504099194": {
-    "en": "The voice dictation quota for this account is used up. Try again later.",
-    "tr": "Bu hesap için sesli dikte kotası doldu. Daha sonra tekrar deneyin."
-  },
-  "7098821259630272266": {
-    "en": "Pair a new device",
-    "tr": "Yeni bir cihaz eşleştir"
-  },
-  "7216536496978098181": {
-    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome {profileName} and reloaded {host}.} other {Imported # cookies from Chrome {profileName} and reloaded {host}.}}",
-    "tr": "{COUNT, plural, =1 {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.} other {Chrome {profileName} profilinden # çerez içe aktarıldı ve {host} yeniden yüklendi.}}"
-  },
-  "7297497266980708729": {
-    "en": "Resume it to browse workspace files.",
-    "tr": "Çalışma alanı dosyalarına göz atmak için devam ettirin."
-  },
-  "732418902753408147": {
-    "en": "The list of remote devices is not available right now. Devices may still be connected.",
-    "tr": "Uzak cihazlar listesi şu anda kullanılamıyor. Cihazlar hâlâ bağlı olabilir."
-  },
-  "7358715509674341277": {
-    "en": "Using computer · $APPS$ · Thinking ($SECONDS$s)…",
-    "tr": "Bilgisayar kullanılıyor · $APPS$ · Düşünüyor ($SECONDS$ sn)…"
-  },
-  "7524263385829537268": {
-    "en": "Needs review",
-    "tr": "İnceleme gerekiyor"
-  },
-  "7569867879409378435": {
-    "en": "One-time link — don't share in chat",
-    "tr": "Tek kullanımlık bağlantı — sohbette paylaşmayın"
-  },
-  "7620074361090005585": {
-    "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent requires $START_LINK$Google Chrome$END_LINK$.",
-    "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı $START_LINK$Google Chrome$END_LINK$ gerektirir."
-  },
-  "7665560881127716962": {
-    "en": "{COUNT, plural, =1 {Imported # cookie for 1 site; couldn't import {failedSites}.} other {Imported # cookies for 1 site; couldn't import {failedSites}.}}",
-    "tr": "{COUNT, plural, =1 {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.} other {1 site için # çerez içe aktarıldı; {failedSites} içe aktarılamadı.}}"
-  },
-  "7707103414423481088": {
-    "en": "Preferences",
-    "tr": "Tercihler"
-  },
-  "7712237408260541704": {
-    "en": "Always on",
-    "tr": "Her zaman açık"
-  },
-  "7760426636554076679": {
-    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts, and reuse $REUSED_RESOURCES$",
-    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
-  },
-  "7777877650652886251": {
-    "en": "Path unavailable",
-    "tr": "Yol kullanılamıyor"
-  },
-  "7826610741168115706": {
-    "en": "This plugin may be uninstalled, disabled, or unavailable in your current conversation.",
-    "tr": "Bu eklenti kaldırılmış, devre dışı bırakılmış veya geçerli görüşmenizde kullanılamıyor olabilir."
-  },
-  "7834774376018253394": {
-    "en": "Permissions",
-    "tr": "İzinler"
-  },
-  "7894637259385807105": {
-    "en": "{COUNT, plural, =1 {# app} other {# apps}}",
-    "tr": "{COUNT, plural, =1 {# uygulama} other {# uygulama}}"
-  },
-  "7907746109680373655": {
-    "en": "Using computer · Thinking ($SECONDS$s)…",
-    "tr": "Bilgisayar kullanılıyor · Düşünüyor ($SECONDS$ sn)…"
-  },
-  "7955419686319548323": {
-    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts",
-    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur"
-  },
-  "8004208478229098321": {
-    "en": "Using computer · $APPS$ ($SECONDS$s)",
-    "tr": "Bilgisayar kullanılıyor · $APPS$ ($SECONDS$ sn)"
-  },
-  "8007790104604814909": {
-    "en": "{COUNT, plural, =1 {Allow for # hour} other {Allow for # hours}}",
-    "tr": "{COUNT, plural, =1 {# saat izin ver} other {# saat izin ver}}"
-  },
-  "802633163469456459": {
-    "en": "Previous 10-digit code was replaced. Earlier unused QR links stay valid until they expire.",
-    "tr": "Önceki 10 haneli kod değiştirildi. Daha önceki kullanılmamış QR bağlantıları süreleri dolana kadar geçerli kalır."
-  },
-  "8053857304041752546": {
-    "en": "Voice",
-    "tr": "Ses"
-  },
-  "8214749916995685911": {
-    "en": "10-digit pairing code",
-    "tr": "10 haneli eşleştirme kodu"
-  },
-  "8292242048873528977": {
-    "en": "Preparing pairing code…",
-    "tr": "Eşleştirme kodu hazırlanıyor…"
-  },
-  "8309531407070670016": {
-    "en": "Open $NAME$ automation details",
-    "tr": "$NAME$ otomasyon ayrıntılarını aç"
-  },
-  "8355879113977266649": {
-    "en": "Automatically create new $VCS_TYPE$ and $WORKSPACE_TOOL$ workspaces when the conversation starts, and reuse $REUSED_RESOURCES$",
-    "tr": "Görüşme başladığında otomatik olarak yeni $VCS_TYPE$ ve $WORKSPACE_TOOL$ çalışma alanları oluştur ve $REUSED_RESOURCES$ kaynaklarını yeniden kullan"
-  },
-  "8361758500361317914": {
-    "en": "Copy code",
-    "tr": "Kodu kopyala"
-  },
-  "8436904574568267536": {
-    "en": "{COUNT, plural, =1 {Imported # cookie from Chrome.} other {Imported # cookies from Chrome.}}",
-    "tr": "{COUNT, plural, =1 {Chrome'dan # çerez içe aktarıldı.} other {Chrome'dan # çerez içe aktarıldı.}}"
-  },
-  "8454658528981788667": {
-    "en": "Import",
-    "tr": "İçe Aktar"
-  },
-  "8548169246951359360": {
-    "en": "New code",
-    "tr": "Yeni kod"
-  },
-  "8584512639648013561": {
-    "en": "Generate new code",
-    "tr": "Yeni kod oluştur"
-  },
-  "8627755213116333014": {
-    "en": "Click to resume",
-    "tr": "Devam ettirmek için tıklayın"
-  },
-  "8732855400693446848": {
-    "en": "Voice",
-    "tr": "Ses"
-  },
-  "8805965982805277669": {
-    "en": "{COUNT, plural, =1 {Imported # cookie for {site} from Chrome. No cookies found for {emptySites} in Chrome.} other {Imported # cookies for {site} from Chrome. No cookies found for {emptySites} in Chrome.}}",
-    "tr": "{COUNT, plural, =1 {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.} other {Chrome'dan {site} için # çerez içe aktarıldı. Chrome'da {emptySites} için çerez bulunamadı.}}"
-  },
-  "8814867342377341775": {
-    "en": "Pair a new device",
-    "tr": "Yeni bir cihaz eşleştir"
-  },
-  "8854413849871226586": {
-    "en": "Unpairing…",
-    "tr": "Eşleştirme kaldırılıyor…"
-  },
-  "8879338715999371972": {
-    "en": "Plugin view unavailable",
-    "tr": "Eklenti görünümü kullanılamıyor"
-  },
-  "8921965537745291633": {
-    "en": "Unable to load image: $ERROR$",
-    "tr": "Görsel yüklenemiyor: $ERROR$"
-  },
-  "8965444998792632376": {
-    "en": "{COUNT, plural, =1 {Updated # site. No cookies found for {emptySites} in Chrome.} other {Updated # sites. No cookies found for {emptySites} in Chrome.}}",
-    "tr": "{COUNT, plural, =1 {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.} other {# site güncellendi. Chrome'da {emptySites} için çerez bulunamadı.}}"
-  },
-  "9029964588534721086": {
-    "en": "Couldn't prepare a pairing code. Try again.",
-    "tr": "Eşleştirme kodu hazırlanamadı. Tekrar deneyin."
-  },
-  "9073035632505576866": {
-    "en": "Include $PLUGIN_NAME$ in bundle",
-    "tr": "$PLUGIN_NAME$ eklentisini pakete dahil et"
-  },
-  "9137091546875428754": {
-    "en": "Automatically create a new $WORKSPACE_TOOL$ workspace when the conversation starts",
-    "tr": "Görüşme başladığında otomatik olarak yeni bir $WORKSPACE_TOOL$ çalışma alanı oluştur"
-  },
-  "9170554594916299913": {
-    "en": "Continue",
-    "tr": "Devam Et"
-  },
-  "9172649165808686822": {
-    "en": "Your network blocked voice dictation. Ask your admin to allow HTTP/2 to the voice dictation service and exempt it from TLS inspection.",
-    "tr": "Ağınız sesli dikteyi engelledi. Yöneticinizden sesli dikte hizmeti için HTTP/2'ye izin vermesini ve TLS denetiminden muaf tutmasını isteyin."
-  },
-  "9192178776576062543": {
-    "en": "Always allow '$PATTERN$'",
-    "tr": "'$PATTERN$' için her zaman izin ver"
   }
 }

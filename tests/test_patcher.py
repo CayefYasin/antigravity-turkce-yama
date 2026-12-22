@@ -139,7 +139,8 @@ class TestTranslationCatalogs(unittest.TestCase):
     def test_tr_overrides_valid_and_placeholders_match(self) -> None:
         data = patcher.load_json(os.path.join(REPO_ROOT, "tr_overrides.json"))
         self.assertIsInstance(data, dict)
-        self.assertEqual(len(data), 722)
+        self.assertEqual(len(data), 725)
+        self.assertIn("7715728223986736515", data)
 
         placeholder_re = re.compile(r"\$[A-Z0-9_]+\$")
         for msg_id, entry in data.items():
@@ -460,6 +461,13 @@ class TestRepoFiles(unittest.TestCase):
             with open(bat_path, "r", encoding="utf-8", errors="replace") as f:
                 content = f.read()
             self.assertIn("patcher.py", content, f"{bat_name} içinde patcher.py referansı yok")
+
+    def test_optional_gemini_rule_exists(self) -> None:
+        rule_path = os.path.join(REPO_ROOT, "rules", "GEMINI.md")
+        self.assertTrue(os.path.isfile(rule_path), "Eksik dosya: rules/GEMINI.md")
+        with open(rule_path, "r", encoding="utf-8") as f:
+            content = f.read().strip()
+        self.assertTrue(content, "rules/GEMINI.md boş")
 
 
 if __name__ == "__main__":
