@@ -71,7 +71,7 @@ def build_test_asar(
             f.write(chunk)
 
 
-def make_synthetic_desktop_files(version: str = "2.42.0") -> dict[str, bytes]:
+def make_synthetic_desktop_files(version: str = "2.43.0") -> dict[str, bytes]:
     """patch_desktop_js_files tarafından beklenen tüm çapa parçalarını içeren sahte Desktop dosyaları."""
     return {
         "package.json": json.dumps({"name": "antigravity", "version": version}).encode(
@@ -139,8 +139,9 @@ class TestTranslationCatalogs(unittest.TestCase):
     def test_tr_overrides_valid_and_placeholders_match(self) -> None:
         data = patcher.load_json(os.path.join(REPO_ROOT, "tr_overrides.json"))
         self.assertIsInstance(data, dict)
-        self.assertEqual(len(data), 725)
+        self.assertEqual(len(data), 740)
         self.assertIn("7715728223986736515", data)
+        self.assertIn("8412867873092953600", data)
 
         placeholder_re = re.compile(r"\$[A-Z0-9_]+\$")
         for msg_id, entry in data.items():
@@ -190,7 +191,7 @@ class TestTranslationCatalogs(unittest.TestCase):
     def test_marketplace_tr_valid(self) -> None:
         data = patcher.load_json(os.path.join(REPO_ROOT, "marketplace_tr.json"))
         self.assertIsInstance(data, dict)
-        self.assertEqual(len(data), 104)
+        self.assertEqual(len(data), 109)
 
         for en_text, tr_text in data.items():
             self.assertIsInstance(en_text, str)
@@ -284,7 +285,7 @@ class TestDesktopPatchAndRestore(unittest.TestCase):
     def test_patch_desktop_js_files_all_six_without_warnings(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             asar_path = os.path.join(tmpdir, "app.asar")
-            build_test_asar(asar_path, make_synthetic_desktop_files("2.42.0"))
+            build_test_asar(asar_path, make_synthetic_desktop_files("2.43.0"))
             tr_sample = {"1": {"en": "Save", "tr": "Kaydet"}}
             mkt_sample = {"Plugins": "Eklentiler"}
 
@@ -310,7 +311,7 @@ class TestDesktopPatchAndRestore(unittest.TestCase):
             asar_path = os.path.join(desktop_dir, "resources", "app.asar")
             build_test_asar(
                 asar_path,
-                make_synthetic_desktop_files("2.42.0"),
+                make_synthetic_desktop_files("2.43.0"),
                 unpacked_files={"native/test.node": 42},
             )
             orig_sha = patcher.sha256_file(asar_path)
@@ -324,7 +325,7 @@ class TestDesktopPatchAndRestore(unittest.TestCase):
                     desktop_dir, backup_dir, state, tr_sample, mkt_sample
                 )
             self.assertTrue(patcher.is_asar_patched(asar_path))
-            self.assertEqual(patcher.get_desktop_version(desktop_dir), "2.42.0")
+            self.assertEqual(patcher.get_desktop_version(desktop_dir), "2.43.0")
             first_patched_sha = patcher.sha256_file(asar_path)
 
             # Tekrar uygulama (idempotent, yedekten temiz oluşturma)
@@ -342,12 +343,12 @@ class TestDesktopPatchAndRestore(unittest.TestCase):
             self.assertEqual(patcher.sha256_file(asar_path), orig_sha)
 
             # Güncelleme güvenlik kilidi: daha yeni orijinal sürümün üzerine yazılmamalı
-            build_test_asar(asar_path, make_synthetic_desktop_files("2.43.0"))
+            build_test_asar(asar_path, make_synthetic_desktop_files("2.44.0"))
             newer_sha = patcher.sha256_file(asar_path)
             with redirect_stdout(io.StringIO()):
                 patcher.restore_desktop(desktop_dir, backup_dir, state, force=False)
             self.assertEqual(patcher.sha256_file(asar_path), newer_sha)
-            self.assertEqual(patcher.get_desktop_version(desktop_dir), "2.43.0")
+            self.assertEqual(patcher.get_desktop_version(desktop_dir), "2.44.0")
 
 
 class TestIdePatchAndRestore(unittest.TestCase):

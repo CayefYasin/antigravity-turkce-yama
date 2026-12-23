@@ -103,6 +103,10 @@
     "en": "Conversation Link",
     "tr": "Görüşme Bağlantısı"
   },
+  "125809357614157841": {
+    "en": "Enjoy the reset!",
+    "tr": "Sıfırlamanın keyfini çıkarın!"
+  },
   "125977859236028028": {
     "en": "{COUNT, plural, =1 {# item selected} other {# items selected}}",
     "tr": "{COUNT, plural, =1 {# öğe seçildi} other {# öğe seçildi}}"
@@ -182,6 +186,10 @@
   "1500324860794402676": {
     "en": "Telemetry is disabled for enterprise and Google Cloud plans. $PRODUCT_NAME$ does not collect any of your prompts, content, or model responses, but still collects general usage patterns (e.g., feature adoption, active user counts).",
     "tr": "Telemetri, kurumsal ve Google Cloud planları için devre dışı bırakılmıştır. $PRODUCT_NAME$ istemlerinizi, içeriklerinizi veya model yanıtlarınızı toplamaz; ancak genel kullanım kalıplarını (ör. özellik benimseme, etkin kullanıcı sayıları) toplamaya devam eder."
+  },
+  "1505420770888318548": {
+    "en": "Happy holidays.",
+    "tr": "İyi tatiller."
   },
   "150906552846226706": {
     "en": "Enter a valid public https:// server URL without credentials, backslashes, or \"..\" path segments (for example, https://server.example.com/mcp).",
@@ -427,6 +435,10 @@
     "en": "Open in $WORKSPACE$",
     "tr": "$WORKSPACE$ içinde aç"
   },
+  "2217960279052571512": {
+    "en": "Google Doc · Design Doc",
+    "tr": "Google Doküman · Tasarım Belgesi"
+  },
   "2220354192021922508": {
     "en": "Moved $AGENT_NAME$ down",
     "tr": "$AGENT_NAME$ aşağı taşındı"
@@ -626,6 +638,10 @@
   "2858970446679907276": {
     "en": "Using computer · $STEP_INTENT$ ($SECONDS$s)",
     "tr": "Bilgisayar kullanılıyor · $STEP_INTENT$ ($SECONDS$ sn)"
+  },
+  "2869222698086946884": {
+    "en": "Verification required",
+    "tr": "Doğrulama gerekiyor"
   },
   "2870601517092998001": {
     "en": "{COUNT, plural, =1 {Marked # conversation as read} other {Marked # conversations as read}}",
@@ -927,6 +943,10 @@
     "en": "Installed plugins sync with Antigravity remote.",
     "tr": "Yüklü eklentiler Antigravity uzak sunucusuyla eşitlenir."
   },
+  "3688837474567996428": {
+    "en": "Hide holiday hat",
+    "tr": "Tatil şapkasını gizle"
+  },
   "368919614316788271": {
     "en": "{COUNT, plural, =1 {1 invite} other {# invites}}",
     "tr": "{COUNT, plural, =1 {1 davet} other {# davet}}"
@@ -1062,6 +1082,10 @@
   "3960212397373441624": {
     "en": "$START_LINK$Learn more$END_LINK$.",
     "tr": "$START_LINK$Daha fazla bilgi$END_LINK$."
+  },
+  "3960601432440575749": {
+    "en": "Billing is not enabled for your organization. Please ask your administrator to review billing in the Gemini Admin Console at $BILLING_URL$.",
+    "tr": "Kuruluşunuz için faturalandırma etkin değil. Lütfen yöneticinizden $BILLING_URL$ adresindeki Gemini Yönetici Konsolu'ndan faturalandırmayı incelemesini isteyin."
   },
   "396639236696597305": {
     "en": "Signed by $AUTHORITY$",
@@ -1238,6 +1262,10 @@
   "4379624934599857983": {
     "en": "{COUNT, plural, =1 {# plugin} other {# plugins}}",
     "tr": "{COUNT, plural, =1 {# eklenti} other {# eklenti}}"
+  },
+  "4394015998623934741": {
+    "en": "Loading PDF viewer",
+    "tr": "PDF görüntüleyici yükleniyor"
   },
   "4409008099026855897": {
     "en": "A personal skill named $SKILL_NAME$ already exists. Replace it with the selected folder?",
@@ -1799,6 +1827,10 @@
     "en": "Hold $SHIFT_KEY$ to upload",
     "tr": "Yüklemek için $SHIFT_KEY$ tuşunu basılı tutun"
   },
+  "6033578326721289635": {
+    "en": "Unable to load PDF viewer.",
+    "tr": "PDF görüntüleyici yüklenemedi."
+  },
   "6043924426462023256": {
     "en": "Resume it to load this image.",
     "tr": "Bu görseli yüklemek için devam ettirin."
@@ -1814,6 +1846,10 @@
   "6067908367533625634": {
     "en": "Retry",
     "tr": "Tekrar Dene"
+  },
+  "6071859668626475593": {
+    "en": "Enjoy the reset! Happy holidays.",
+    "tr": "Sıfırlamanın keyfini çıkarın! İyi tatiller."
   },
   "6094401447772260166": {
     "en": "This chat's environment is paused. Click to resume and load this image.",
@@ -1874,6 +1910,10 @@
   "6325927621497328993": {
     "en": "Allow, ask, or block websites the agent can visit in the browser or read directly (same list as Permissions). Browser subagent runs in the built-in browser, so no separate browser install is needed.",
     "tr": "Ajanın tarayıcıda ziyaret edebileceği veya doğrudan okuyabileceği web sitelerine izin verin, sorun ya da engelleyin (İzinler ile aynı liste). Tarayıcı alt ajanı yerleşik tarayıcıda çalışır, bu nedenle ayrı bir tarayıcı kurulumu gerekmez."
+  },
+  "6333613124041484953": {
+    "en": "Holiday gift",
+    "tr": "Tatil hediyesi"
   },
   "6347449048300691633": {
     "en": "Runs $SCHEDULE$ with $MODEL_NAME$ on this computer.",
@@ -2150,6 +2190,10 @@
   "7066901605912377853": {
     "en": "Plugins",
     "tr": "Eklentiler"
+  },
+  "7072350813146782051": {
+    "en": "Your Gemini usage limits have been reset!",
+    "tr": "Gemini kullanım limitleriniz sıfırlandı!"
   },
   "7095935864440137550": {
     "en": "Plugin removal is not available.",
@@ -2467,6 +2511,10 @@
     "en": "Declined invite to $NAME$",
     "tr": "$NAME$ daveti reddedildi"
   },
+  "8071014442769145236": {
+    "en": "Hide holiday hat",
+    "tr": "Tatil şapkasını gizle"
+  },
   "8096655690679978025": {
     "en": "Resuming environment to load media",
     "tr": "Medyayı yüklemek için ortam sürdürülüyor"
@@ -2583,6 +2631,10 @@
     "en": "{COUNT, plural, =1 {+# more line} other {+# more lines}}",
     "tr": "{COUNT, plural, =1 {+# satır daha} other {+# satır daha}}"
   },
+  "8412867873092953600": {
+    "en": "Marketplace: $MARKETPLACE_LABEL$",
+    "tr": "Pazar Yeri: $MARKETPLACE_LABEL$"
+  },
   "8427548504359567018": {
     "en": "Installed plugins sync with Antigravity app.",
     "tr": "Yüklü eklentiler Antigravity uygulamasıyla eşitlenir."
@@ -2687,9 +2739,17 @@
     "en": "Got it",
     "tr": "Anladım"
   },
+  "8643172191612927475": {
+    "en": "A holiday reset, on us",
+    "tr": "Bizden size tatil sıfırlaması"
+  },
   "8670872270626706081": {
     "en": "{COUNT, plural, =1 {# archived conversation} other {# archived conversations}}",
     "tr": "{COUNT, plural, =1 {# arşivlenmiş görüşme} other {# arşivlenmiş görüşme}}"
+  },
+  "8693354742950456635": {
+    "en": "Holiday reset gift",
+    "tr": "Tatil sıfırlama hediyesi"
   },
   "8709123157701291816": {
     "en": "Take control of $LABEL$",

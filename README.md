@@ -4,7 +4,7 @@
 
 [![CI Tests](https://github.com/CayefYasin/antigravity-turkce-yama/actions/workflows/ci.yml/badge.svg)](https://github.com/CayefYasin/antigravity-turkce-yama/actions/workflows/ci.yml)
 [![Latest Release](https://img.shields.io/github/v/release/CayefYasin/antigravity-turkce-yama?color=blue&label=Release)](https://github.com/CayefYasin/antigravity-turkce-yama/releases/latest)
-[![Desktop 2.42.0](https://img.shields.io/badge/Desktop-2.42.0-38bdf8.svg)](CHANGELOG.md)
+[![Desktop 2.43.0](https://img.shields.io/badge/Desktop-2.43.0-38bdf8.svg)](CHANGELOG.md)
 [![IDE 2.10.0](https://img.shields.io/badge/IDE-2.10.0-818cf8.svg)](CHANGELOG.md)
 [![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-Pure%20Python-22c55e.svg)](#kurulum-adımları)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
@@ -13,9 +13,9 @@
 
 </div>
 
-> **Antigravity Desktop (2.42.0)** & **Antigravity IDE (2.10.0)** için sıfır dış bağımlılıklı, şeffaf, tek tıkla kurulabilen ve tamamen geri alınabilir Türkçe yerelleştirme yaması.
+> **Antigravity Desktop (2.43.0)** & **Antigravity IDE (2.10.0)** için sıfır dış bağımlılıklı, şeffaf, tek tıkla kurulabilen ve tamamen geri alınabilir Türkçe yerelleştirme yaması.
 >
-> *Zero-dependency, transparent, one-click, and fully reversible Turkish localization patch for **Google Antigravity Desktop (2.42.0)** and **Antigravity IDE (2.10.0)**.*
+> *Zero-dependency, transparent, one-click, and fully reversible Turkish localization patch for **Google Antigravity Desktop (2.43.0)** and **Antigravity IDE (2.10.0)**.*
 
 | Ayarlar / Settings (Genel & Arayüz Düzeni) | Pazar Yeri / Marketplace & Eklentiler |
 | :---: | :---: |
@@ -29,10 +29,10 @@
 
 | Bileşen | Kapsam | Yöntem |
 | :--- | :--- | :--- |
-| **Antigravity Desktop (`2.42.0`)** | **%98,28** (`7.185 / 7.311` anahtar) | Google'ın gömülü resmi `i18n/tr.json` kataloğunu etkinleştirir + eksik kalan İngilizce metinleri `tr_overrides.json` (725 kayıt) ile tamamlar |
+| **Antigravity Desktop (`2.43.0`)** | **%98,24** (`7.444 / 7.577` anahtar) | Google'ın gömülü resmi `i18n/tr.json` kataloğunu etkinleştirir + eksik kalan İngilizce metinleri `tr_overrides.json` (740 kayıt) ile tamamlar |
 | **Electron Üst Menüleri & Sistem Tepsisi** | **%100** | Dosya/Düzen/Görünüm/Pencere/Yardım menüleri, WSL menüsü, sistem tepsisi ajan sayacı ve güncelleyici mesajları |
 | **Sabit Arayüz Düzeni Kartları** | **%100** | Ayarlar'daki *Knowledge Work* (*Bilgi Çalışması*) / *Software Engineering* (*Yazılım Mühendisliği*) kartları |
-| **Pazar Yeri & Beceriler (Yeni)** | **104 çeviri** (Kapsam Kilitli) | Tüm 10 Pazar Yeri kategori rafı, resmi/partner eklentiler ve yerleşik beceriler (`marketplace_tr.json`) |
+| **Pazar Yeri & Beceriler (Yeni)** | **109 çeviri** (Kapsam Kilitli) | Tüm 10 Pazar Yeri kategori rafı, resmi/partner eklentiler ve yerleşik beceriler (`marketplace_tr.json`) |
 | **Antigravity IDE (`2.10.0`)** | **%91,3** (`15.124 / 16.558` metin) | VS Code resmi Türkçe dil paketi (`14.858`) + 239 Antigravity'ye özel kural (`266` eşleşme, üst menü dahil) + gömülü Ajan Paneli `i18n/tr.json` yönlendirmesi (`out/main.js`) — `[Unsupported]` uyarısı vermez |
 
 ### Öne Çıkan Yenilik: Kapsam Kilitli Pazar Yeri ve Beceri Çeviri Katmanı
@@ -65,8 +65,8 @@ Bu kural kod tanımlayıcılarını, dosya yollarını ve komutları bozmadan ca
 - `Türkçeyama.bat` — Tek tıkla Türkçe yamayı uygular.
 - `Orijinalinedön.bat` — Orijinal İngilizce dosyalara geri döndürür.
 - `patcher.py` — Saf Python (standart kütüphane) ile ASAR paketleme, SHA-256 doğrulama, yedekleme ve IDE dil dosyası oluşturucu.
-- `tr_overrides.json` — Google'ın yerel `i18n/tr.json` kataloğunda eksik kalan 725 metin için ek Türkçe çeviriler.
-- `marketplace_tr.json` — Pazar Yeri kategori rafları, resmi/partner eklentiler ve yerleşik beceriler için 104 kapsam kilitli çeviri.
+- `tr_overrides.json` — Google'ın yerel `i18n/tr.json` kataloğunda eksik kalan 740 metin için ek Türkçe çeviriler.
+- `marketplace_tr.json` — Pazar Yeri kategori rafları, resmi/partner eklentiler ve yerleşik beceriler için 109 kapsam kilitli çeviri.
 - `ide_tr_overrides.json` — Antigravity IDE'ye özel 239 arayüz çevirisi (üst menü çubuğu dahil).
 - `rules/GEMINI.md` — Dinamik ajan durum metinleri (`focus`, `toolSummary`, `steps`) için isteğe bağlı Türkçe kural dosyası.
 - `CHANGELOG.md` — Doğrulanan Antigravity sürümleri ve değişiklik günlüğü.
@@ -83,10 +83,10 @@ Bu kural kod tanımlayıcılarını, dosya yollarını ve komutları bozmadan ca
 
 | Component | Coverage | Method |
 | :--- | :--- | :--- |
-| **Antigravity Desktop (`2.42.0`)** | **98.28%** (`7,185 / 7,311` keys) | Activates Google's built-in official `i18n/tr.json` catalog + fills untranslated gaps via `tr_overrides.json` (725 entries) |
+| **Antigravity Desktop (`2.43.0`)** | **98.24%** (`7,444 / 7,577` keys) | Activates Google's built-in official `i18n/tr.json` catalog + fills untranslated gaps via `tr_overrides.json` (740 entries) |
 | **Electron Top Menus & System Tray** | **100%** | File/Edit/View/Window/Help menus, WSL menu, tray agent counter, and updater messages |
 | **Hardcoded Interface Layout Cards** | **100%** | *Knowledge Work* / *Software Engineering* mode cards in Settings |
-| **Marketplace & Skills (New)** | **104 translations** (Scoped) | All 10 Marketplace shelves, official/partner plugins, and built-in skills (`marketplace_tr.json`) |
+| **Marketplace & Skills (New)** | **109 translations** (Scoped) | All 10 Marketplace shelves, official/partner plugins, and built-in skills (`marketplace_tr.json`) |
 | **Antigravity IDE (`2.10.0`)** | **91.3%** (`15,124 / 16,558` strings) | Combines VS Code Turkish Language Pack (`14,858`) + 239 Antigravity-specific rules (`266` matches, incl. top menu bar) + embedded Agent Side Panel `i18n/tr.json` redirect (`out/main.js`) — zero `[Unsupported]` checksum warnings |
 
 ### Highlight: Scoped Marketplace & Skills Translation Layer
@@ -119,8 +119,8 @@ The rule keeps code identifiers, file paths, and shell commands intact.
 - `Türkçeyama.bat` — One-click Turkish patch installer.
 - `Orijinalinedön.bat` — One-click restore to original English files.
 - `patcher.py` — Pure Python (stdlib only) ASAR repacker with SHA-256 integrity recalculation, smart backup manager, and IDE NLS builder.
-- `tr_overrides.json` — 725 additional Turkish translations complementing Google's built-in `i18n/tr.json`.
-- `marketplace_tr.json` — 104 scoped translations for Marketplace shelves, plugins, and built-in skills.
+- `tr_overrides.json` — 740 additional Turkish translations complementing Google's built-in `i18n/tr.json`.
+- `marketplace_tr.json` — 109 scoped translations for Marketplace shelves, plugins, and built-in skills.
 - `ide_tr_overrides.json` — 239 Antigravity IDE-specific translations (including top menu bar).
 - `rules/GEMINI.md` — Optional Turkish assistant rule file for dynamic status labels (`focus`, `toolSummary`, `steps`).
 - `CHANGELOG.md` — Verified Antigravity versions and release changelog.

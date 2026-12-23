@@ -6,6 +6,20 @@ All notable changes to this project are documented in this file. Format is based
 
 ---
 
+## [1.1.0] - 2026-12-23
+
+### Doğrulanan Sürümler / Verified Versions
+- **Google Antigravity Desktop:** `2.43.0`
+- **Google Antigravity IDE:** `2.10.0`
+
+### Eklenenler ve Güncellenenler / Added & Updated
+- **Antigravity Desktop `2.43.0` Uyumluluğu:** `app.asar` içindeki 6 Electron kabuk dosyasının tamamında (`dist/main.js`, `dist/preload.js`, `dist/updater.js`, `dist/tray.js`, `dist/computer/desktopTrayController.js`, `dist/menu.js`) sıfır uyarıyla doğrulandı.
+- **Desktop Ek Çevirileri (`%98,24`):** Google'ın `2.43.0` resmi `i18n/tr.json` kataloğu `7.410 / 7.577` anahtarı çeviriyor; kalan 15 çevrilebilir İngilizce metin `tr_overrides.json` dosyasına eklendi (**`725` → `740` kayıt**, toplam kapsam `7.444 / 7.577` anahtar). Önceki `2.42.0` kayıtları geriye dönük uyumluluk için korundu.
+- **Pazar Yeri Eklentileri (`104` → `109`):** `2.43.0` ile eklenen *Stitch Design*, *Deep Review*, *GitHub* ve *Robotics Planning & Control* eklentilerinin açıklamaları ile güncellenen *CAD and Simulation* açıklaması `marketplace_tr.json` dosyasına eklendi.
+- **Testler:** `tests/test_patcher.py` içindeki katalog sayıları (`740` / `109`) ve sentetik sürüm beklentileri (`2.43.0` / `2.44.0`) güncellendi.
+
+---
+
 ## [1.0.2] - 2026-12-22
 
 ### Eklenenler ve Güncellenenler / Added & Updated
